@@ -43,7 +43,7 @@ Tercer tema del bloque Funciones de 1.º Sociales: curso `batx1-gizarte`, tema `
   - `join` «Empalma los trozos» (`lotu`): cada tarjeta dibuja el segundo trozo con su k y el salto se ve en el tablero. Niveles: dos rectas; parábola y recta (k sumando o coeficiente); tarifas en euros. 135551–135553.
   - `detective` (12 errores de este tema): 135701–135703.
 - Carrera 135401–135405 (15 tipos, todos con respuesta numérica) y memoria 135801–135803.
-- Prestados de Ciencias: `forms` solo niveles 1–2 (el 3 es 1^∞ y e) 135811–135812; `asymptote` 135821–135823; `discontinuity` solo niveles 1–2 (el 3 trae E(x)) 135831–135832. Las reglas fijas de `forms` nombran 1^∞ entre las indeterminaciones: es texto de Ciencias, no se edita.
+- Prestados de Ciencias: `forms` solo nivel 1 (el dueño lo decidió el 2026-11-18: los otros traen ∞ − ∞, 0·∞ y 1^∞, que las lecciones no explican) 135811; `asymptote` 135821–135823; `discontinuity` solo niveles 1–2 (el 3 trae E(x)) 135831–135832.
 - Test: `tests/limiteak-batx1g-games.test.ts` (comprueba «¿Y a la larga?» con el valor de la función en x = ±10⁶).
 - Trucos: en el barrido de juegos el botón «Jolastu/العب» de la barra lleva al índice; los niveles son los botones que empiezan por cifra tras `.fraction-v2-game-back`. En árabe, Noto Sans Arabic da cajas altas a los números del SVG: deja 10 px bajo la etiqueta.
 - Sin arreglar (pieza prestada): en árabe la «y» del eje del juego de discontinuidades de Ciencias se corta un poco.

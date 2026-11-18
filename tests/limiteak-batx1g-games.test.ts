@@ -60,13 +60,14 @@ test('limiteak batx1 g games: the hub, its levels and progress ids', () => {
     for (const id of socLimitsGameProgressIds) assert.ok(id >= 135401 && id <= 135899, `${id}`)
     const stages = ['infinity', 'more-infinity', 'point', 'continuity', 'asymptotes']
     for (const game of socLimitsGames) {
-        assert.ok(game.levels.length >= 2, game.id)
+        // Indeterminate or not? keeps a single level
+        assert.ok(game.levels.length >= (game.id === 'forms' ? 1 : 2), game.id)
         for (const level of game.levels) assert.ok(stages.includes(level.stage), `${game.id}: ${level.stage}`)
         checkTexts([game.title, game.tagline, game.skills, ...game.levels.flatMap((level) => [level.title, level.description])])
         assert.equal(socLimitsGameModeForPath(`/matematika/batx1-gizarte/limites-continuidad/jokuak/${socLimitsGameSlugs[game.id]}`), game.id)
     }
-    // Left out with the number e and E(x): the third levels of the borrowed forms and discontinuity games
-    assert.equal(socLimitsGames.find((game) => game.id === 'forms')!.levels.length, 2)
+    // Left out: the forms that the lessons do not teach (∞ − ∞, 0·∞, 1^∞) and E(x)
+    assert.equal(socLimitsGames.find((game) => game.id === 'forms')!.levels.length, 1)
     assert.equal(socLimitsGames.find((game) => game.id === 'discontinuity')!.levels.length, 2)
 })
 

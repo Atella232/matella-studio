@@ -7,8 +7,8 @@ import type { SocLimitsStageId } from '../lessons.tsx'
    two of their own (and in the long run?, join the pieces) and the
    detective, the race and the memory, and three games of the Ciencias
    twin with their texts and levels but this unit's stages and progress
-   ids: indeterminate or not? (its first two levels: the third is 1^∞ and
-   the number e, left out), hunt the asymptotes and which discontinuity?
+   ids: indeterminate or not? (only its first level, 0/0, k/0 and 0/k: the
+   others bring ∞ − ∞, 0·∞ and 1^∞, which these lessons do not teach), hunt the asymptotes and which discontinuity?
    (its first two levels: the third has E(x)).
    ========================================================================== */
 
@@ -79,7 +79,7 @@ export const socLimitsGames: GameInfo<SocLimitsGameId>[] = [
             { progressId: 135803, stage: 'asymptotes', title: { eu: 'Asintotak', es: 'Asíntotas', en: 'Asymptotes', ar: 'المقاربات' }, description: { eu: '(2x + 1)/(x − 3) ↔ x = 3, y = 2', es: '(2x + 1)/(x − 3) ↔ x = 3, y = 2', en: '(2x + 1)/(x − 3) ↔ x = 3, y = 2', ar: '(2x + 1)/(x − 3) ↔ x = 3, y = 2' } }
         ]
     },
-    reused('forms', ['point', 'infinity'], 135811),
+    reused('forms', ['point'], 135811),
     reused('asymptote', ['asymptotes', 'asymptotes', 'asymptotes'], 135821),
     reused('discontinuity', ['continuity', 'continuity'], 135831)
 ]
