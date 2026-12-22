@@ -3,7 +3,9 @@ import { Link, Outlet, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Navigation } from '../Navigation'
 import { isUnitV2Path } from '../../../features/unit-v2/paths'
+import { pageTitle } from './pageTitle'
 import './Layout.css'
+import './SkipLink.css'
 
 export function Layout() {
     const { t, i18n } = useTranslation()
@@ -24,8 +26,24 @@ export function Layout() {
         document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr'
     }, [i18n.language, i18n.resolvedLanguage])
 
+    // The units write their own title
+    useEffect(() => {
+        if (!isPrototypeRoute) document.title = pageTitle(location.pathname, i18n.language, t)
+    }, [isPrototypeRoute, location.pathname, i18n.language, t])
+
+    const content = (
+        <Suspense fallback={<span className="sr-only" role="status" aria-live="polite">…</span>}>
+            <Outlet />
+        </Suspense>
+    )
+    const contentClass = `layout-main ${isImmersiveRoute ? 'immersive' : ''}`
+
     return (
         <div className="layout" dir={isRTL ? 'rtl' : 'ltr'}>
+            {/* A button and not a link: the router reads the # of the address */}
+            <button type="button" className="skip-link" onClick={() => document.getElementById('main-content')?.focus()}>
+                {t('common.skipToContent')}
+            </button>
             {!isPrototypeRoute && (
                 <header className="layout-header glass">
                     <div className="container header-content">
@@ -42,17 +60,16 @@ export function Layout() {
                 </header>
             )}
 
-            <main className={`layout-main ${isImmersiveRoute ? 'immersive' : ''}`}>
-                <Suspense fallback={<span className="sr-only" role="status" aria-live="polite">…</span>}>
-                    <Outlet />
-                </Suspense>
-            </main>
+            {/* The units bring their own main, and a page has only one */}
+            {isPrototypeRoute
+                ? <div className={contentClass}>{content}</div>
+                : <main className={contentClass} id="main-content" tabIndex={-1}>{content}</main>}
 
             {!isImmersiveRoute && (
                 <footer className="layout-footer">
                     <div className="container">
                         <p>{t('footer.copyright')}</p>
-                        <nav className="footer-nav">
+                        <nav className="footer-nav" aria-label="Matella">
                             <Link to="/accesibilidad">{t('footer.accessibility')}</Link>
                             <Link to="/privacidad">{t('footer.privacy')}</Link>
                             <Link to="/creditos">{t('footer.credits')}</Link>

@@ -119,7 +119,12 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
 
     return (
         <div className="fraction-v2" dir={isRtl ? 'rtl' : 'ltr'}>
-            <header className="fraction-v2-header">
+            <header className="fraction-v2-header" onKeyDown={(event) => {
+                // Esc closes the «More» menu and goes back to its button
+                if (event.key !== 'Escape' || !moreOpen) return
+                setMoreOpen(false)
+                event.currentTarget.querySelector<HTMLButtonElement>('.fraction-v2-nav-more')?.focus()
+            }}>
                 <div className="fraction-v2-topbar">
                     <Link className="fraction-v2-brand" to="/" aria-label={l({ eu: 'Matella, hasiera', es: 'Matella, inicio', en: 'Matella, home', ar: 'Matella، الصفحة الرئيسية' })}>
                         <span className="fraction-v2-brand-mark" aria-hidden="true"><span /><span /><span /><span /></span>
@@ -180,7 +185,7 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
                 )}
             </header>
 
-            <main className="fraction-v2-main">
+            <main className="fraction-v2-main" id="main-content" tabIndex={-1}>
                 {section === 'route' && renderRoute()}
                 {section === 'diagnostic' && (
                     <DiagnosticQuiz
@@ -469,7 +474,7 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
                     {!figureAfterSteps && figure}
                     {currentTopic.problem && (
                         <div className="fraction-v2-lesson-problem">
-                            <span>{l({ eu: 'Ebatz dezagun', es: 'Vamos a resolver', en: 'Let\'s solve', ar: 'لنحلّ' })}</span>
+                            <span role="heading" aria-level={2}>{l({ eu: 'Ebatz dezagun', es: 'Vamos a resolver', en: 'Let\'s solve', ar: 'لنحلّ' })}</span>
                             <p><MathText text={l(currentTopic.problem)} /></p>
                         </div>
                     )}
@@ -492,7 +497,7 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
                     <aside className="fraction-v2-takeaway">
                         <span className="fraction-v2-takeaway-icon"><Icon name="bulb" size={22} /></span>
                         <div>
-                            <span>{l({ eu: 'Ideia nagusia', es: 'Idea clave', en: 'Key idea', ar: 'الفكرة الأساسية' })}</span>
+                            <span role="heading" aria-level={2}>{l({ eu: 'Ideia nagusia', es: 'Idea clave', en: 'Key idea', ar: 'الفكرة الأساسية' })}</span>
                             <p><MathText text={l(currentTopic.takeaway)} /></p>
                         </div>
                     </aside>

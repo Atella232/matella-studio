@@ -1,5 +1,6 @@
 {
     "nav": {
+        "main": "Menu nagusia",
         "home": "Hasiera",
         "method": "Metodologia",
         "accessibility": "Irisgarritasuna",
@@ -22,7 +23,7 @@
         },
         "natura": {
             "title": "Natura",
-            "description": "Naturaren Zientziak eta Biologia"
+            "description": "1. DBH · Biosfera"
         },
         "comingSoon": "Laster",
         "about": {
@@ -557,81 +558,76 @@
         }
     },
     "accessibility": {
-        "title": "Irisgarritasuna eta DUA",
-        "description": "Plataforma honek Ikaskuntzarako Diseinu Unibertsala (DUA) eta WCAG 2.1 AA jarraibideak betetzen ditu.",
-        "features": {
-            "perception": "Aurkezpen modu anitzak",
-            "action": "Adierazpen modu anitzak",
-            "engagement": "Konpromiso modu anitzak"
-        },
+        "title": "Irisgarritasuna",
+        "description": "Matellak denok matematika ikasi ahal izatea nahi du. Hemen duzu webguneak dagoeneko zer duen eta oraindik zer falta zaion.",
         "dua": {
-            "title": "Ikaskuntzarako Diseinu Unibertsala (DUA)",
-            "description": "Plataforma honek CAST Centerren DUA markoa inplementatzen du, nazioartean aitortua eta Euskadiko curriculumean lerrokatua. DUA hiru printzipio oinarriztan oinarritzen da:",
+            "title": "Ikasteko hainbat modu",
+            "description": "Ikaskuntzarako Diseinu Unibertsala (DUA) dugu oinarri: gai bakoitza ikusteko, lantzeko eta gustura ikasteko hainbat modu eskaintzea.",
             "perception": {
-                "title": "Aurkezpen modu anitzak",
+                "title": "Ikusteko hainbat modu",
                 "items": [
-                    "Zatikien irudikapen bisualak (zuzena, azalera, multzoak)",
-                    "Testu alternatiboak irudi eta grafiko guztientzako",
-                    "Pantaila-irakurleen laguntza deskribapen matematikoekin",
-                    "Kontraste handiko modua eskuragarri",
-                    "Testu egokitua (funtzionaltasun galdu gabe %200 arte)"
+                    "Gai bakoitza testuz, formulaz eta marrazkiz azaltzen da.",
+                    "Pantaila-irakurleek formulak irakur ditzakete.",
+                    "Ikasgai askotan, hitz garrantzitsuak lau hizkuntzetan ikus daitezke.",
+                    "Mugikorrean, marrazki zabalak handitu egin daitezke.",
+                    "Orria pantailaren tamainara eta nabigatzailearen zoomera egokitzen da."
                 ]
             },
             "action": {
-                "title": "Adierazpen modu anitzak",
+                "title": "Lantzeko hainbat modu",
                 "items": [
-                    "Teklatu bidezko nabigazio osoa (Tab, Shift+Tab, Enter, Escape)",
-                    "Teklatu lasterbideak funtzio nagusietarako",
-                    "Interakzio modu anitzak (sagua, teklatua, ukimena)",
-                    "Foku-adierazle ikusgarri eta argiak",
-                    "Keinu konplexuen menpekotasunik gabe"
+                    "Menuak, ikasgaiak eta ariketak saguarekin, teklatuarekin edo hatzarekin erabil daitezke.",
+                    "Teklatuarekin mugitzean, ertz batek erakusten du non zauden.",
+                    "Pistak daude, eta ebazpenak azalduta daude.",
+                    "Zure gailuak mugimendu gutxiago eskatzen badu, animazioak murriztu egiten dira."
                 ]
             },
             "engagement": {
-                "title": "Konpromiso modu anitzak",
+                "title": "Gustura ikasteko hainbat modu",
                 "items": [
-                    "Ikaskuntza-testuinguru anitzak (laborategia, misioak, praktika)",
-                    "Ikasle bakoitzaren erritmora egokitutako aurrerapena",
-                    "Feedback berehalakoa eta eraikitzailea",
-                    "Helburu argiak eta erronka graduatuak",
-                    "Kultura-garrantzia (euskal testuingurua)"
+                    "Ikasgaiak, laborategia, ariketak, erronkak eta jokoak: aukeratu nondik hasi.",
+                    "Notarik gabeko diagnostiko batek esaten dizu zein ikasgairekin hasi.",
+                    "Bakoitza bere erritmoan doa: aurrerapena zure gailuan gordetzen da.",
+                    "Erronketan bizitza errealeko egoerak agertzen dira."
                 ]
             }
         },
         "wcag": {
-            "title": "WCAG 2.1 Betetzea",
-            "description": "Plataformak Web Edukiaren Irisgarritasunerako Jarraibideen AA maila betetzen du:",
-            "perceptible": "Hautemangarria: Erabiltzaileek hauteman ditzaten moduan aurkeztutako informazioa eta interfaze-osagaiak",
-            "operable": "Eragikorra: Erabiltzaile guztiek erabil ditzaten nabigazio eta interfaze-osagaiak",
-            "understandable": "Ulergarria: Ulergarria den informazioa eta interfaze-eragiketa",
-            "robust": "Sendoa: Agente erabiltzaile anitzek interpretatu dezaketen edukia"
+            "title": "Oraindik falta dena",
+            "description": "WCAG 2.1 jarraibideen AA maila dugu gidari, baina oraindik ez dugu berrikuspen osorik egin. Hau da dakiguna:",
+            "items": [
+                "Ez dago kontraste handiko modurik.",
+                "Baliteke marrazki, joko eta laborategiko tresna batzuek pantaila-irakurleentzako deskribapen osorik ez izatea.",
+                "Naturako orriak beste diseinu bat du, eta ez dago hain egokituta."
+            ]
         },
         "multilingual": {
-            "title": "Eleaniztasuna eta Hizkuntz Inklusioa",
-            "description": "Plataformak Euskadiko errealitate eleanitza eta ikasleen aniztasuna errespetatzen ditu:",
-            "basque": "Euskara: Interfaze osoa euskara batuan",
-            "spanish": "Gaztelania: Interfaze osoa gaztelaniaz",
-            "arabic": "Arabiera: RTL (ezkerrera eskuinera) laguntza jatorri arabiarreko ikasleentzako",
-            "glossary": "Hiztegi matematiko eleanitza definizio testuingurudunekin",
-            "cultural": "Edukia kulturalki garrantzitsua (euskal testuingurua)"
+            "title": "Lau hizkuntza",
+            "items": [
+                "Matematikako unitate guztiak euskaraz, gaztelaniaz, ingelesez eta arabieraz daude.",
+                "Arabieraz, orria eskuinetik ezkerrera irakurtzen da, eta formulak ezkerretik eskuinera.",
+                "Edozein unetan alda dezakezu hizkuntza, aurrerapena galdu gabe."
+            ]
         },
         "keyboard": {
-            "title": "Teklatu Lasterbideak",
-            "shortcut": "Lasterbidea",
-            "function": "Funtzioa",
-            "tab": "Hurrengo elementu interaktibora joan",
-            "shiftTab": "Aurreko elementura joan",
-            "enter": "Hautatutako botoia edo esteka aktibatu",
+            "title": "Webgunea teklatuarekin erabiltzea",
+            "shortcut": "Tekla",
+            "function": "Zer egiten du",
+            "tab": "Hurrengo botoira, estekara edo laukira joan",
+            "shiftTab": "Aurrekora itzuli",
+            "enter": "Aukeratutako botoia sakatu (Enter teklak estekak ere irekitzen ditu)",
             "spaceKey": "Zuriunea",
-            "escape": "Elkarrizketa-koadroak itxi edo ekintza ezeztatu",
-            "arrows": "Doitu balioak kontrol deslizantetan"
+            "escape": "Menu bat, marrazki handitu bat edo hitz baten itzulpenak itxi",
+            "arrows": "Kontrol irristari baten balioa aldatu edo fitxa batetik bestera pasatu"
         },
         "help": {
-            "title": "Irisgarritasun laguntza behar duzu?",
-            "description": "Irisgarritasun oztopoak aurkitzen badituzu edo egokitzapen espezifikoak behar badituzu, jarri harremanetan laguntza-taldearekin. Konpromisoa hartu dugu hezkuntza matematikorako sarbide-berdintasunarekin."
+            "title": "Zerbaitek ez dizu ondo funtzionatzen?",
+            "description": "Esan zure irakasleari. Ia beti dago gai bera lantzeko beste modu bat: ikasgaia, ariketak edo unitatearen laburpena, inprimatu ere egin daitekeena."
         }
     },
     "common": {
+        "tagline": "Matematika zentzuz ikasteko",
+        "skipToContent": "Joan edukira",
         "language": "Hizkuntza",
         "spanish": "Gaztelania",
         "basque": "Euskara",

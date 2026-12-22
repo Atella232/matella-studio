@@ -1,0 +1,30 @@
+/* The first stop of the Tab key: jumps over the menu. Out of sight until it has the focus. */
+.skip-link {
+    position: fixed;
+    top: 10px;
+    inset-inline-start: 12px;
+    z-index: 1000;
+    padding: 12px 20px;
+    border: 2px solid #F6F1E7;
+    border-radius: 14px;
+    color: #F6F1E7;
+    background: #1D2733;
+    font: 700 16px/1.2 var(--font-sans);
+    cursor: pointer;
+}
+
+.skip-link:not(:focus) {
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* The content takes the focus only to go on from there: a frame around the whole page would say nothing */
+#main-content:focus-visible {
+    outline: none;
+    box-shadow: none;
+}

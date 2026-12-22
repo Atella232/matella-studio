@@ -106,7 +106,7 @@ const creditsCopy: Record<LegalLanguage, LegalCopy> = {
             },
             {
                 title: 'Erabilitako teknologia',
-                paragraphs: ['Webgunea React, TypeScript, i18next eta KaTeX erabiliz eraiki da. Ikono eta animazio osagarriek Lucide eta canvas-confetti erabiltzen dituzte.']
+                paragraphs: ['Webgunea React, TypeScript, i18next eta KaTeX erabiliz eraiki da. Ikono eta animazio osagarriek Lucide eta canvas-confetti erabiltzen dituzte. Letra-tipoak (Fraunces, Atkinson Hyperlegible eta Noto Sans Arabic, besteak beste) SIL Open Font License lizentziapean daude.']
             },
             {
                 title: 'Hezkuntza-helburua',
@@ -125,7 +125,7 @@ const creditsCopy: Record<LegalLanguage, LegalCopy> = {
             },
             {
                 title: 'Tecnología utilizada',
-                paragraphs: ['La web está construida con React, TypeScript, i18next y KaTeX. Los iconos y animaciones complementarias utilizan Lucide y canvas-confetti.']
+                paragraphs: ['La web está construida con React, TypeScript, i18next y KaTeX. Los iconos y animaciones complementarias utilizan Lucide y canvas-confetti. Los tipos de letra (Fraunces, Atkinson Hyperlegible y Noto Sans Arabic, entre otros) tienen la licencia SIL Open Font License.']
             },
             {
                 title: 'Finalidad educativa',
@@ -144,7 +144,7 @@ const creditsCopy: Record<LegalLanguage, LegalCopy> = {
             },
             {
                 title: 'Technology used',
-                paragraphs: ['The website is built with React, TypeScript, i18next and KaTeX. The icons and additional animations use Lucide and canvas-confetti.']
+                paragraphs: ['The website is built with React, TypeScript, i18next and KaTeX. The icons and additional animations use Lucide and canvas-confetti. The typefaces (Fraunces, Atkinson Hyperlegible and Noto Sans Arabic, among others) are under the SIL Open Font License.']
             },
             {
                 title: 'Educational purpose',
@@ -163,7 +163,7 @@ const creditsCopy: Record<LegalLanguage, LegalCopy> = {
             },
             {
                 title: 'التقنيات المستخدمة',
-                paragraphs: ['بُني الموقع باستخدام React وTypeScript وi18next وKaTeX، مع استخدام Lucide وcanvas-confetti للأيقونات والحركات المساندة.']
+                paragraphs: ['بُني الموقع باستخدام React وTypeScript وi18next وKaTeX، مع استخدام Lucide وcanvas-confetti للأيقونات والحركات المساندة. أما الخطوط (Fraunces وAtkinson Hyperlegible وNoto Sans Arabic وغيرها) فهي برخصة SIL Open Font License.']
             },
             {
                 title: 'الهدف التعليمي',

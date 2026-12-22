@@ -22,7 +22,8 @@ export interface NaturaCourse {
   topics: NaturaTopic[]
 }
 
-export const naturaCourses: NaturaCourse[] = [
+/** The whole plan of Natura; most of it has no content yet, so the pages use availableNaturaCourses */
+const naturaCourses: NaturaCourse[] = [
   {
     id: 'dbh1',
     name: '1 ESO',
@@ -108,6 +109,11 @@ export const naturaCourses: NaturaCourse[] = [
   }
 ]
 
+/** Courses that already have something to open, each with only its open topics: the site shows no empty places */
+export const availableNaturaCourses: NaturaCourse[] = naturaCourses
+  .map((course) => ({ ...course, topics: course.topics.filter((topic) => topic.active) }))
+  .filter((course) => course.topics.length > 0)
+
 export function getNaturaCourseById(id: string): NaturaCourse | undefined {
-  return naturaCourses.find((course) => course.id === id)
+  return availableNaturaCourses.find((course) => course.id === id)
 }

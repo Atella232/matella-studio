@@ -62,7 +62,7 @@ export function LessonVocabulary({ words, language }: { words: LocalizedText[]; 
     const panelId = useId()
     return (
         <div className="lesson-vocabulary">
-            <span className="lesson-vocabulary-label">{pickText(language, { eu: 'Hiztegia', es: 'Vocabulario', en: 'Vocabulary', ar: 'المفردات' })}</span>
+            <span className="lesson-vocabulary-label" role="heading" aria-level={2}>{pickText(language, { eu: 'Hiztegia', es: 'Vocabulario', en: 'Vocabulary', ar: 'المفردات' })}</span>
             <div className="lesson-vocabulary-words">
                 {words.map((word, index) => (
                     <WordButton key={index} word={word} language={language} open={open === index} panelId={panelId} onToggle={() => setOpen(open === index ? null : index)} />

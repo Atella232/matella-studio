@@ -23,7 +23,7 @@ export function LessonCases({ cases, language }: { cases: LessonStep[]; language
 export function LessonMistakeBox({ mistake, language }: { mistake: LessonMistake; language: UnitLanguage }) {
     return (
         <aside className="lesson-mistake">
-            <span className="lesson-mistake-label">{pickText(language, { eu: 'Ohiko akatsa', es: 'Error típico', en: 'Common mistake', ar: 'خطأ شائع' })}</span>
+            <span className="lesson-mistake-label" role="heading" aria-level={2}>{pickText(language, { eu: 'Ohiko akatsa', es: 'Error típico', en: 'Common mistake', ar: 'خطأ شائع' })}</span>
             <p className="lesson-mistake-wrong">
                 <span className="lesson-mistake-mark" role="img" aria-label={pickText(language, { eu: 'Gaizki', es: 'Mal', en: 'Wrong', ar: 'خطأ' })}><Icon name="close" size={16} strokeWidth={3} /></span>
                 {/* Inline even when the line is only a formula, so a long one wraps on a phone instead of overflowing */}

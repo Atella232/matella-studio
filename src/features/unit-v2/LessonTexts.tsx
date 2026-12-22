@@ -17,7 +17,7 @@ export function LessonDefinitions({ definitions, language, translatable = false 
         : { eu: 'Definizioa', es: 'Definición', en: 'Definition', ar: 'التعريف' }
     return (
         <aside className="lesson-definitions">
-            <span className="lesson-definitions-label">{pickText(language, label)}</span>
+            <span className="lesson-definitions-label" role="heading" aria-level={2}>{pickText(language, label)}</span>
             <dl>
                 {definitions.map((definition, index) => (
                     <div key={index}>
@@ -52,7 +52,7 @@ export function LessonExample({ prompt, example, answer, another, language }: {
     return (
         <figure className="lesson-example">
             <figcaption>
-                <span className="lesson-example-label">{pickText(language, label)}</span>
+                <span className="lesson-example-label" role="heading" aria-level={2}>{pickText(language, label)}</span>
                 <MathText text={pickText(language, prompt)} />
             </figcaption>
             {/* An example about words (a sample, a misleading chart) has no formula: only its answer */}

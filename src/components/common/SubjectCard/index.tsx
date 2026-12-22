@@ -31,7 +31,7 @@ export function SubjectCard({
                 {fixMaybeText(icon)}
             </div>
             <div className="subject-card-content">
-                <h3 className="subject-card-title">{fixMaybeText(title)}</h3>
+                <h2 className="subject-card-title">{fixMaybeText(title)}</h2>
                 <p className="subject-card-description">{fixMaybeText(description)}</p>
             </div>
             {disabled && (

@@ -3,6 +3,7 @@ import './AccessibilityPage.css'
 
 export function AccessibilityPage() {
     const { t } = useTranslation()
+    const list = (key: string) => t(`accessibility.${key}`, { returnObjects: true }) as string[]
 
     return (
         <div className="accessibility-page">
@@ -18,30 +19,30 @@ export function AccessibilityPage() {
 
                     <div className="dua-principles">
                         <article className="principle-card">
-                            <div className="principle-icon">👁️</div>
+                            <div className="principle-icon" aria-hidden="true">👁️</div>
                             <h3>{t('accessibility.dua.perception.title')}</h3>
                             <ul>
-                                {(t('accessibility.dua.perception.items', { returnObjects: true }) as string[]).map((item, index) => (
+                                {list('dua.perception.items').map((item, index) => (
                                     <li key={index}>{item}</li>
                                 ))}
                             </ul>
                         </article>
 
                         <article className="principle-card">
-                            <div className="principle-icon">✍️</div>
+                            <div className="principle-icon" aria-hidden="true">✍️</div>
                             <h3>{t('accessibility.dua.action.title')}</h3>
                             <ul>
-                                {(t('accessibility.dua.action.items', { returnObjects: true }) as string[]).map((item, index) => (
+                                {list('dua.action.items').map((item, index) => (
                                     <li key={index}>{item}</li>
                                 ))}
                             </ul>
                         </article>
 
                         <article className="principle-card">
-                            <div className="principle-icon">🎯</div>
+                            <div className="principle-icon" aria-hidden="true">🎯</div>
                             <h3>{t('accessibility.dua.engagement.title')}</h3>
                             <ul>
-                                {(t('accessibility.dua.engagement.items', { returnObjects: true }) as string[]).map((item, index) => (
+                                {list('dua.engagement.items').map((item, index) => (
                                     <li key={index}>{item}</li>
                                 ))}
                             </ul>
@@ -53,35 +54,15 @@ export function AccessibilityPage() {
                     <h2>{t('accessibility.wcag.title')}</h2>
                     <p>{t('accessibility.wcag.description')}</p>
 
-                    <div className="wcag-checklist">
-                        <div className="checklist-item">
-                            <span className="check-icon">✓</span>
-                            <span>{t('accessibility.wcag.perceptible')}</span>
-                        </div>
-                        <div className="checklist-item">
-                            <span className="check-icon">✓</span>
-                            <span>{t('accessibility.wcag.operable')}</span>
-                        </div>
-                        <div className="checklist-item">
-                            <span className="check-icon">✓</span>
-                            <span>{t('accessibility.wcag.understandable')}</span>
-                        </div>
-                        <div className="checklist-item">
-                            <span className="check-icon">✓</span>
-                            <span>{t('accessibility.wcag.robust')}</span>
-                        </div>
-                    </div>
+                    <ul className="feature-list">
+                        {list('wcag.items').map((item) => <li key={item}>{item}</li>)}
+                    </ul>
                 </section>
 
                 <section className="multilingual-section glass">
                     <h2>{t('accessibility.multilingual.title')}</h2>
-                    <p>{t('accessibility.multilingual.description')}</p>
                     <ul className="feature-list">
-                        <li>{t('accessibility.multilingual.basque')}</li>
-                        <li>{t('accessibility.multilingual.spanish')}</li>
-                        <li>{t('accessibility.multilingual.arabic')}</li>
-                        <li>{t('accessibility.multilingual.glossary')}</li>
-                        <li>{t('accessibility.multilingual.cultural')}</li>
+                        {list('multilingual.items').map((item) => <li key={item}>{item}</li>)}
                     </ul>
                 </section>
 
@@ -90,8 +71,8 @@ export function AccessibilityPage() {
                     <table className="keyboard-table">
                         <thead>
                             <tr>
-                                <th>{t('accessibility.keyboard.shortcut')}</th>
-                                <th>{t('accessibility.keyboard.function')}</th>
+                                <th scope="col">{t('accessibility.keyboard.shortcut')}</th>
+                                <th scope="col">{t('accessibility.keyboard.function')}</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -108,7 +89,7 @@ export function AccessibilityPage() {
                                 <td>{t('accessibility.keyboard.enter')}</td>
                             </tr>
                             <tr>
-                                <td><kbd>Escape</kbd></td>
+                                <td><kbd>Esc</kbd></td>
                                 <td>{t('accessibility.keyboard.escape')}</td>
                             </tr>
                             <tr>

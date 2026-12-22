@@ -1,13 +1,14 @@
+import { Navigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { SubjectCard } from '../../components/common/SubjectCard'
-import { naturaCourses } from '../../data/naturaCourses'
+import { availableNaturaCourses } from '../../data/naturaCourses'
 import { fixMaybeText } from '../../utils/fixText'
 import '../CoursesPage/CoursesPage.css'
 
 export function NaturaCoursesPage() {
     const { t, i18n } = useTranslation()
 
-    const getCourseName = (course: typeof naturaCourses[0]) => {
+    const getCourseName = (course: typeof availableNaturaCourses[0]) => {
         switch (i18n.language) {
             case 'eu': return course.nameEu
             case 'ar': return course.nameAr
@@ -16,13 +17,18 @@ export function NaturaCoursesPage() {
         }
     }
 
-    const getCourseDescription = (course: typeof naturaCourses[0]) => {
+    const getCourseDescription = (course: typeof availableNaturaCourses[0]) => {
         switch (i18n.language) {
             case 'eu': return course.descriptionEu
             case 'ar': return course.descriptionAr
             case 'en': return course.descriptionEn
             default: return course.description
         }
+    }
+
+    // With a single course there is nothing to choose: open it
+    if (availableNaturaCourses.length === 1) {
+        return <Navigate to={`/natura/${availableNaturaCourses[0].id}`} replace />
     }
 
     const subtitle =
@@ -46,7 +52,7 @@ export function NaturaCoursesPage() {
                 </header>
 
                 <div className="courses-grid">
-                    {naturaCourses.map((course, index) => (
+                    {availableNaturaCourses.map((course, index) => (
                         <div
                             key={course.id}
                             className="course-item"

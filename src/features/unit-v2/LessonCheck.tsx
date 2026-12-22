@@ -40,7 +40,7 @@ export function LessonCheckCard({ check, language, learned, hasMistake, onPass }
 
     return (
         <section className="lesson-check" aria-label={l({ eu: 'Egiaztatu', es: 'Compruébalo', en: 'Check it', ar: 'تحقّق' })}>
-            <span className="lesson-check-label">{l({ eu: 'Egiaztatu', es: 'Compruébalo', en: 'Check it', ar: 'تحقّق' })}</span>
+            <span className="lesson-check-label" role="heading" aria-level={2}>{l({ eu: 'Egiaztatu', es: 'Compruébalo', en: 'Check it', ar: 'تحقّق' })}</span>
             <p className="lesson-check-prompt"><MathText text={l(check.prompt)} /></p>
             <div className="lesson-check-options">
                 {check.options.map((option, index) => {

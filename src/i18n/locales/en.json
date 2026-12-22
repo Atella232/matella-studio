@@ -1,5 +1,6 @@
 {
     "nav": {
+        "main": "Main menu",
         "home": "Home",
         "method": "Methodology",
         "accessibility": "Accessibility",
@@ -22,7 +23,7 @@
         },
         "natura": {
             "title": "Science",
-            "description": "Natural Sciences and Biology"
+            "description": "1st ESO · Biosphere"
         },
         "comingSoon": "Coming soon",
         "about": {
@@ -557,81 +558,76 @@
         }
     },
     "accessibility": {
-        "title": "Accessibility and UDL",
-        "description": "This platform follows Universal Design for Learning (UDL) and the WCAG 2.1 AA guidelines.",
-        "features": {
-            "perception": "Multiple means of representation",
-            "action": "Multiple means of action and expression",
-            "engagement": "Multiple means of engagement"
-        },
+        "title": "Accessibility",
+        "description": "Matella wants everyone to be able to learn maths. This is what the website already offers and what is still missing.",
         "dua": {
-            "title": "Universal Design for Learning (UDL)",
-            "description": "This platform implements the UDL framework from CAST Center, which is internationally recognised and aligned with the Basque Country's curriculum decree. UDL is based on three core principles:",
+            "title": "Several ways to learn",
+            "description": "We take our cue from Universal Design for Learning (UDL): offering several ways to see each topic, to practise it and to get into it.",
             "perception": {
-                "title": "Multiple means of representation",
+                "title": "Several ways to see it",
                 "items": [
-                    "Visual representations of fractions (number line, area, sets)",
-                    "Alternative text for all images and graphics",
-                    "Screen reader support with mathematical descriptions",
-                    "High-contrast mode available",
-                    "Resizable text (up to 200% without loss of functionality)"
+                    "Each topic is explained with text, formulas and drawings.",
+                    "Screen readers can read the formulas.",
+                    "In many lessons, you can see the key words in all four languages.",
+                    "On a phone, wide drawings can be enlarged.",
+                    "The page adapts to the screen and to the browser zoom."
                 ]
             },
             "action": {
-                "title": "Multiple means of action and expression",
+                "title": "Several ways to practise",
                 "items": [
-                    "Full keyboard navigation (Tab, Shift+Tab, Enter, Escape)",
-                    "Keyboard shortcuts for main features",
-                    "Multiple ways to interact (mouse, keyboard, touch)",
-                    "Clear, visible focus indicators",
-                    "No reliance on complex gestures"
+                    "Menus, lessons and exercises work with a mouse, a keyboard or a finger.",
+                    "When you move with the keyboard, an outline shows where you are.",
+                    "There are hints, and the solutions are explained.",
+                    "If your device asks for less motion, animations are reduced."
                 ]
             },
             "engagement": {
-                "title": "Multiple means of engagement",
+                "title": "Several ways to get into it",
                 "items": [
-                    "Multiple learning contexts (Lab, missions, practice)",
-                    "Progression that adapts to each student's pace",
-                    "Immediate, constructive feedback",
-                    "Clear goals and gradual challenges",
-                    "Cultural relevance (Basque context)"
+                    "Lessons, lab, exercises, challenges and games: choose where to start.",
+                    "A diagnostic with no marks suggests which lesson to start with.",
+                    "Everyone goes at their own pace: progress is saved on your device.",
+                    "The challenges use real-life situations."
                 ]
             }
         },
         "wcag": {
-            "title": "WCAG 2.1 compliance",
-            "description": "The platform meets level AA of the Web Content Accessibility Guidelines:",
-            "perceptible": "Perceivable: Information and interface components are presented in ways users can perceive",
-            "operable": "Operable: Navigation and interface components can be operated by all users",
-            "understandable": "Understandable: Information and interface operation are easy to understand",
-            "robust": "Robust: Content is robust enough to be interpreted by a range of user agents"
+            "title": "What is still missing",
+            "description": "We use level AA of the WCAG 2.1 guidelines as our guide, but we have not done a full review yet. This is what we know:",
+            "items": [
+                "There is no high-contrast mode.",
+                "Some drawings, games and lab tools may not have a full description for screen readers.",
+                "The Science page has a different design and is less well adapted."
+            ]
         },
         "multilingual": {
-            "title": "Multilingualism and Language Inclusion",
-            "description": "The platform respects the linguistic reality of the Basque Country and the diversity of its students:",
-            "basque": "Basque: full interface in standard Basque",
-            "spanish": "Spanish: full interface in Spanish",
-            "arabic": "Arabic: RTL (right-to-left) support for students of Arab origin",
-            "glossary": "Multilingual mathematical glossary with contextual definitions",
-            "cultural": "Culturally relevant content (Basque context)"
+            "title": "Four languages",
+            "items": [
+                "All the maths units are available in Basque, Spanish, English and Arabic.",
+                "In Arabic, the page reads from right to left, and formulas from left to right.",
+                "You can change language at any time without losing your progress."
+            ]
         },
         "keyboard": {
-            "title": "Keyboard Shortcuts",
-            "shortcut": "Shortcut",
-            "function": "Action",
-            "tab": "Move to the next interactive element",
-            "shiftTab": "Move to the previous element",
-            "enter": "Activate the selected button or link",
+            "title": "Using the website with a keyboard",
+            "shortcut": "Key",
+            "function": "What it does",
+            "tab": "Go to the next button, link or box",
+            "shiftTab": "Go back to the previous one",
+            "enter": "Press the selected button (Enter also opens links)",
             "spaceKey": "Space",
-            "escape": "Close dialog boxes or cancel an action",
-            "arrows": "Adjust values on sliders"
+            "escape": "Close a menu, an enlarged drawing or the translations of a word",
+            "arrows": "Change the value of a slider or move from one tab to another"
         },
         "help": {
-            "title": "Need accessibility help?",
-            "description": "If you find accessibility barriers or need specific adjustments, contact the support team. We are committed to equal opportunities in access to mathematics education."
+            "title": "Is something not working well for you?",
+            "description": "Tell your teacher. There is almost always another way to work on the same topic: the lesson, the exercises or the unit summary, which you can also print."
         }
     },
     "common": {
+        "tagline": "Maths that makes sense",
+        "skipToContent": "Skip to content",
         "language": "Language",
         "spanish": "Spanish",
         "basque": "Basque",

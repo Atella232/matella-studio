@@ -37,7 +37,7 @@ export function NaturaBiosferaPage() {
                 ref={iframeRef}
                 className="biosfera-frame"
                 src={pageSrc}
-                title={i18n.language === 'en' ? 'Biodiversity' : 'Bioaniztasuna'}
+                title={{ es: 'Biodiversidad', en: 'Biodiversity', ar: 'التنوع البيولوجي' }[i18n.language] ?? 'Bioaniztasuna'}
                 onLoad={handleLoad}
             />
         </div>

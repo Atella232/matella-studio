@@ -1,13 +1,13 @@
 import { useTranslation } from 'react-i18next'
 import { Link, useLocation } from 'react-router-dom'
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, type KeyboardEvent } from 'react'
 import { courses, getCourseById } from '../../../data/courses'
-import { naturaCourses, getNaturaCourseById } from '../../../data/naturaCourses'
+import { availableNaturaCourses, getNaturaCourseById } from '../../../data/naturaCourses'
 import { fixMaybeText } from '../../../utils/fixText'
 import './Navigation.css'
 
 type SubjectId = 'matematika' | 'natura'
-type CourseLike = (typeof courses)[number] | (typeof naturaCourses)[number]
+type CourseLike = (typeof courses)[number] | (typeof availableNaturaCourses)[number]
 type TopicLike = CourseLike['topics'][number]
 
 export function Navigation() {
@@ -31,7 +31,7 @@ export function Navigation() {
         if (pathParts.length >= 4) currentSection = pathParts[3]
     }
 
-    const currentCourses = subjectId === 'natura' ? naturaCourses : subjectId === 'matematika' ? courses : []
+    const currentCourses = subjectId === 'natura' ? availableNaturaCourses : subjectId === 'matematika' ? courses : []
     const currentCourse = courseId
         ? (subjectId === 'natura' ? getNaturaCourseById(courseId) : getCourseById(courseId))
         : undefined
@@ -54,8 +54,6 @@ export function Navigation() {
 
     const changeLanguage = (lang: string) => {
         i18n.changeLanguage(lang)
-        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
-        document.documentElement.lang = lang
     }
 
     const getCourseName = (course: CourseLike) => {
@@ -90,12 +88,20 @@ export function Navigation() {
                     ? 'Exercises'
                     : 'Ejercicios'
 
+    // Esc closes the open menu and leaves the focus on the button that opened it
+    const closeOnEscape = (event: KeyboardEvent<HTMLElement>) => {
+        if (event.key !== 'Escape' || openDropdown === null) return
+        event.preventDefault()
+        dropdownRef.current?.querySelector<HTMLButtonElement>('.dropdown-toggle.open')?.focus()
+        setOpenDropdown(null)
+    }
+
     const toggleDropdown = (id: string) => {
         setOpenDropdown(openDropdown === id ? null : id)
     }
 
     return (
-        <nav className="navigation" role="navigation" aria-label="Main navigation" ref={dropdownRef}>
+        <nav className="navigation" aria-label={t('nav.main')} ref={dropdownRef} onKeyDown={closeOnEscape}>
             <ul className="nav-list">
                 <li>
                     <Link to="/" className={`nav-link nav-home ${isHomePage ? 'active' : ''}`}>
@@ -151,7 +157,7 @@ export function Navigation() {
                         </button>
                             {openDropdown === 'natura' && (
                                 <ul className="dropdown-menu glass">
-                                    {naturaCourses.map((course) => (
+                                    {availableNaturaCourses.map((course) => (
                                         <li key={course.id}>
                                             <Link
                                                 to={`/natura/${course.id}`}
@@ -278,35 +284,19 @@ export function Navigation() {
                 )}
             </ul>
 
-            <div className="language-selector" role="group" aria-label="Language selection">
-                <button
-                    onClick={() => changeLanguage('es')}
-                    className={i18n.language === 'es' ? 'active' : ''}
-                    aria-pressed={i18n.language === 'es'}
-                >
-                    ES
-                </button>
-                <button
-                    onClick={() => changeLanguage('eu')}
-                    className={i18n.language === 'eu' ? 'active' : ''}
-                    aria-pressed={i18n.language === 'eu'}
-                >
-                    EU
-                </button>
-                <button
-                    onClick={() => changeLanguage('en')}
-                    className={i18n.language === 'en' ? 'active' : ''}
-                    aria-pressed={i18n.language === 'en'}
-                >
-                    EN
-                </button>
-                <button
-                    onClick={() => changeLanguage('ar')}
-                    className={i18n.language === 'ar' ? 'active' : ''}
-                    aria-pressed={i18n.language === 'ar'}
-                >
-                    عربي
-                </button>
+            <div className="language-selector" role="group" aria-label={t('common.language')}>
+                {([['eu', 'EU'], ['es', 'ES'], ['en', 'EN'], ['ar', 'عربي']] as const).map(([code, label]) => (
+                    <button
+                        type="button"
+                        lang={code}
+                        onClick={() => changeLanguage(code)}
+                        className={i18n.language === code ? 'active' : ''}
+                        aria-pressed={i18n.language === code}
+                        key={code}
+                    >
+                        {label}
+                    </button>
+                ))}
             </div>
         </nav>
     )

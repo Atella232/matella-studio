@@ -1,5 +1,6 @@
 {
     "nav": {
+        "main": "Menú principal",
         "home": "Inicio",
         "method": "Metodología",
         "accessibility": "Accesibilidad",
@@ -22,7 +23,7 @@
         },
         "natura": {
             "title": "Natura",
-            "description": "Ciencias de la Naturaleza y Biología"
+            "description": "1º ESO · Biosfera"
         },
         "comingSoon": "Próximamente",
         "about": {
@@ -557,81 +558,76 @@
         }
     },
     "accessibility": {
-        "title": "Accesibilidad y DUA",
-        "description": "Esta plataforma sigue el Diseño Universal para el Aprendizaje (DUA) y las pautas WCAG 2.1 AA.",
-        "features": {
-            "perception": "Múltiples formas de presentación",
-            "action": "Múltiples formas de expresión",
-            "engagement": "Múltiples formas de compromiso"
-        },
+        "title": "Accesibilidad",
+        "description": "Matella quiere que todo el mundo pueda aprender matemáticas. Esto es lo que la web ya tiene y lo que todavía le falta.",
         "dua": {
-            "title": "Diseño Universal para el Aprendizaje (DUA)",
-            "description": "Esta plataforma implementa el marco DUA del CAST Center, reconocido internacionalmente y alineado con el decreto curricular del País Vasco. El DUA se basa en tres principios fundamentales:",
+            "title": "Varias maneras de aprender",
+            "description": "Nos inspiramos en el Diseño Universal para el Aprendizaje (DUA): ofrecer varias maneras de ver cada tema, de practicarlo y de engancharse a él.",
             "perception": {
-                "title": "Múltiples formas de presentación",
+                "title": "Varias maneras de ver",
                 "items": [
-                    "Representaciones visuales de fracciones (recta, área, conjuntos)",
-                    "Texto alternativo para todas las imágenes y gráficos",
-                    "Soporte para lectores de pantalla con descripciones matemáticas",
-                    "Modo de alto contraste disponible",
-                    "Texto adaptable (hasta 200% sin pérdida de funcionalidad)"
+                    "Cada tema se explica con texto, fórmulas y dibujos.",
+                    "Los lectores de pantalla pueden leer las fórmulas.",
+                    "En muchas lecciones, las palabras clave se ven en los cuatro idiomas.",
+                    "En el móvil, los dibujos anchos se pueden ampliar.",
+                    "La página se adapta a la pantalla y al zoom del navegador."
                 ]
             },
             "action": {
-                "title": "Múltiples formas de expresión",
+                "title": "Varias maneras de practicar",
                 "items": [
-                    "Navegación completa por teclado (Tab, Shift+Tab, Enter, Escape)",
-                    "Atajos de teclado para funciones principales",
-                    "Múltiples formas de interactuar (ratón, teclado, táctil)",
-                    "Indicadores de foco visibles y claros",
-                    "Sin dependencia de gestos complejos"
+                    "Los menús, las lecciones y los ejercicios se pueden usar con ratón, con teclado o con el dedo.",
+                    "Al moverte con el teclado, un borde marca dónde estás.",
+                    "Hay pistas, y las soluciones están explicadas.",
+                    "Si tu dispositivo pide menos movimiento, las animaciones se reducen."
                 ]
             },
             "engagement": {
-                "title": "Múltiples formas de compromiso",
+                "title": "Varias maneras de engancharse",
                 "items": [
-                    "Múltiples contextos de aprendizaje (laboratorio, misiones, práctica)",
-                    "Progresión adaptable al ritmo de cada estudiante",
-                    "Feedback inmediato y constructivo",
-                    "Objetivos claros y desafíos graduales",
-                    "Relevancia cultural (contexto vasco)"
+                    "Lecciones, laboratorio, ejercicios, retos y juegos: elige por dónde empezar.",
+                    "Un diagnóstico sin nota te recomienda con qué lección empezar.",
+                    "Cada cual va a su ritmo: el progreso se guarda en tu dispositivo.",
+                    "Los retos usan situaciones de la vida real."
                 ]
             }
         },
         "wcag": {
-            "title": "Conformidad WCAG 2.1",
-            "description": "La plataforma cumple con el nivel AA de las Pautas de Accesibilidad para el Contenido Web:",
-            "perceptible": "Perceptible: Información y componentes de interfaz presentables de forma que los usuarios puedan percibirlos",
-            "operable": "Operable: Componentes de navegación e interfaz operables por todos los usuarios",
-            "understandable": "Comprensible: Información y operación de interfaz comprensibles",
-            "robust": "Robusto: Contenido suficientemente robusto para ser interpretado por diversos agentes de usuario"
+            "title": "Lo que todavía falta",
+            "description": "Usamos como guía el nivel AA de las pautas WCAG 2.1, pero todavía no hemos hecho una revisión completa. Esto es lo que sabemos:",
+            "items": [
+                "No hay un modo de alto contraste.",
+                "Puede que algunos dibujos, juegos y herramientas del laboratorio no tengan una descripción completa para lectores de pantalla.",
+                "La página de Natura tiene otro diseño y está menos adaptada."
+            ]
         },
         "multilingual": {
-            "title": "Multilingüismo e Inclusión Lingüística",
-            "description": "La plataforma respeta la realidad lingüística del País Vasco y la diversidad del alumnado:",
-            "basque": "Euskera: Interfaz completa en euskera batua",
-            "spanish": "Castellano: Interfaz completa en español",
-            "arabic": "Árabe: Soporte RTL (derecha a izquierda) para estudiantes de origen árabe",
-            "glossary": "Glosario matemático multilingüe con definiciones contextuales",
-            "cultural": "Contenido culturalmente relevante (contexto vasco)"
+            "title": "Cuatro idiomas",
+            "items": [
+                "Todas las unidades de matemáticas están en euskera, castellano, inglés y árabe.",
+                "En árabe, la página se lee de derecha a izquierda, y las fórmulas, de izquierda a derecha.",
+                "Puedes cambiar de idioma en cualquier momento sin perder el progreso."
+            ]
         },
         "keyboard": {
-            "title": "Atajos de Teclado",
-            "shortcut": "Atajo",
-            "function": "Función",
-            "tab": "Navegar al siguiente elemento interactivo",
-            "shiftTab": "Navegar al elemento anterior",
-            "enter": "Activar botón o enlace seleccionado",
+            "title": "Usar la web con el teclado",
+            "shortcut": "Tecla",
+            "function": "Qué hace",
+            "tab": "Ir al siguiente botón, enlace o casilla",
+            "shiftTab": "Volver al anterior",
+            "enter": "Pulsar el botón elegido (Enter también abre los enlaces)",
             "spaceKey": "Espacio",
-            "escape": "Cerrar diálogos o cancelar acción",
-            "arrows": "Ajustar valores en controles deslizantes"
+            "escape": "Cerrar un menú, un dibujo ampliado o las traducciones de una palabra",
+            "arrows": "Cambiar el valor de un control deslizante o pasar de una pestaña a otra"
         },
         "help": {
-            "title": "¿Necesitas ayuda de accesibilidad?",
-            "description": "Si encuentras barreras de accesibilidad o necesitas adaptaciones específicas, contacta con el equipo de soporte. Estamos comprometidos con la igualdad de oportunidades en el acceso a la educación matemática."
+            "title": "¿Algo no te funciona bien?",
+            "description": "Cuéntaselo a tu profesor o profesora. Casi siempre hay otra manera de trabajar el mismo tema: la lección, los ejercicios o el resumen de la unidad, que también se puede imprimir."
         }
     },
     "common": {
+        "tagline": "Matemáticas con sentido",
+        "skipToContent": "Saltar al contenido",
         "language": "Idioma",
         "spanish": "Castellano",
         "basque": "Euskera",

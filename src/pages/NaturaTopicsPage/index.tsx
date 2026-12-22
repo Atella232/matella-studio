@@ -1,7 +1,7 @@
 import { Navigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { SubjectCard } from '../../components/common/SubjectCard'
-import { getNaturaCourseById } from '../../data/naturaCourses'
+import { availableNaturaCourses, getNaturaCourseById } from '../../data/naturaCourses'
 import { fixMaybeText } from '../../utils/fixText'
 import '../TopicsPage/TopicsPage.css'
 
@@ -56,9 +56,12 @@ export function NaturaTopicsPage() {
             <div className="container">
                 <header className="topics-header">
                     <div className="topics-breadcrumb">
-                        <a href="#/">{t('subjects.natura.title')}</a>
+                        <a href="#/">{t('nav.home')}</a>
                         <span className="separator">/</span>
-                        <a href="#/natura">{fixMaybeText(t('subjects.natura.title'))}</a>
+                        {/* With a single course, the page of Natura is this one */}
+                        {availableNaturaCourses.length > 1
+                            ? <a href="#/natura">{fixMaybeText(t('subjects.natura.title'))}</a>
+                            : <span>{fixMaybeText(t('subjects.natura.title'))}</span>}
                     </div>
                     <h1 style={{ '--course-color': course.color } as React.CSSProperties}>
                         {fixMaybeText(getCourseName())}
