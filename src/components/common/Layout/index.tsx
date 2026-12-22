@@ -2,6 +2,7 @@ import { Suspense, useEffect, useLayoutEffect } from 'react'
 import { Link, Outlet, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Navigation } from '../Navigation'
+import { ShareLink } from '../ShareLink'
 import { isUnitV2Path } from '../../../features/unit-v2/paths'
 import { unitBasePath } from '../../../features/unit-v2/routing'
 import { pageTitle } from './pageTitle'
@@ -33,7 +34,9 @@ export function Layout() {
         if (!isPrototypeRoute) document.title = pageTitle(location.pathname, i18n.language, t)
     }, [isPrototypeRoute, location.pathname, i18n.language, t])
 
-    usePageScroll(isPrototypeRoute ? unitBasePath(location.pathname) : isImmersiveRoute ? 'natura' : location.pathname)
+    // The progress page takes the code out of its address when it has used it: it is still the same page
+    const isProgressPage = location.pathname.startsWith('/progreso')
+    usePageScroll(isPrototypeRoute ? unitBasePath(location.pathname) : isImmersiveRoute ? 'natura' : isProgressPage ? '/progreso' : location.pathname)
 
     const content = (
         <Suspense fallback={<span className="sr-only" role="status" aria-live="polite">…</span>}>
@@ -74,10 +77,13 @@ export function Layout() {
                     <div className="container">
                         <p>{t('footer.copyright')}</p>
                         <nav className="footer-nav" aria-label="Matella">
+                            {!isClassicTheme && <Link to="/progreso">{t('footer.progress')}</Link>}
                             <Link to="/accesibilidad">{t('footer.accessibility')}</Link>
                             <Link to="/privacidad">{t('footer.privacy')}</Link>
                             <Link to="/creditos">{t('footer.credits')}</Link>
                         </nav>
+                        {/* The address of this page would carry the code of whoever is reading it */}
+                        {!isClassicTheme && !isProgressPage && <ShareLink language={i18n.language} />}
                     </div>
                 </footer>
             )}

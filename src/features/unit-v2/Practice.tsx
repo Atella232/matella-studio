@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { handleTabArrow } from './tabs'
 import { MathText } from '../../components/MathText'
 import { checkAnswer } from './math/fraction'
+import { PrintExercises } from './PrintExercises'
 import { englishDigits } from '../../utils/numberFormat'
 import type { PracticeMode } from './routing'
 import {
@@ -127,6 +128,7 @@ function ExerciseBank({
                 </div>
                 <strong>{completedIds.length} / {total}</strong>
             </div>
+            <PrintExercises key={section.id} unit={unit} title={section.title} items={items} language={language} />
 
             <div className="fraction-v2-bank-grid">
                 {items.map((item) => {

@@ -39,6 +39,15 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Título de Zatikiak 5:** en YouTube se llama «Zenbat da 120ren 3/8?», pero el vídeo pregunta por 80 y el %35. En la web lleva el título de su portada.
 - **Buscador:** un tema cuyo nombre entero encaja va antes que otro que solo tiene la palabra dentro («zatiki» → Zatikiak).
 
+## Bloque 5 (rama `feat/herramientas-clase`, sin publicar)
+
+- **Enlace con idioma:** `?lang=eu|es|en|ar` antes de la almohadilla (`https://matella.net/?lang=ar#/matematika/...`). `src/i18n/language.ts` lo lee, `src/i18n/index.ts` lo guarda como si se hubiera elegido a mano y lo quita de la dirección antes de que arranque el router. Sin él, la primera visita sigue en euskera. Es el enlace que conviene poner en cada cuenta de Instagram.
+- **Copiar el enlace de la página:** `components/common/ShareLink`, al final de cada sección de las unidades y en el pie. No sale en Natura ni en `/progreso`.
+- **Imprimir ejercicios:** `unit-v2/PrintExercises.tsx`. Imprime lo que se ve (tema y dificultad elegidos), con hueco para trabajar según la dificultad; las soluciones son una casilla aparte y van en otra hoja. La hoja cuelga de `body` y la página se pliega con altura 0: con `display: none` se perderían piezas que los dibujos comparten.
+- **Llevar el progreso:** página `/progreso` y `unit-v2/progressCode.ts`. El código (`M1~control~unidad~…`) lleva lecciones, ejercicios, retos, laboratorio y juegos hechos; nunca nombres, respuestas ni récords. Solo suma: no borra nada del otro dispositivo, y un enlace enseña lo que trae antes de añadirlo. **Las unidades y lecciones van con un nombre corto calculado de su clave y su id: no cambies esos ids** (un código antiguo dejaría de encontrarlos). Un test vigila que no se repitan.
+- **QR:** `src/utils/qrCode.ts`, propio (sin paquetes), hasta 1273 letras: unas ocho unidades terminadas. Con más, la página da solo el enlace y el código. Comprobado con el lector del Mac en 12 tamaños.
+- **Tests:** `tests/class-tools.test.ts`.
+
 ## Trucos
 
 - En árabe, un porcentaje detrás de una palabra se ve al revés (%35): `formatPercent` lo aísla.

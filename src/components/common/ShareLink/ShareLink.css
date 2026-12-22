@@ -1,0 +1,57 @@
+/* A discreet button, like a link, at the end of the page */
+.share-link {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 12px;
+    max-width: 100%;
+    font-size: 15px;
+}
+
+.share-link > button {
+    min-height: 32px;
+    padding: 6px 0;
+    border: 0;
+    color: var(--muted);
+    background: none;
+    font: inherit;
+    text-align: start;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.share-link > [role="status"]:not(:empty) {
+    padding: 3px 12px;
+    border-radius: 999px;
+    color: #1f6443;
+    background: #d6eddf;
+    font-weight: 700;
+}
+
+.share-link label {
+    display: grid;
+    flex-basis: 100%;
+    gap: 4px;
+}
+
+.share-link input {
+    width: min(100%, 420px);
+    padding: 8px 10px;
+    border: 1.5px solid var(--ink);
+    border-radius: 10px;
+    font: inherit;
+}
+
+.fraction-v2-page-tools {
+    margin-top: 32px;
+    padding-top: 14px;
+    border-top: 1.5px solid var(--line);
+}
+
+@media print {
+    .share-link,
+    .fraction-v2-page-tools {
+        display: none;
+    }
+}

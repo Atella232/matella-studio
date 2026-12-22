@@ -2,6 +2,7 @@ import { useEffect, useState, type CSSProperties } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { MathText } from '../../components/MathText'
+import { ShareLink } from '../../components/common/ShareLink'
 import { DiagnosticQuiz } from './Diagnostic'
 import { Icon } from './icons'
 import { FitMath, LessonCases, LessonFigure, LessonMistakeBox, LessonSteps } from './LessonExtras'
@@ -258,6 +259,7 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
                     completedIds: playProgress.ids,
                     onComplete: playProgress.addId
                 })}
+                <div className="fraction-v2-page-tools"><ShareLink language={language} /></div>
             </main>
         </div>
     )
@@ -397,6 +399,7 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
 
                 <div className="fraction-v2-route-footer">
                     <nav aria-label={l({ eu: 'Informazio legala', es: 'Información legal', en: 'Legal information', ar: 'معلومات قانونية' })}>
+                        <Link to="/progreso">{t('footer.progress')}</Link>
                         <Link to="/accesibilidad">{t('footer.accessibility')}</Link>
                         <Link to="/privacidad">{t('footer.privacy')}</Link>
                         <Link to="/creditos">{t('footer.credits')}</Link>

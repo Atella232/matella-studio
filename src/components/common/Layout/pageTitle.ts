@@ -27,6 +27,7 @@ export function pageTitle(pathname: string, language: string, t: (key: string) =
         return titled(...[topic && nameIn(language, topic), course && nameIn(language, course), t('subjects.natura.title')].filter((part) => part !== undefined))
     }
     if (subject === 'accesibilidad') return titled(t('footer.accessibility'))
+    if (subject === 'progreso') return titled(t('footer.progress'))
     if (subject === 'privacidad') return titled(t('footer.privacy'))
     if (subject === 'creditos') return titled(t('footer.credits'))
     return home

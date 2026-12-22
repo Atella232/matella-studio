@@ -10,6 +10,7 @@ import { RouteError } from '../components/common/RouteError'
 const ZenbakiOsoakDBH2Page = lazy(() => import('../pages/dbh2-zenbaki-osoak').then((module) => ({ default: module.ZenbakiOsoakPage })))
 const ZatigarritasunaDBH2Page = lazy(() => import('../pages/dbh2-zatigarritasuna').then((module) => ({ default: module.ZatigarritasunaPage })))
 const ZatikiakPrototypePage = lazy(() => import('../pages/dbh2-zatikiak-prototype').then((module) => ({ default: module.ZatikiakPrototypePage })))
+const ProgressPage = lazy(() => import('../pages/ProgressPage').then((module) => ({ default: module.ProgressPage })))
 const PrivacyPage = lazy(() => import('../pages/LegalPages').then((module) => ({ default: module.PrivacyPage })))
 const CreditsPage = lazy(() => import('../pages/LegalPages').then((module) => ({ default: module.CreditsPage })))
 
@@ -724,6 +725,11 @@ export const router = createHashRouter([
                     {
                         path: 'accesibilidad',
                         element: <AccessibilityPage />,
+                    },
+                    // Without a code to give one away; with it, to bring the progress of another device
+                    {
+                        path: 'progreso/:code?',
+                        element: <ProgressPage />,
                     },
                     {
                         path: 'privacidad',

@@ -1768,6 +1768,7 @@
         "home": "Volver al inicio"
     },
     "footer": {
+        "progress": "Llevar el progreso a otro dispositivo",
         "copyright": "© 2026 Matella - País Vasco",
         "accessibility": "Accesibilidad",
         "privacy": "Privacidad",
