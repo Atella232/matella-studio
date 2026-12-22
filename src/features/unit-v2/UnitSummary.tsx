@@ -2,6 +2,7 @@ import { MathText } from '../../components/MathText'
 import { Icon } from './icons'
 import { LessonMistakeBox } from './LessonExtras'
 import { LessonDefinitions } from './LessonTexts'
+import { NextUnit } from './NextUnit'
 import { summaryTitle } from './routing'
 import { pickText, type LocalizedText, type UnitDefinition, type UnitLanguage } from './types'
 import './UnitSummary.css'
@@ -10,8 +11,10 @@ import './UnitSummary.css'
  * The whole unit on one page, to revise or print: stage by stage, every lesson with its definitions, its key
  * idea and its typical mistake, when it has them. The example boxes stay in the lessons.
  */
-export function UnitSummary({ unit, language, learnedIds, onOpenTopic }: {
+export function UnitSummary({ unit, address, language, learnedIds, onOpenTopic }: {
     unit: UnitDefinition
+    /** Address of the unit, to know which one comes next */
+    address: string
     language: UnitLanguage
     learnedIds: string[]
     onOpenTopic: (id: string) => void
@@ -46,6 +49,7 @@ export function UnitSummary({ unit, language, learnedIds, onOpenTopic }: {
                     </ol>
                 </section>
             ))}
+            <NextUnit address={address} language={language} />
         </article>
     )
 }

@@ -3,7 +3,9 @@ import { Link, Outlet, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Navigation } from '../Navigation'
 import { isUnitV2Path } from '../../../features/unit-v2/paths'
+import { unitBasePath } from '../../../features/unit-v2/routing'
 import { pageTitle } from './pageTitle'
+import { usePageScroll } from './usePageScroll'
 import './Layout.css'
 import './SkipLink.css'
 
@@ -30,6 +32,8 @@ export function Layout() {
     useEffect(() => {
         if (!isPrototypeRoute) document.title = pageTitle(location.pathname, i18n.language, t)
     }, [isPrototypeRoute, location.pathname, i18n.language, t])
+
+    usePageScroll(isPrototypeRoute ? unitBasePath(location.pathname) : isImmersiveRoute ? 'natura' : location.pathname)
 
     const content = (
         <Suspense fallback={<span className="sr-only" role="status" aria-live="polite">…</span>}>

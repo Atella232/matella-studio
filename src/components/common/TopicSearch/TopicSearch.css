@@ -1,0 +1,165 @@
+/* The search box of the home page and of the maths courses, with its results under it */
+.topic-search {
+    max-width: 880px;
+    margin: 0 auto clamp(28px, 4vw, 44px);
+}
+
+.topic-search label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--ink);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.topic-search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 58px;
+    padding-inline: 18px 8px;
+    border: 2px solid var(--ink);
+    border-radius: 16px;
+    color: var(--ink);
+    background: var(--card);
+}
+
+.topic-search-box:has(input:focus) {
+    outline: 3px solid var(--blue);
+    outline-offset: 2px;
+}
+
+.topic-search-box > svg {
+    flex-shrink: 0;
+}
+
+.topic-search-box input {
+    flex: 1;
+    min-width: 0;
+    height: 54px;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    color: var(--ink);
+    background: transparent;
+    font-family: inherit;
+    /* Under 16 px an iPhone zooms the page when the box is tapped */
+    font-size: 18px;
+}
+
+/* The whole box shows the focus, not the text field inside it */
+:root .topic-search-box input:is(:focus, :focus-visible) {
+    border: 0;
+    outline: 0;
+    box-shadow: none;
+}
+
+.topic-search-box input::placeholder {
+    color: var(--muted);
+    opacity: 1;
+}
+
+.topic-search-box button {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 12px;
+    color: var(--ink);
+    background: transparent;
+    cursor: pointer;
+}
+
+.topic-search-box button:hover {
+    background: var(--paper-deep);
+}
+
+.topic-search-status {
+    margin: 12px 0 0;
+    color: var(--ink-soft);
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.topic-search-status:empty {
+    margin: 0;
+}
+
+.topic-search-results h2 {
+    margin: 18px 0 8px;
+    color: var(--ink);
+    font-size: 20px;
+}
+
+.topic-search-results ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.topic-search-result {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 100%;
+    min-height: 60px;
+    padding: 10px 14px;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 14px;
+    color: var(--ink);
+    background: var(--card);
+    text-decoration: none;
+}
+
+.topic-search-result:is(:hover, :focus-visible) {
+    border-color: var(--ink);
+    color: var(--ink);
+    background: var(--paper-note);
+}
+
+.topic-search-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border: 1.5px solid var(--ink);
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--card-color, var(--blue)) 24%, var(--card));
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.topic-search-result strong,
+.topic-search-result small {
+    display: block;
+    line-height: 1.3;
+}
+
+.topic-search-result strong {
+    font-size: 16px;
+}
+
+.topic-search-result small {
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.topic-search-more {
+    margin: 14px 0 0;
+    color: var(--ink-soft);
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .topic-search-results ul {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

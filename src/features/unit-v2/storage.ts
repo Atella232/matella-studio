@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-function readList(key: string, fallbackKey?: string): unknown[] {
+export function readList(key: string, fallbackKey?: string): unknown[] {
     try {
         const stored = localStorage.getItem(key) ?? (fallbackKey ? localStorage.getItem(fallbackKey) : null)
         if (!stored) return []

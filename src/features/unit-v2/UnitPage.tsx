@@ -12,6 +12,8 @@ import { LessonVocabulary, LessonWhyBox } from './LessonWords'
 import { UnitSummary } from './UnitSummary'
 import { PracticeArea, PracticeDeck } from './Practice'
 import { isSummaryDetail, parseUnitPath, summarySlugs, summaryTitle, unitBasePath, unitPathFor, type PracticeMode } from './routing'
+import { unitProgress } from './progress'
+import { forgetUnit, rememberPlace } from './recent'
 import { useStoredIds, useStoredTopics } from './storage'
 import {
     availableSections,
@@ -66,6 +68,9 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
         return () => { document.title = previousTitle }
     }, [language, unit.documentTitle])
 
+    // The home page offers to go on from here
+    useEffect(() => rememberPlace(location.pathname), [location.pathname])
+
     const scrollToTop = () => {
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
         window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' })
@@ -93,6 +98,7 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
         challengeProgress.reset()
         playProgress.reset()
         labProgress.reset()
+        forgetUnit(basePath)
         if (unit.games?.recordsKey) {
             try {
                 localStorage.removeItem(unit.games.recordsKey)
@@ -104,10 +110,20 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
 
     const gameIds = unit.games?.progressIds ?? []
     const labIds = unit.lab?.progressIds ?? []
-    const completedGoals = diagnosticProgress.ids.length + learned.ids.length + practiceProgress.ids.length + bankProgress.ids.length + challengeProgress.ids.length
-        + playProgress.ids.filter((id) => gameIds.includes(id)).length
-        + labProgress.ids.filter((id) => labIds.includes(id)).length
-    const progress = Math.min(100, Math.round((completedGoals / Math.max(1, totalGoals(unit))) * 100))
+    const { done: completedGoals, percent: progress } = unitProgress({
+        lessons: unit.topics.map((topic) => topic.id),
+        games: gameIds,
+        lab: labIds,
+        other: totalGoals(unit) - unit.topics.length - gameIds.length - labIds.length
+    }, {
+        diagnostic: diagnosticProgress.ids,
+        learned: learned.ids,
+        practice: practiceProgress.ids,
+        bank: bankProgress.ids,
+        challenges: challengeProgress.ids,
+        play: playProgress.ids,
+        lab: labProgress.ids
+    })
     const recommendedTopic = unit.topics.find((topic) => !learned.ids.includes(topic.id)) ?? unit.topics[unit.topics.length - 1]
 
     const unitTitle = l(unit.title)
@@ -456,7 +472,7 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
                 </label>
 
                 {showSummary ? (
-                    <UnitSummary unit={unit} language={language} learnedIds={learned.ids} onOpenTopic={selectTopic} />
+                    <UnitSummary unit={unit} address={basePath} language={language} learnedIds={learned.ids} onOpenTopic={selectTopic} />
                 ) : (
                 <article className="fraction-v2-lesson" data-stage={currentTopic.stage} data-tone={currentTone} aria-labelledby="fraction-v2-lesson-title">
                     <div className="fraction-v2-lesson-meta">

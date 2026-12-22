@@ -1,5 +1,7 @@
 import { useTranslation } from 'react-i18next'
+import { ContinueLearning } from '../../components/common/ContinueLearning'
 import { SubjectCard } from '../../components/common/SubjectCard'
+import { TopicSearch } from '../../components/common/TopicSearch'
 import './SubjectsPage.css'
 
 export function SubjectsPage() {
@@ -12,6 +14,9 @@ export function SubjectsPage() {
                     <h1>{t('subjects.title')}</h1>
                     <p className="subjects-subtitle">{t('subjects.subtitle')}</p>
                 </header>
+
+                <ContinueLearning />
+                <TopicSearch />
 
                 <div className="subjects-grid">
                     <SubjectCard

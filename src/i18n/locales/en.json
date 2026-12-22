@@ -38,7 +38,26 @@
     "topics": {
         "subtitle": "{{count}} topics available",
         "available": "Available",
-        "comingSoon": "Coming soon"
+        "comingSoon": "Coming soon",
+        "lessons_one": "1 lesson",
+        "lessons_other": "{{count}} lessons",
+        "done": "{{percent}} done",
+        "completed": "Completed"
+    },
+    "resume": {
+        "title": "Carry on where you left off",
+        "lesson": "Lesson {{number}}"
+    },
+    "finder": {
+        "label": "Search for a topic or a lesson",
+        "placeholder": "For example: fractions 2 ESO",
+        "clear": "Clear the search",
+        "topics": "Topics",
+        "lessons": "Lessons",
+        "count_one": "1 result",
+        "count_other": "{{count}} results",
+        "none": "We found nothing for “{{query}}”. Try another word or choose your course.",
+        "more": "There are more results. Add another word or the course to see fewer."
     },
     "home": {
         "title": "Fractions ESO",

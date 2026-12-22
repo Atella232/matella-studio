@@ -38,7 +38,26 @@
     "topics": {
         "subtitle": "{{count}} temas disponibles",
         "available": "Disponible",
-        "comingSoon": "Próximamente"
+        "comingSoon": "Próximamente",
+        "lessons_one": "1 lección",
+        "lessons_other": "{{count}} lecciones",
+        "done": "{{percent}} hecho",
+        "completed": "Completado"
+    },
+    "resume": {
+        "title": "Sigue donde lo dejaste",
+        "lesson": "Lección {{number}}"
+    },
+    "finder": {
+        "label": "Busca un tema o una lección",
+        "placeholder": "Por ejemplo: fracciones 2 ESO",
+        "clear": "Borrar la búsqueda",
+        "topics": "Temas",
+        "lessons": "Lecciones",
+        "count_one": "1 resultado",
+        "count_other": "{{count}} resultados",
+        "none": "No hemos encontrado nada con «{{query}}». Prueba con otra palabra o elige tu curso.",
+        "more": "Hay más resultados. Añade otra palabra o el curso para ver menos."
     },
     "home": {
         "title": "Fracciones ESO",

@@ -1,0 +1,21 @@
+/* How much of the unit is done, under the description of its card */
+.subject-card-progress {
+    display: block;
+    height: 10px;
+    margin-top: 8px;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    overflow: hidden;
+    background: var(--card);
+}
+
+.subject-card-progress > span {
+    display: block;
+    height: 100%;
+    border-inline-end: 1.5px solid var(--ink);
+    background: var(--card-color, var(--green));
+}
+
+.subject-card-progress > span[style*="100%"] {
+    border-inline-end: 0;
+}

@@ -38,7 +38,26 @@
     "topics": {
         "subtitle": "{{count}} gai eskuragarri",
         "available": "Eskuragarri",
-        "comingSoon": "Laster"
+        "comingSoon": "Laster",
+        "lessons_one": "Ikasgai 1",
+        "lessons_other": "{{count}} ikasgai",
+        "done": "{{percent}} eginda",
+        "completed": "Osatuta"
+    },
+    "resume": {
+        "title": "Jarraitu utzi zenuen lekutik",
+        "lesson": "{{number}}. ikasgaia"
+    },
+    "finder": {
+        "label": "Bilatu gai edo ikasgai bat",
+        "placeholder": "Adibidez: zatikiak DBH 2",
+        "clear": "Ezabatu bilaketa",
+        "topics": "Gaiak",
+        "lessons": "Ikasgaiak",
+        "count_one": "Emaitza 1",
+        "count_other": "{{count}} emaitza",
+        "none": "Ez dugu ezer aurkitu: «{{query}}». Saiatu beste hitz batekin edo aukeratu zure ikastaroa.",
+        "more": "Emaitza gehiago daude. Gehitu beste hitz bat edo ikastaroa, gutxiago ikusteko."
     },
     "home": {
         "title": "Zatikiak DBH",

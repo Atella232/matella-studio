@@ -2,12 +2,15 @@ import { useParams, Navigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { SubjectCard } from '../../components/common/SubjectCard'
 import { getCourseById } from '../../data/courses'
+import { overviewOf, useUnitIndex } from '../../features/unit-v2/overview'
 import { fixMaybeText } from '../../utils/fixText'
+import { formatPercent } from '../../utils/numberFormat'
 import './TopicsPage.css'
 
 export function TopicsPage() {
     const { courseId } = useParams<{ courseId: string }>()
     const { t, i18n } = useTranslation()
+    const index = useUnitIndex()
 
     const course = courseId ? getCourseById(courseId) : undefined
 
@@ -32,6 +35,18 @@ export function TopicsPage() {
             case 'en': return topic.nameEn
             default: return topic.name
         }
+    }
+
+    /** What the card says under the name: how many lessons there are, or how much is already done */
+    const statusOf = (topic: typeof course.topics[0]): { description: string; progress?: number } => {
+        if (!topic.active) return { description: t('topics.comingSoon') }
+        const overview = index && overviewOf(index, `/matematika/${course.id}/${topic.id}`)
+        // A no-break space keeps the height of the line until the index arrives
+        if (!overview) return { description: index ? t('topics.available') : '\u00a0' }
+        const { done, percent } = overview.progress
+        if (done === 0) return { description: t('topics.lessons', { count: overview.lessons.length }) }
+        if (percent === 100) return { description: `✓ ${t('topics.completed')}`, progress: 100 }
+        return { description: t('topics.done', { percent: formatPercent(percent, i18n.language) }), progress: percent }
     }
 
     return (
@@ -62,7 +77,7 @@ export function TopicsPage() {
                                 to={topic.active ? `/matematika/${courseId}/${topic.id}` : undefined}
                                 icon={topic.icon}
                                 title={fixMaybeText(getTopicName(topic))}
-                                description={topic.active ? t('topics.available') : t('topics.comingSoon')}
+                                {...statusOf(topic)}
                                 color={course.color}
                                 disabled={!topic.active}
                                 disabledLabel={t('subjects.comingSoon')}

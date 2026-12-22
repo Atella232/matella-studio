@@ -10,6 +10,7 @@ El dueño habla castellano: contéstale en castellano y con palabras sencillas.
 - `npm test`: `node --test` con archivos `.ts`; necesita Node 22.18 o superior (en el Mac se usa 22.21).
 - `npm run lint`
 - `npm run build`
+- `npm run index`: rehace el índice de unidades y lecciones que usan las tarjetas y el buscador. Ejecútalo al crear una unidad o al cambiar títulos, vocabulario, juegos, laboratorio o número de ejercicios; `npm test` avisa si falta.
 - `npm run deploy`: publica para los alumnos. **Nunca sin el visto bueno del dueño.**
 
 ## Forma de trabajar

@@ -3,7 +3,7 @@
 Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques, en el orden recomendado:
 
 1. **Arreglos visibles** (hecho y publicado el 2026-12-22)
-2. **Encontrar y retomar:** buscador de temas, «Sigue donde lo dejaste» en la portada, progreso en cada tarjeta (ahora todas dicen «Disponible»), enlace a la unidad siguiente al acabar el resumen.
+2. **Encontrar y retomar** (hecho en la rama `feat/encontrar-y-retomar`, sin publicar): buscador, «Sigue donde lo dejaste», progreso en cada tarjeta, enlace a la unidad siguiente.
 3. **Vídeos en las lecciones:** empezar por los 15 en euskera de YouTube (Zenbaki osoak, Zatigarritasuna y Zatikiak de 2.º), cargados solo al pulsarlos.
 5. **Herramientas para clase:** enlaces con idioma, imprimir ejercicios, pasar el progreso a otro dispositivo con un código.
 4. **Aparecer en Google:** una dirección propia por tema e idioma sin romper los enlaces `#/...`.
@@ -21,7 +21,20 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Lectores de pantalla:** botón «Saltar al contenido» (`SkipLink.css`), un solo `<main>` por página, apartados de la lección como encabezados de nivel 2 (`role="heading"`, sin cambio visual), Esc cierra los menús.
 - **Tests:** `tests/site-shell.test.ts`.
 
+## Bloque 2 (rama `feat/encontrar-y-retomar`, sin publicar)
+
+- **Índice de unidades:** `npm run index` (`scripts/unit-index.mjs`, ~3 s) empaqueta las 108 páginas con esbuild, lee cada `unit` y escribe `src/data/unitIndex.json` (clave de guardado, lecciones y metas) y `src/data/lessons/<idioma>.json` (títulos y palabras clave). Se cargan solo cuando hacen falta: 15 KB el índice y unos 30 KB cada idioma. `tests/find-and-resume.test.ts` falla si no está al día.
+- **Progreso:** la cuenta está en un solo sitio, `unit-v2/progress.ts`; la usan el círculo de la unidad y las tarjetas (`unit-v2/overview.ts`). 0 % solo si no hay nada hecho y 100 % solo si está todo. Una unidad solo abierta deja listas vacías en el navegador: eso no es haber empezado.
+- **Sigue donde lo dejaste:** `ContinueLearning` en la portada, dos unidades como mucho. El último sitio de cada unidad se guarda en `matella-recent` (`unit-v2/recent.ts`); la página de entrada de la unidad no cuenta. Quien ya tenía progreso de antes ve su primera lección sin hacer. «Reiniciar el progreso» borra también ese sitio. El aviso de privacidad lo dice.
+- **Buscador:** `TopicSearch` en la portada y en `/matematika`. Temas en los cuatro idiomas y lecciones en el que se usa; si no encuentra nada, mira los otros idiomas y luego perdona una letra. La lógica está en `search.ts`, sin React.
+- **Unidad siguiente:** `unit-v2/NextUnit.tsx`, al final del resumen; no se imprime. El orden es el de `src/data/courses.ts`.
+- **Desplazamiento:** `Layout/usePageScroll.ts`. Una página nueva empieza arriba y Atrás vuelve al punto exacto; dentro de una unidad no interviene.
+- **Menú a 375 px:** los tres botones de la portada caben en los cuatro idiomas (también a 360). En la página de temas con nombre de curso largo la fila sigue deslizándose.
+
 ## Trucos
+
+- En árabe, un porcentaje detrás de una palabra se ve al revés (%35): `formatPercent` lo aísla.
+- Con el panel del navegador oculto casi no llegan los avisos de desplazamiento: para probarlo hay que mirar la posición, no esperar al evento.
 
 - `npm run lint` tarda más de 7 minutos en el Mac porque entra en `.claude/worktrees`. Con `npx eslint src/... tests` por partes tarda minuto y medio.
 - No lances a la vez el build, los tests y varias partes del lint: el build pasó de 17 s a 2 min 22 s.
@@ -29,6 +42,5 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 
 ## En curso
 
-- Bloque 1 cerrado. El siguiente es el 2 (encontrar y retomar), cuando lo pida el dueño.
-- Para el bloque 2: en euskera, a 375 px, la flecha del menú «Natura» queda cortada a la derecha.
+- Bloque 2 hecho en su rama; falta el visto bueno del dueño para publicar. Después, el 3 (vídeos en las lecciones), cuando lo pida.
 - Pendiente del dueño: si quiere una dirección de contacto en la página de accesibilidad.

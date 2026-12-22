@@ -1,0 +1,114 @@
+/* The end of the unit summary: the next unit of the course. It is not printed */
+.next-unit {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    justify-items: start;
+    padding-top: 28px;
+    border-top: 2px dashed var(--line-strong);
+}
+
+.next-unit-main {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: min(100%, 520px);
+    padding: 16px 20px;
+    border: 2px solid var(--ink);
+    border-radius: 16px;
+    color: var(--ink);
+    background: var(--card);
+    box-shadow: 4px 4px 0 var(--mustard);
+    text-decoration: none;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.next-unit-main:hover {
+    color: var(--ink);
+    box-shadow: 6px 6px 0 var(--mustard);
+    transform: translate(-2px, -2px);
+}
+
+.next-unit-main > span:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+}
+
+.next-unit-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    border: 2px solid var(--ink);
+    border-radius: 13px;
+    background: var(--mustard-tint);
+    font-size: 1.5rem;
+}
+
+.next-unit small,
+.next-unit strong {
+    display: block;
+}
+
+.next-unit small {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.next-unit strong {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+}
+
+.next-unit-arrow {
+    font-size: 1.4rem;
+}
+
+[dir="rtl"] .next-unit-arrow {
+    transform: scaleX(-1);
+}
+
+.fraction-v2 .next-unit p {
+    margin: 0;
+    font-size: 17px;
+}
+
+.next-unit-all {
+    padding-block: 10px;
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* The long names (Proportzionaltasuna) need the width of the arrow */
+@media (max-width: 480px) {
+    .next-unit-main {
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .next-unit strong {
+        font-size: 1.1rem;
+    }
+
+    .next-unit-arrow {
+        display: none;
+    }
+}
+
+@media print {
+    .next-unit {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .next-unit-main {
+        transition: none;
+    }
+}

@@ -63,3 +63,14 @@ export function englishNumberText(text: string): string {
         })
         .replace(/(\d)[ \u00a0\u202f](?=\d{3}(?!\d))/g, '$1,')
 }
+
+/**
+ * A percentage as each language writes it: %35 in Basque, 35 % in Spanish (no-break space), 35% in English and
+ * Arabic. After an Arabic word the sign would jump to the other side of the number, so there it goes isolated.
+ */
+export function formatPercent(value: number, language: string): string {
+    if (language.startsWith('eu')) return `%${value}`
+    if (language.startsWith('es')) return `${value}${GROUP_SPACE}%`
+    if (language.startsWith('ar')) return `\u2066${value}%\u2069`
+    return `${value}%`
+}

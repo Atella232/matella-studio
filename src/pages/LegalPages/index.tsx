@@ -23,7 +23,7 @@ const privacyCopy: Record<LegalLanguage, LegalCopy> = {
         sections: [
             {
                 title: 'Gailuan gordetako datuak',
-                paragraphs: ['Hautatutako hizkuntza eta jarduera batzuen aurrerapena nabigatzailearen biltegiratze lokalean gordetzen dira. Informazio hori erabiltzailearen gailuan geratzen da eta nabigatzailearen ezarpenetatik ezaba daiteke.']
+                paragraphs: ['Hautatutako hizkuntza, jarduera batzuen aurrerapena eta bisitatutako azken ikasgaiak nabigatzailearen biltegiratze lokalean gordetzen dira. Informazio hori erabiltzailearen gailuan geratzen da eta nabigatzailearen ezarpenetatik ezaba daiteke.']
             },
             {
                 title: 'Kontuak eta datu pertsonalak',
@@ -42,7 +42,7 @@ const privacyCopy: Record<LegalLanguage, LegalCopy> = {
         sections: [
             {
                 title: 'Datos guardados en el dispositivo',
-                paragraphs: ['El idioma seleccionado y el progreso de algunas actividades se guardan en el almacenamiento local del navegador. Esta información permanece en el dispositivo y puede eliminarse desde la configuración del navegador.']
+                paragraphs: ['El idioma seleccionado, el progreso de algunas actividades y las últimas lecciones visitadas se guardan en el almacenamiento local del navegador. Esta información permanece en el dispositivo y puede eliminarse desde la configuración del navegador.']
             },
             {
                 title: 'Cuentas y datos personales',
@@ -61,7 +61,7 @@ const privacyCopy: Record<LegalLanguage, LegalCopy> = {
         sections: [
             {
                 title: 'Data saved on your device',
-                paragraphs: ['The language you choose and the progress of some activities are saved in the local storage of the browser. This information stays on your device and can be deleted from the browser settings.']
+                paragraphs: ['The language you choose, the progress of some activities and the last lessons you visited are saved in the local storage of the browser. This information stays on your device and can be deleted from the browser settings.']
             },
             {
                 title: 'Accounts and personal data',
@@ -80,7 +80,7 @@ const privacyCopy: Record<LegalLanguage, LegalCopy> = {
         sections: [
             {
                 title: 'البيانات المحفوظة على الجهاز',
-                paragraphs: ['تُحفظ اللغة المختارة وتقدّم بعض الأنشطة في التخزين المحلي للمتصفح. تبقى هذه المعلومات على جهاز المستخدم ويمكن حذفها من إعدادات المتصفح.']
+                paragraphs: ['تُحفظ اللغة المختارة وتقدّم بعض الأنشطة وآخر الدروس التي زرتها في التخزين المحلي للمتصفح. تبقى هذه المعلومات على جهاز المستخدم ويمكن حذفها من إعدادات المتصفح.']
             },
             {
                 title: 'الحسابات والبيانات الشخصية',

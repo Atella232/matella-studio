@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { SubjectCard } from '../../components/common/SubjectCard'
+import { TopicSearch } from '../../components/common/TopicSearch'
 import { courses } from '../../data/courses'
 import { fixMaybeText } from '../../utils/fixText'
 import './CoursesPage.css'
@@ -35,6 +36,8 @@ export function CoursesPage() {
                     <h1>{t('courses.title')}</h1>
                     <p className="courses-subtitle">{t('courses.subtitle')}</p>
                 </header>
+
+                <TopicSearch />
 
                 <div className="courses-grid">
                     {courses.map((course, index) => (

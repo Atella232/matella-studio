@@ -590,6 +590,17 @@
     }
 }
 
+/* On a phone the three buttons of the home page fit whole in every language, Basque included */
+@media (max-width: 420px) {
+    :root:not([data-theme="classic"]) .nav-list {
+        gap: 2px;
+    }
+
+    :root:not([data-theme="classic"]) .nav-link {
+        padding-inline: 7px;
+    }
+}
+
 @media (max-width: 768px) {
     :root:not([data-theme="classic"]) .header-content {
         min-height: 60px;

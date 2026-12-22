@@ -1,0 +1,108 @@
+/* «Carry on where you left off», on the home page */
+.continue-learning {
+    max-width: 880px;
+    margin: 0 auto clamp(28px, 4vw, 44px);
+}
+
+.continue-learning h2 {
+    margin: 0 0 12px;
+    color: var(--ink);
+    font-size: 24px;
+}
+
+.continue-learning ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.continue-learning-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 100%;
+    padding: 18px;
+    border: 2px solid var(--ink);
+    border-radius: 18px;
+    color: var(--ink);
+    background: var(--card);
+    box-shadow: 4px 4px 0 var(--card-color, var(--ink));
+    text-decoration: none;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.continue-learning-card:hover {
+    color: var(--ink);
+    box-shadow: 6px 6px 0 var(--card-color, var(--ink));
+    transform: translate(-2px, -2px);
+}
+
+.continue-learning-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    border: 2px solid var(--ink);
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--card-color, var(--blue)) 24%, var(--card));
+    font-size: 1.6rem;
+}
+
+.continue-learning-text {
+    display: block;
+    flex: 1;
+    min-width: 0;
+}
+
+.continue-learning-text > small,
+.continue-learning-text > strong,
+.continue-learning-place {
+    display: block;
+}
+
+.continue-learning-text > small {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.continue-learning-text > strong {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    line-height: 1.2;
+}
+
+.continue-learning-place {
+    margin-top: 4px;
+    overflow: hidden;
+    color: var(--ink-soft);
+    font-size: 15px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.continue-learning-progress {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.continue-learning-progress > .subject-card-progress {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .continue-learning-card {
+        transition: none;
+    }
+}

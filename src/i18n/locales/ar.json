@@ -38,7 +38,34 @@
   "topics": {
     "subtitle": "{{count}} مواضيع متاحة",
     "available": "متاح",
-    "comingSoon": "قريباً"
+    "comingSoon": "قريباً",
+    "lessons_zero": "لا دروس",
+    "lessons_one": "درس واحد",
+    "lessons_two": "درسان",
+    "lessons_few": "{{count}} دروس",
+    "lessons_many": "{{count}} درسًا",
+    "lessons_other": "{{count}} درس",
+    "done": "أُنجز {{percent}}",
+    "completed": "مكتمل"
+  },
+  "resume": {
+    "title": "تابع من حيث توقفت",
+    "lesson": "الدرس {{number}}"
+  },
+  "finder": {
+    "label": "ابحث عن موضوع أو درس",
+    "placeholder": "مثال: الكسور السنة الثانية",
+    "clear": "امسح البحث",
+    "topics": "المواضيع",
+    "lessons": "الدروس",
+    "count_zero": "لا نتائج",
+    "count_one": "نتيجة واحدة",
+    "count_two": "نتيجتان",
+    "count_few": "{{count}} نتائج",
+    "count_many": "{{count}} نتيجة",
+    "count_other": "{{count}} نتيجة",
+    "none": "لم نجد شيئًا عن «{{query}}». جرّب كلمة أخرى أو اختر سنتك الدراسية.",
+    "more": "توجد نتائج أخرى. أضف كلمة أو السنة الدراسية لترى نتائج أقل."
   },
   "home": {
     "title": "الكسور ESO",
