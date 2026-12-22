@@ -94,18 +94,22 @@ const topics = [
     topic,
     // In the four languages: whoever studies in one can look for the word of the textbook in another
     names: [...new Set(searchWords([topic.name, topic.nameEu, topic.nameEn, topic.nameAr].join(' ')))],
+    /** The same names, each one on its own */
+    wholeNames: [topic.name, topic.nameEu, topic.nameEn, topic.nameAr].map(queryWords),
     courseWords: courseWordsOf(course)
 }))
 
 function searchTopics(asked: string[], language: string, forgiving: boolean): TopicResult[] {
-    return topics.flatMap(({ address, course, topic, names, courseWords }) => {
+    return topics.flatMap(({ address, course, topic, names, wholeNames, courseWords }) => {
         const scores = asked.map((word) => {
             const name = bestScore(word, names, forgiving)
             return name > 0 ? name * 10 : bestScore(word, courseWords, false)
         })
         if (scores.some((score) => score === 0)) return []
         const result: TopicResult = { kind: 'topic', address, icon: topic.icon, color: course.color, title: nameIn(language, topic), course: nameIn(language, course) }
-        return [{ result, score: scores.reduce((total, score) => total + score, 0) }]
+        // «zatiki» is «Zatikiak» before «Polinomioak eta Zatiki Aljebraikoak»: nothing in the name is left over
+        const whole = wholeNames.some((name) => name.every((part) => asked.some((word) => wordScore(word, part, forgiving) > 0)))
+        return [{ result, score: scores.reduce((total, score) => total + score, whole ? 15 : 0) }]
     }).sort((a, b) => b.score - a.score).map(({ result }) => result)
 }
 

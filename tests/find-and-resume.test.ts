@@ -130,6 +130,12 @@ test('the search finds topics by name, course, other languages and without accen
     assert.deepEqual(topics('  ¿? '), [])
 })
 
+test('a topic whose whole name fits goes before one that only has the word inside', () => {
+    const first = (query: string, language: string) => searchAll(query, language).topics.slice(0, 2).map(({ address }) => address)
+    const fractions = ['/matematika/dbh1/zatikiak', '/matematika/dbh2/zatikiak']
+    for (const [query, language] of [['zatiki', 'eu'], ['zatikiak', 'eu'], ['fraccion', 'es'], ['fractions', 'en'], ['الكسور', 'ar']]) assert.deepEqual(first(query, language), fractions, query)
+})
+
 test('the search finds lessons by title and key words', () => {
     const found = (query: string, language: keyof typeof lessons) => searchAll(query, language, lessons[language]).lessons
     assert.ok(found('mcm', 'es').some(({ address }) => address === '/matematika/dbh2/divisibilidad'), 'm.c.m. without points')
