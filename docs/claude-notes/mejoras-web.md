@@ -2,14 +2,14 @@
 
 Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques, en el orden recomendado:
 
-1. **Arreglos visibles** (hecho, rama `feat/arreglos-visibles`, sin publicar)
+1. **Arreglos visibles** (hecho y publicado el 2026-12-22)
 2. **Encontrar y retomar:** buscador de temas, «Sigue donde lo dejaste» en la portada, progreso en cada tarjeta (ahora todas dicen «Disponible»), enlace a la unidad siguiente al acabar el resumen.
 3. **Vídeos en las lecciones:** empezar por los 15 en euskera de YouTube (Zenbaki osoak, Zatigarritasuna y Zatikiak de 2.º), cargados solo al pulsarlos.
 5. **Herramientas para clase:** enlaces con idioma, imprimir ejercicios, pasar el progreso a otro dispositivo con un código.
 4. **Aparecer en Google:** una dirección propia por tema e idioma sin romper los enlaces `#/...`.
 6. **Limpieza interna** (entre medias): textos de `src/i18n/locales` que ya no se usan (~80 %), lint, comprobaciones automáticas en GitHub.
 
-## Bloque 1 (2026-12-22)
+## Bloque 1 (publicado el 2026-12-22: `main` 876061af, bundle `index-DiOq10cA.js`)
 
 - **Icono:** `public/favicon.svg` (logo con anillo de papel, para pestañas oscuras), `favicon-96.png`, `apple-touch-icon.png`. Fuera `vite.svg`.
 - **Al compartir:** `public/og.png` (1200 × 630) sale de `docs/imagen-compartir/og.html`; el comando para regenerarla está dentro. Textos en `index.html`, en euskera y castellano.
@@ -29,4 +29,6 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 
 ## En curso
 
-- Bloque 1 terminado y comprobado en la rama. Falta el visto bueno del dueño para fusionar y publicar (skill `matella-publicar-y-cerrar`).
+- Bloque 1 cerrado. El siguiente es el 2 (encontrar y retomar), cuando lo pida el dueño.
+- Para el bloque 2: en euskera, a 375 px, la flecha del menú «Natura» queda cortada a la derecha.
+- Pendiente del dueño: si quiere una dirección de contacto en la página de accesibilidad.
