@@ -66,7 +66,8 @@
                     "Pantaila-irakurleek formulak irakur ditzakete.",
                     "Ikasgai askotan, hitz garrantzitsuak lau hizkuntzetan ikus daitezke.",
                     "Mugikorrean, marrazki zabalak handitu egin daitezke.",
-                    "Orria pantailaren tamainara eta nabigatzailearen zoomera egokitzen da."
+                    "Orria pantailaren tamainara eta nabigatzailearen zoomera egokitzen da.",
+                    "Ariketak eta unitate bakoitzaren laburpena inprima daitezke."
                 ]
             },
             "action": {
@@ -94,6 +95,7 @@
             "items": [
                 "Ez dago kontraste handiko modurik.",
                 "Baliteke marrazki, joko eta laborategiko tresna batzuek pantaila-irakurleentzako deskribapen osorik ez izatea.",
+                "Ikasgai batzuetako bideoak euskaraz bakarrik daude, eta ez dute pantaila-irakurleentzako deskribapenik.",
                 "Naturako orriak beste diseinu bat du, eta ez dago hain egokituta."
             ]
         },

@@ -47,7 +47,9 @@ test('every link of the pages leads somewhere', () => {
         const links = [...html.matchAll(/<a[^>]* href="([^"]+)"/g)].map(([, link]) => link)
         assert.ok(links.length > 5)
         for (const link of new Set(links)) {
-            if (link.startsWith('/?lang=')) {
+            if (link === '#main') {
+                assert.ok(html.includes('<main id="main"'))
+            } else if (link.startsWith('/?lang=')) {
                 assert.ok(link.startsWith(`/?lang=${language}#/`), link)
                 const place = link.split('#')[1]
                 const unit = unitLinks.find((item) => place === item.address || place.startsWith(`${item.address}/`))

@@ -66,7 +66,8 @@
                     "Screen readers can read the formulas.",
                     "In many lessons, you can see the key words in all four languages.",
                     "On a phone, wide drawings can be enlarged.",
-                    "The page adapts to the screen and to the browser zoom."
+                    "The page adapts to the screen and to the browser zoom.",
+                    "The exercises and the summary of each unit can be printed."
                 ]
             },
             "action": {
@@ -94,6 +95,7 @@
             "items": [
                 "There is no high-contrast mode.",
                 "Some drawings, games and lab tools may not have a full description for screen readers.",
+                "The videos in some lessons are only in Basque and have no description for screen readers.",
                 "The Science page has a different design and is less well adapted."
             ]
         },

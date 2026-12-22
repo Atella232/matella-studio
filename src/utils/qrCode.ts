@@ -1,9 +1,10 @@
 /**
- * A QR code drawn from scratch: text in bytes, error correction level L (7 %, enough for a screen), versions 1 to 25.
+ * A QR code drawn from scratch: text in bytes, error correction level L (7 %, enough for a screen), versions 1 to 20:
+ * up to 858 bytes. The bigger ones have squares too small for the camera of a phone.
  * Returns the rows of the square, true for dark; undefined if the text does not fit. It follows ISO/IEC 18004.
  */
-const ecPerBlock = [7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26]
-const blockCount = [1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12]
+const ecPerBlock = [7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28]
+const blockCount = [1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8]
 
 /** Modules left for data and error correction once the fixed patterns are drawn */
 function rawModules(version: number): number {

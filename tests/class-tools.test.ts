@@ -112,11 +112,11 @@ test('a code that is cut, changed or made up is not read', () => {
     assert.deepEqual(strange.units.map(({ address, learned, lists }) => [address, learned, lists.play, lists.lab]), [['/matematika/dbh2/zatikiak', [], [], []]])
 })
 
-test('with nothing done there is no code, and eight finished units still fit in the drawing', () => {
+test('with nothing done there is no code, and five finished units still fit in the drawing', () => {
     use(device({ [`${fractions.prefix}-learned`]: [], [`${fractions.prefix}-diagnostic`]: [] }))
     assert.equal(progressCode(index, savedUnits(index)), '')
 
-    const course = Object.entries(index).filter(([address]) => address.startsWith('/matematika/dbh2/')).slice(0, 8)
+    const course = Object.entries(index).filter(([address]) => address.startsWith('/matematika/dbh2/')).slice(0, 5)
     use(device(Object.fromEntries(course.flatMap(([, unit]) => {
         const goals = goalsOf(unit)
         const some = (count: number) => Array.from({ length: count }, (_, step) => step + 1)
@@ -127,18 +127,18 @@ test('with nothing done there is no code, and eight finished units still fit in 
         ]
     }))))
     const link = linkInLanguage(`/progreso/${progressCode(index, savedUnits(index))}`, 'es')
-    assert.equal(course.length, 8)
+    assert.equal(course.length, 5)
     // With more, the page gives only the link and the code
     assert.ok(qrCode(link), `${link.length} letters`)
 })
 
 test('the QR drawing keeps its size and its three corners', () => {
-    // Read back with the QR reader of macOS on 2026-12-22, in 12 sizes from 21 to 117
-    for (const [text, size] of [['hola', 21], ['https://matella.net/', 25], ['x'.repeat(1273), 117]] as const) {
+    // Read back with the QR reader of macOS on 2026-12-22, in 12 sizes, the ones used among them
+    for (const [text, size] of [['hola', 21], ['https://matella.net/', 25], ['x'.repeat(858), 97]] as const) {
         const rows = qrCode(text)!
         assert.equal(rows.length, size)
         const corner = (x: number, y: number) => rows.slice(y, y + 7).map((row) => row.slice(x, x + 7).map(Number).join('')).join('/')
         for (const [x, y] of [[0, 0], [size - 7, 0], [0, size - 7]]) assert.equal(corner(x, y), '1111111/1000001/1011101/1011101/1011101/1000001/1111111')
     }
-    assert.equal(qrCode('x'.repeat(1274)), undefined)
+    assert.equal(qrCode('x'.repeat(859)), undefined)
 })

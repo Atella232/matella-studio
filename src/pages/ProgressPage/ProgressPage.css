@@ -71,7 +71,7 @@
 
 .progress-take {
     display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-columns: auto minmax(240px, 1fr);
     align-items: center;
     gap: 28px;
     margin-bottom: 16px;
@@ -83,7 +83,7 @@
 
 /* Black on white in every case: that is what the cameras read best */
 .progress-qr {
-    width: 264px;
+    max-width: 100%;
     border: 2px solid var(--ink);
     border-radius: 14px;
     fill: #000;
@@ -159,7 +159,6 @@
     }
 
     .progress-qr {
-        width: min(100%, 280px);
         margin-inline: auto;
     }
 

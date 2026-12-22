@@ -71,7 +71,8 @@ function QrDrawing({ text, label }: { text: string; label: string }) {
     if (!rows) return null
     const side = rows.length + 8
     const path = rows.map((row, y) => row.map((dark, x) => dark ? `M${x + 4} ${y + 4}h1v1h-1z` : '').join('')).join('')
-    return <svg className="progress-qr" viewBox={`0 0 ${side} ${side}`} role="img" aria-label={label} shapeRendering="crispEdges"><path d={path} /></svg>
+    // At least four points per square: a camera has to tell them apart
+    return <svg className="progress-qr" style={{ width: Math.max(264, side * 4) }} viewBox={`0 0 ${side} ${side}`} role="img" aria-label={label} shapeRendering="crispEdges"><path d={path} /></svg>
 }
 
 function CodeToTake({ index, language }: { index: UnitIndex; language: UnitLanguage }) {

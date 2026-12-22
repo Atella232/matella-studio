@@ -43,6 +43,7 @@ const texts = {
     keyIdea: { eu: 'Gogoratu', es: 'Idea clave', en: 'Key idea', ar: 'الفكرة الأساسية' },
     mistake: { eu: 'Ohiko akatsa', es: 'Error típico', en: 'Common mistake', ar: 'خطأ شائع' },
     right: { eu: 'Zuzen', es: 'Lo correcto', en: 'The right way', ar: 'الصواب' },
+    skip: { eu: 'Joan edukira', es: 'Saltar al contenido', en: 'Skip to content', ar: 'انتقل إلى المحتوى' },
     languages: { eu: 'Hizkuntzak', es: 'Idiomas', en: 'Languages', ar: 'اللغات' },
     path: { eu: 'Non zaude', es: 'Dónde estás', en: 'Where you are', ar: 'أين أنت' },
     sections: { eu: 'Unitatearen atalak', es: 'Partes de la unidad', en: 'Parts of the unit', ar: 'أقسام الوحدة' }
@@ -140,11 +141,12 @@ ${languages.map((other) => `<link rel="alternate" hreflang="${other}" href="${si
 <link rel="stylesheet" href="${stylesPath}">
 ${structured.map((item) => `<script type="application/ld+json">${JSON.stringify(item).replace(/</g, '\\u003c')}</script>\n`).join('')}</head>
 <body>
+<a class="skip" href="#main">${t(texts.skip)}</a>
 <header>
 <a class="logo" href="/${language}/"><img src="/favicon.svg" alt="" width="40" height="40">Matella</a>
 <nav aria-label="${t(texts.languages)}">${languages.map((other) => `<a href="${place(other)}" hreflang="${other}" lang="${other}"${other === language ? ' aria-current="page"' : ''}>${languageNames[other]}</a>`).join('')}</nav>
 </header>
-<main>
+<main id="main" tabindex="-1">
 ${trail.length > 0 ? `<nav class="trail" aria-label="${t(texts.path)}">${crumbs.map((crumb, index) => index === crumbs.length - 1 ? `<span aria-current="page">${escape(crumb.name)}</span>` : `<a href="${crumb.at}">${escape(crumb.name)}</a>`).join('<i aria-hidden="true">/</i>')}</nav>\n` : ''}${body}
 </main>
 <footer><a href="${escape(linkInLanguage('/', language, ''))}">matella.net</a> · ${t(texts.slogan)}</footer>

@@ -66,7 +66,8 @@
                     "Los lectores de pantalla pueden leer las fórmulas.",
                     "En muchas lecciones, las palabras clave se ven en los cuatro idiomas.",
                     "En el móvil, los dibujos anchos se pueden ampliar.",
-                    "La página se adapta a la pantalla y al zoom del navegador."
+                    "La página se adapta a la pantalla y al zoom del navegador.",
+                    "Los ejercicios y el resumen de cada unidad se pueden imprimir."
                 ]
             },
             "action": {
@@ -94,6 +95,7 @@
             "items": [
                 "No hay un modo de alto contraste.",
                 "Puede que algunos dibujos, juegos y herramientas del laboratorio no tengan una descripción completa para lectores de pantalla.",
+                "Los vídeos de algunas lecciones están solo en euskera y no tienen descripción para lectores de pantalla.",
                 "La página de Natura tiene otro diseño y está menos adaptada."
             ]
         },

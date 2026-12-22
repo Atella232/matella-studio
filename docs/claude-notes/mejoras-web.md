@@ -45,7 +45,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Copiar el enlace de la página:** `components/common/ShareLink`, al final de cada sección de las unidades y en el pie. No sale en Natura ni en `/progreso`.
 - **Imprimir ejercicios:** `unit-v2/PrintExercises.tsx`. Imprime lo que se ve (tema y dificultad elegidos), con hueco para trabajar según la dificultad; las soluciones son una casilla aparte y van en otra hoja. La hoja cuelga de `body` y la página se pliega con altura 0: con `display: none` se perderían piezas que los dibujos comparten.
 - **Llevar el progreso:** página `/progreso` y `unit-v2/progressCode.ts`. El código (`M1~control~unidad~…`) lleva lecciones, ejercicios, retos, laboratorio y juegos hechos; nunca nombres, respuestas ni récords. Solo suma: no borra nada del otro dispositivo, y un enlace enseña lo que trae antes de añadirlo. **Las unidades y lecciones van con un nombre corto calculado de su clave y su id: no cambies esos ids** (un código antiguo dejaría de encontrarlos). Un test vigila que no se repitan.
-- **QR:** `src/utils/qrCode.ts`, propio (sin paquetes), hasta 1273 letras: unas ocho unidades terminadas. Con más, la página da solo el enlace y el código. Comprobado con el lector del Mac en 12 tamaños.
+- **QR:** `src/utils/qrCode.ts`, propio (sin paquetes), hasta 858 letras: unas cinco unidades terminadas (más grande, la cámara de un móvil no distinguiría los cuadritos). Con más, la página da solo el enlace y el código. Comprobado con el lector del Mac; no con un móvil de verdad.
 - **Tests:** `tests/class-tools.test.ts`.
 
 ## Bloque 4 (rama `feat/aparecer-en-google`, sin publicar)
@@ -55,6 +55,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Qué cuentan:** lo mismo que el resumen de la unidad (objetivo, definiciones, idea clave y error típico). Las explicaciones se quedan fuera porque muchas dicen «en el dibujo». Sin JavaScript y con las fórmulas en MathML: unos 30 KB por página.
 - **Carga de unidades para scripts:** `scripts/load-units.mjs`, compartido con `npm run index`.
 - **Fórmulas:** `MathText/mathHtml.ts` tiene ahora la parte sin React. De paso se corrigió `\parallel`, que salía en rojo («\paral ≤ l») en cinco unidades: la recuperación de «le» y «ge» sueltos se comía la palabra.
+- **Accesibilidad:** la página dice ahora que ejercicios y resumen se imprimen, y que los vídeos están solo en euskera y sin descripción. Las páginas de lectura tienen también «Saltar al contenido».
 - **Tests:** `tests/static-pages.test.ts` (títulos y descripciones únicos, los cuatro idiomas enlazados, ningún enlace roto, ninguna fórmula en rojo). `vite preview` enseña la portada cuando falta un archivo: para probarlas hace falta un servidor que dé 404.
 - **Lo que tiene que hacer el dueño:** dar de alta matella.net en Google Search Console y enviar `https://matella.net/sitemap.xml`. Google tarda días o semanas.
 
@@ -63,7 +64,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Textos comunes:** `src/i18n/locales` pasa de 346 a 28 KB; se descargaban enteros en la primera visita. `tests/locales.test.ts` falla si sobra o falta alguno. Los textos de una página concreta van en su propio archivo, no aquí.
 - **Código antiguo:** fuera 32 archivos anteriores a las unidades de ahora (`HomePage`, `TheoryPage`, `LabPage`, `MissionPage`, diez laboratorios y `GamesHub`) y su test (`missions-and-decimals`). Ninguna dirección llegaba a ellos; las direcciones antiguas (`/laboratorio`, `/retos`…) siguen llevando a la unidad. Se recuperan con git.
 - **Comprobaciones en GitHub:** `.github/workflows/comprobaciones.yml` pasa tests, lint y build en cada cambio de `main` y en cada pull request. No publica nada. No se ha visto funcionar: arranca al subir `main`.
-- **Copias de trabajo antiguas** (`git worktree list`, 27): no se ha borrado ninguna. 23 están limpias y ya en `main`. Las otras: `teoria-dbh1-ec106f` guarda sin confirmar `revision-teoria-dbh1.html`; `teoria-dbh4ak-d45b04` y `teoria-dbh4ap-1975c1`, un archivo de configuración cada una; `funtzioak-batx1g-6b58a8` tiene un commit que no está en `main` (e8a08497, juego «¿indeterminada o no?» solo con su primer nivel). De `tanda` ya solo queda el nombre.
+- **Copias de trabajo antiguas** (`git worktree list`, 27): no se ha borrado ninguna. 22 están limpias y ya en `main`. Las otras: `teoria-dbh1-ec106f` guarda sin confirmar `revision-teoria-dbh1.html`; `teoria-dbh4ak-d45b04` y `teoria-dbh4ap-1975c1`, un archivo de configuración cada una; `funtzioak-batx1g-6b58a8` tiene un commit que no está en `main` (e8a08497, juego «¿indeterminada o no?» solo con su primer nivel). `tanda` es solo un nombre: su carpeta ya no existe y su rama (`feat/batx1g-tanda2`) está en `main`; se quita con `git worktree prune`.
 
 ## Trucos
 
