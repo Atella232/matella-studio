@@ -10,7 +10,7 @@
   "packageManager": "npm@10.9.4",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/static-pages.mjs",
     "lint": "eslint .",
     "test": "node --test \"tests/*.test.{mjs,ts}\"",
     "preview": "vite preview",

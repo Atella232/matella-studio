@@ -48,6 +48,16 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **QR:** `src/utils/qrCode.ts`, propio (sin paquetes), hasta 1273 letras: unas ocho unidades terminadas. Con más, la página da solo el enlace y el código. Comprobado con el lector del Mac en 12 tamaños.
 - **Tests:** `tests/class-tools.test.ts`.
 
+## Bloque 4 (rama `feat/aparecer-en-google`, sin publicar)
+
+- **Qué hay:** 472 páginas de solo lectura, una por tema, curso e idioma (`https://matella.net/es/matematika/dbh2/zatikiak/`), más `sitemap.xml`, `robots.txt` y `404.html`. Las escribe `scripts/static-pages.mjs` en `dist/` al final de `npm run build` (~4 s, 15 MB); no se guardan en git.
+- **Los enlaces de siempre no cambian:** la web sigue detrás de la almohadilla. Google no ve lo que va detrás de `#`, y por eso existen estas páginas. Cada una abre la unidad en su idioma con `/?lang=es#/...`; no redirigen a nadie.
+- **Qué cuentan:** lo mismo que el resumen de la unidad (objetivo, definiciones, idea clave y error típico). Las explicaciones se quedan fuera porque muchas dicen «en el dibujo». Sin JavaScript y con las fórmulas en MathML: unos 30 KB por página.
+- **Carga de unidades para scripts:** `scripts/load-units.mjs`, compartido con `npm run index`.
+- **Fórmulas:** `MathText/mathHtml.ts` tiene ahora la parte sin React. De paso se corrigió `\parallel`, que salía en rojo («\paral ≤ l») en cinco unidades: la recuperación de «le» y «ge» sueltos se comía la palabra.
+- **Tests:** `tests/static-pages.test.ts` (títulos y descripciones únicos, los cuatro idiomas enlazados, ningún enlace roto, ninguna fórmula en rojo). `vite preview` enseña la portada cuando falta un archivo: para probarlas hace falta un servidor que dé 404.
+- **Lo que tiene que hacer el dueño:** dar de alta matella.net en Google Search Console y enviar `https://matella.net/sitemap.xml`. Google tarda días o semanas.
+
 ## Trucos
 
 - En árabe, un porcentaje detrás de una palabra se ve al revés (%35): `formatPercent` lo aísla.

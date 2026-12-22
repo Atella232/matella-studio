@@ -3,50 +3,13 @@
 //   node scripts/unit-index.mjs           writes src/data/unitIndex.json and src/data/lessons/<language>.json
 //   node scripts/unit-index.mjs --check   only says whether they are up to date (tests/unit-index.test.ts runs it)
 import fs from 'node:fs'
-import os from 'node:os'
 import path from 'node:path'
-import { createRequire } from 'node:module'
 import { fileURLToPath } from 'node:url'
-import { build } from 'esbuild'
+import { loadUnits } from './load-units.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const languages = ['eu', 'es', 'en', 'ar']
-const router = fs.readFileSync(path.join(root, 'src/router/index.tsx'), 'utf8')
-
-// The router says which component draws each address, and from which folder it comes
-const pages = new Map([...router.matchAll(/const (\w+) = lazy\(\(\) => import\('\.\.\/pages\/([^']+)'\)\.then\(\(module\) => \(\{ default: module\.(\w+) \}\)\)\)/g)]
-    .map(([, component, folder, name]) => [component, { folder, name }]))
-const routes = [...router.matchAll(/path: '(matematika\/[^':]+)\/\*',\s*element: <(\w+) \/>/g)]
-    .map(([, address, component]) => {
-        const page = pages.get(component)
-        if (!page) throw new Error(`${component} has no lazy import in the router`)
-        return { address: `/${address}`, ...page }
-    })
-
-const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'matella-index-'))
-let units
-try {
-    const outfile = path.join(temporary, 'units.cjs')
-    await build({
-        stdin: {
-            contents: routes.map(({ address, folder, name }, index) => `import { ${name} as Page${index} } from './src/pages/${folder}'\nexport const unit${index} = [${JSON.stringify(address)}, Page${index}]`).join('\n'),
-            resolveDir: root,
-            loader: 'ts'
-        },
-        bundle: true,
-        platform: 'node',
-        format: 'cjs',
-        jsx: 'automatic',
-        outfile,
-        logLevel: 'error',
-        define: { 'import.meta.env': '{"BASE_URL":"/"}' },
-        loader: { '.css': 'empty', '.woff2': 'empty', '.woff': 'empty', '.ttf': 'empty', '.svg': 'empty', '.png': 'empty' }
-    })
-    // Each page is a component without hooks that returns <UnitPage unit={…} />: calling it gives the unit
-    units = Object.values(createRequire(import.meta.url)(outfile)).map(([address, Page]) => ({ address, unit: Page().props.unit }))
-} finally {
-    fs.rmSync(temporary, { recursive: true, force: true })
-}
+const { units } = await loadUnits()
 
 /** 1, 2, 3, 7 → '1-3,7' */
 function ranges(ids) {
