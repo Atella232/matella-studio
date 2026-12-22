@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://matella.net/sitemap.xml

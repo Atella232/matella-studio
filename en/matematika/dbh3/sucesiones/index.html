@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequences (3rd ESO): theory and exercises | Matella</title>
+<meta name="description" content="Sequences, 3rd ESO: 15 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.">
+<link rel="canonical" href="https://matella.net/en/matematika/dbh3/sucesiones/">
+<link rel="alternate" hreflang="eu" href="https://matella.net/eu/matematika/dbh3/sucesiones/">
+<link rel="alternate" hreflang="es" href="https://matella.net/es/matematika/dbh3/sucesiones/">
+<link rel="alternate" hreflang="en" href="https://matella.net/en/matematika/dbh3/sucesiones/">
+<link rel="alternate" hreflang="ar" href="https://matella.net/ar/matematika/dbh3/sucesiones/">
+<link rel="alternate" hreflang="x-default" href="https://matella.net/en/matematika/dbh3/sucesiones/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matella">
+<meta property="og:url" content="https://matella.net/en/matematika/dbh3/sucesiones/">
+<meta property="og:title" content="Sequences (3rd ESO): theory and exercises">
+<meta property="og:description" content="Sequences, 3rd ESO: 15 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.">
+<meta property="og:image" content="https://matella.net/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/pages-668707e1.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Sequences · 3rd ESO","description":"Sequences, 3rd ESO: 15 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.","educationalLevel":"3rd ESO","url":"https://matella.net/en/matematika/dbh3/sucesiones/","inLanguage":"en","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Matella","url":"https://matella.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Matella","item":"https://matella.net/en/"},{"@type":"ListItem","position":2,"name":"3rd ESO","item":"https://matella.net/en/matematika/dbh3/"},{"@type":"ListItem","position":3,"name":"Sequences","item":"https://matella.net/en/matematika/dbh3/sucesiones/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="/en/"><img src="/favicon.svg" alt="" width="40" height="40">Matella</a>
+<nav aria-label="Languages"><a href="/eu/matematika/dbh3/sucesiones/" hreflang="eu" lang="eu">Euskara</a><a href="/es/matematika/dbh3/sucesiones/" hreflang="es" lang="es">Castellano</a><a href="/en/matematika/dbh3/sucesiones/" hreflang="en" lang="en" aria-current="page">English</a><a href="/ar/matematika/dbh3/sucesiones/" hreflang="ar" lang="ar">العربية</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="Where you are"><a href="/en/">Matella</a><i aria-hidden="true">/</i><a href="/en/matematika/dbh3/">3rd ESO</a><i aria-hidden="true">/</i><span aria-current="page">Sequences</span></nav>
+<h1>Sequences</h1>
+<p class="lead">From patterns to progressions: the general term and recursion, arithmetic and geometric progressions, Gauss's sum and sums that never end.</p>
+<p><a class="open" href="/?lang=en#/matematika/dbh3/sucesiones">Open the interactive unit</a></p>
+<nav class="sections" aria-label="Parts of the unit"><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria">Learn</a><a href="/?lang=en#/matematika/dbh3/sucesiones/laborategia">Lab</a><a href="/?lang=en#/matematika/dbh3/sucesiones/ariketak">Exercises</a><a href="/?lang=en#/matematika/dbh3/sucesiones/erronkak">Challenges</a><a href="/?lang=en#/matematika/dbh3/sucesiones/jokuak">Games</a></nav>
+<section class="blue">
+<h2>Sequences</h2>
+<article>
+<h3>Sequences and terms</h3>
+<p>Understand a sequence as an ordered list of numbers and recognise the position of each term.</p>
+<dl aria-label="Definitions"><dt>Sequence</dt><dd>A list of numbers written in an order: <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo separator="true">,</mo><mtext> </mtext><msub><mi>a</mi><mn>2</mn></msub><mo separator="true">,</mo><mtext> </mtext><msub><mi>a</mi><mn>3</mn></msub><mo separator="true">,</mo><mo>…</mo></mrow></semantics></math></span> Each number is a term.</dd></dl>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub></mrow></semantics></math></span>: the term in position <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span>. First look for the rule.</p>
+<p class="mistake"><b>Common mistake</b> <s>In <span class="katex"><math><semantics><mrow><mn>5</mn><mo separator="true">,</mo><mtext> </mtext><mn>8</mn><mo separator="true">,</mo><mtext> </mtext><mn>11</mn><mo separator="true">,</mo><mtext> </mtext><mn>14</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn></mrow></semantics></math></span>, because it is in second place.</s></p>
+<p class="right"><b>The right way</b> The subscript is the position, and <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub></mrow></semantics></math></span> is the value in that position: <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub><mo>=</mo><mn>8</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/terms">See the lesson<span class="hidden">: Sequences and terms</span></a></p>
+</article>
+<article>
+<h3>The general term</h3>
+<p>Use the formula of the general term to work out any term, and find simple formulas.</p>
+<dl aria-label="Definitions"><dt>General term</dt><dd>The formula <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub></mrow></semantics></math></span> that gives the term in place <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Key idea</b> A term: substitute <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span>. The position: set equal and solve; <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> must be a natural number.</p>
+<p class="mistake"><b>Common mistake</b> <s>If <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn></mrow></semantics></math></span>, then <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>10</mn></msub><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>12</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> is the position, and that is what you substitute: <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>10</mn></msub><mo>=</mo><mn>2</mn><mo>⋅</mo><mn>10</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>21</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/general-term">See the lesson<span class="hidden">: The general term</span></a></p>
+</article>
+<article>
+<h3>Recursive rules</h3>
+<p>Build sequences in which each term is worked out from the previous ones, such as the Fibonacci sequence.</p>
+<dl aria-label="Definitions"><dt>Recurrence rule</dt><dd>A rule that gives each term from the previous ones, like <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mn>3</mn></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Key idea</b> Recursive: first term + the rule to go from one term to the next.</p>
+<p class="mistake"><b>Common mistake</b> <s>In <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mn>4</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>5</mn></msub><mo>=</mo><mn>5</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>9</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow></semantics></math></span> is the value of the previous term, not its position. You need the first term: if <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>5</mn></msub><mo>=</mo><mn>18</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/recursive">See the lesson<span class="hidden">: Recursive rules</span></a></p>
+</article>
+</section>
+<section class="violet">
+<h2>Arithmetic progressions</h2>
+<article>
+<h3>Arithmetic progression and common difference</h3>
+<p>Recognise arithmetic progressions and work out their common difference.</p>
+<dl aria-label="Definitions"><dt>Arithmetic sequence</dt><dd>A sequence in which each term is the previous one plus a fixed number, the difference <span class="katex"><math><semantics><mrow><mi>d</mi></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><mi>d</mi><mo>=</mo><msub><mi>a</mi><mi>n</mi></msub><mo>−</mo><msub><mi>a</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow></semantics></math></span>, always the same. <span class="katex"><math><semantics><mrow><mi>d</mi><mo>&gt;</mo><mn>0</mn></mrow></semantics></math></span> increasing, <span class="katex"><math><semantics><mrow><mi>d</mi><mo>&lt;</mo><mn>0</mn></mrow></semantics></math></span> decreasing.</p>
+<p class="mistake"><b>Common mistake</b> <s>In <span class="katex"><math><semantics><mrow><mn>17</mn><mo separator="true">,</mo><mtext> </mtext><mn>13</mn><mo separator="true">,</mo><mtext> </mtext><mn>9</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>d</mi><mo>=</mo><mn>4</mn></mrow></semantics></math></span>, because the numbers change by 4 each time.</s></p>
+<p class="right"><b>The right way</b> The difference is the next term minus the previous one: <span class="katex"><math><semantics><mrow><mn>13</mn><mo>−</mo><mn>17</mn><mo>=</mo><mo form="prefix" lspace="0" rspace="0">−</mo><mn>4</mn></mrow></semantics></math></span>. The sign says it is going down.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/arith-difference">See the lesson<span class="hidden">: Arithmetic progression and common difference</span></a></p>
+</article>
+<article>
+<h3>General term of an arithmetic progression</h3>
+<p>Use the formula <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><mo stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>⋅</mo><mi>d</mi></mrow></semantics></math></span> to work out terms and positions.</p>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><mo stretchy="false">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>⋅</mo><mi>d</mi></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></semantics></math></span> jumps.</p>
+<p class="mistake"><b>Common mistake</b> <s><span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>7</mn></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>20</mn></msub><mo>=</mo><mn>7</mn><mo>+</mo><mn>20</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>67</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> From the first to the twentieth there are 19 jumps, not 20: <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>20</mn></msub><mo>=</mo><mn>7</mn><mo>+</mo><mn>19</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>64</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/arith-general">See the lesson<span class="hidden">: General term of an arithmetic progression</span></a></p>
+</article>
+<article>
+<h3>From two terms to the progression</h3>
+<p>Given two terms, find the common difference, the first term and the general term, and the position of a term.</p>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><mi>d</mi><mo>=</mo><mfrac><mrow><msub><mi>a</mi><mi>m</mi></msub><mo>−</mo><msub><mi>a</mi><mi>k</mi></msub></mrow><mrow><mi>m</mi><mo>−</mo><mi>k</mi></mrow></mfrac></mrow></semantics></math></span>: the difference divided by the number of jumps.</p>
+<p class="mistake"><b>Common mistake</b> <s><span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>3</mn></msub><mo>=</mo><mn>11</mn></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>8</mn></msub><mo>=</mo><mn>31</mn></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mi>d</mi><mo>=</mo><mfrac><mrow><mn>31</mn><mo>−</mo><mn>11</mn></mrow><mrow><mn>8</mn><mo>−</mo><mn>3</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>20</mn><mn>6</mn></mfrac></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> Count the jumps, not the terms: from position 3 to 8 there are <span class="katex"><math><semantics><mrow><mn>8</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>5</mn></mrow></semantics></math></span> jumps, <span class="katex"><math><semantics><mrow><mi>d</mi><mo>=</mo><mn>4</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/arith-find">See the lesson<span class="hidden">: From two terms to the progression</span></a></p>
+</article>
+</section>
+<section class="mustard">
+<h2>Sums of terms</h2>
+<article>
+<h3>Gauss's trick</h3>
+<p>Add up the numbers from 1 to <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> and similar sequences quickly by pairing the ends.</p>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mo>⋯</mo><mo form="prefix" lspace="0" rspace="0">+</mo><mi>n</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mo>⋅</mo><mo stretchy="false">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mn>2</mn></mfrac></mrow></semantics></math></span></p>
+<p class="mistake"><b>Common mistake</b> <s><span class="katex"><math><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mo>⋯</mo><mo form="prefix" lspace="0" rspace="0">+</mo><mn>40</mn></mrow></semantics></math></span>: there are 40 pairs, so <span class="katex"><math><semantics><mrow><mn>40</mn><mo>⋅</mo><mn>41</mn><mo>=</mo><mn>1640</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> There are 40 terms, and each pair takes two: 20 pairs. <span class="katex"><math><semantics><mrow><mn>20</mn><mo>⋅</mo><mn>41</mn><mo>=</mo><mn>820</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/gauss">See the lesson<span class="hidden">: Gauss's trick</span></a></p>
+</article>
+<article>
+<h3>Sum of the first terms of an arithmetic progression</h3>
+<p>Use the formula <span class="katex"><math><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mo stretchy="false">(</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><msub><mi>a</mi><mi>n</mi></msub><mo stretchy="false">)</mo><mo>⋅</mo><mi>n</mi></mrow><mn>2</mn></mfrac></mrow></semantics></math></span>.</p>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mo stretchy="false">(</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><msub><mi>a</mi><mi>n</mi></msub><mo stretchy="false">)</mo><mo>⋅</mo><mi>n</mi></mrow><mn>2</mn></mfrac></mrow></semantics></math></span></p>
+<p class="mistake"><b>Common mistake</b> <s><span class="katex"><math><semantics><mrow><msub><mi>S</mi><mn>20</mn></msub><mo>=</mo><mo stretchy="false">(</mo><mn>5</mn><mo>+</mo><mn>62</mn><mo stretchy="false">)</mo><mo>⋅</mo><mn>20</mn><mo>=</mo><mn>1340</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> That is twice the sum (the progression twice). Divide by 2: <span class="katex"><math><semantics><mrow><msub><mi>S</mi><mn>20</mn></msub><mo>=</mo><mn>670</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/arith-sum">See the lesson<span class="hidden">: Sum of the first terms of an arithmetic progression</span></a></p>
+</article>
+<article>
+<h3>Problems with arithmetic progressions</h3>
+<p>Write and solve real situations (seats, savings, training) as arithmetic progressions.</p>
+<p class="idea"><b>Key idea</b> Decide <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>d</mi></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span>; then a term or the sum.</p>
+<p class="mistake"><b>Common mistake</b> <s>Each day 0.5 km more, for 10 days, 2 km on Monday: on the last day <span class="katex"><math><semantics><mrow><mn>2</mn><mo>+</mo><mn>10</mn><mo>⋅</mo><mn>0.5</mn><mo>=</mo><mn>7</mn></mrow></semantics></math></span> km.</s></p>
+<p class="right"><b>The right way</b> Monday is the first day: up to the tenth there are 9 jumps. <span class="katex"><math><semantics><mrow><mn>2</mn><mo>+</mo><mn>9</mn><mo>⋅</mo><mn>0.5</mn><mo>=</mo><mn>6.5</mn></mrow></semantics></math></span> km.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/arith-problems">See the lesson<span class="hidden">: Problems with arithmetic progressions</span></a></p>
+</article>
+</section>
+<section class="coral">
+<h2>Geometric progressions</h2>
+<article>
+<h3>Geometric progression and common ratio</h3>
+<p>Recognise geometric progressions and work out their common ratio.</p>
+<dl aria-label="Definitions"><dt>Geometric sequence</dt><dd>A sequence in which each term is the previous one times a fixed number, the ratio <span class="katex"><math><semantics><mrow><mi>r</mi></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><msub><mi>a</mi><mi>n</mi></msub><msub><mi>a</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub></mfrac></mrow></semantics></math></span>, always the same. Arithmetic adds, geometric multiplies.</p>
+<p class="mistake"><b>Common mistake</b> <s>In <span class="katex"><math><semantics><mrow><mn>48</mn><mo separator="true">,</mo><mtext> </mtext><mn>24</mn><mo separator="true">,</mo><mtext> </mtext><mn>12</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>r</mi><mo>=</mo><mo form="prefix" lspace="0" rspace="0">−</mo><mn>24</mn></mrow></semantics></math></span>, because 24 is subtracted.</s></p>
+<p class="right"><b>The right way</b> The ratio is a quotient, not a difference (the difference is not always the same: 24, 12…). <span class="katex"><math><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><mn>24</mn><mn>48</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/geo-ratio">See the lesson<span class="hidden">: Geometric progression and common ratio</span></a></p>
+</article>
+<article>
+<h3>General term of a geometric progression</h3>
+<p>Use the formula <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><mo>⋅</mo><msup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow></semantics></math></span>.</p>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><mo>⋅</mo><msup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow></semantics></math></span>: the power first.</p>
+<p class="mistake"><b>Common mistake</b> <s><span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>5</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>r</mi><mo>=</mo><mn>3</mn></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>5</mn></msub><mo>=</mo><mo stretchy="false">(</mo><mn>5</mn><mo>⋅</mo><mn>3</mn><msup><mo stretchy="false">)</mo><mn>4</mn></msup><mo>=</mo><mn>50,625</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> The exponent only applies to <span class="katex"><math><semantics><mrow><mi>r</mi></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mn>5</mn><mo>⋅</mo><msup><mn>3</mn><mn>4</mn></msup><mo>=</mo><mn>405</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/geo-general">See the lesson<span class="hidden">: General term of a geometric progression</span></a></p>
+</article>
+<article>
+<h3>From two terms to the geometric progression</h3>
+<p>Given two terms, find the common ratio and the first term.</p>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><msup><mi>r</mi><mrow><mi>m</mi><mo>−</mo><mi>k</mi></mrow></msup><mo>=</mo><mfrac><msub><mi>a</mi><mi>m</mi></msub><msub><mi>a</mi><mi>k</mi></msub></mfrac></mrow></semantics></math></span>: divide and take the root.</p>
+<p class="mistake"><b>Common mistake</b> <s><span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>2</mn></msub><mo>=</mo><mn>6</mn></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>5</mn></msub><mo>=</mo><mn>162</mn></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mi>r</mi><mo>=</mo><mfrac><mn>162</mn><mn>6</mn></mfrac><mo>=</mo><mn>27</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> 27 is the result of three multiplications, <span class="katex"><math><semantics><mrow><msup><mi>r</mi><mn>3</mn></msup></mrow></semantics></math></span>. <span class="katex"><math><semantics><mrow><mi>r</mi><mo>=</mo><mn>3</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/geo-find">See the lesson<span class="hidden">: From two terms to the geometric progression</span></a></p>
+</article>
+</section>
+<section class="green">
+<h2>Geometric sums</h2>
+<article>
+<h3>Sum of the first terms of a geometric progression</h3>
+<p>Use the formula <span class="katex"><math><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>⋅</mo><mo stretchy="false">(</mo><msup><mi>r</mi><mi>n</mi></msup><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mrow><mi>r</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></semantics></math></span>.</p>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>⋅</mo><mo stretchy="false">(</mo><msup><mi>r</mi><mi>n</mi></msup><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mrow><mi>r</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></semantics></math></span></p>
+<p class="mistake"><b>Common mistake</b> <s><span class="wide"><math><semantics><mrow><msub><mi>S</mi><mn>6</mn></msub><mo>=</mo><mfrac><mrow><mo stretchy="false">(</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><msub><mi>a</mi><mn>6</mn></msub><mo stretchy="false">)</mo><mo>⋅</mo><mn>6</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mo stretchy="false">(</mo><mn>3</mn><mo>+</mo><mn>96</mn><mo stretchy="false">)</mo><mo>⋅</mo><mn>6</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>297</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> Gauss's formula is for arithmetic progressions. For a geometric one: <span class="katex"><math><semantics><mrow><msub><mi>S</mi><mn>6</mn></msub><mo>=</mo><mfrac><mrow><mn>3</mn><mo>⋅</mo><mo stretchy="false">(</mo><msup><mn>2</mn><mn>6</mn></msup><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mrow><mn>2</mn><mo>−</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>189</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/geo-sum">See the lesson<span class="hidden">: Sum of the first terms of a geometric progression</span></a></p>
+</article>
+<article>
+<h3>Sum of infinitely many terms</h3>
+<p>Understand and work out that, if <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>r</mi><mi mathvariant="normal">∣</mi><mo>&lt;</mo><mn>1</mn></mrow></semantics></math></span>, the sum of all the terms of a geometric progression is <span class="katex"><math><semantics><mrow><mfrac><msub><mi>a</mi><mn>1</mn></msub><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></mrow></semantics></math></span>.</p>
+<p class="idea"><b>Key idea</b> If <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>r</mi><mi mathvariant="normal">∣</mi><mo>&lt;</mo><mn>1</mn></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mi>S</mi><mo>=</mo><mfrac><msub><mi>a</mi><mn>1</mn></msub><mrow><mn>1</mn><mo>−</mo><mi>r</mi></mrow></mfrac></mrow></semantics></math></span>.</p>
+<p class="mistake"><b>Common mistake</b> <s>The sum <span class="katex"><math><semantics><mrow><mn>5</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>20</mn><mo>+</mo><mo>⋯</mo></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mfrac><mn>5</mn><mrow><mn>1</mn><mo>−</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mo form="prefix" lspace="0" rspace="0">−</mo><mn>5</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> The formula only works if <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>r</mi><mi mathvariant="normal">∣</mi><mo>&lt;</mo><mn>1</mn></mrow></semantics></math></span>. Here <span class="katex"><math><semantics><mrow><mi>r</mi><mo>=</mo><mn>2</mn></mrow></semantics></math></span>: the terms grow and the sum is infinite.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/geo-infinite">See the lesson<span class="hidden">: Sum of infinitely many terms</span></a></p>
+</article>
+<article>
+<h3>Geometric growth</h3>
+<p>Solve situations of exponential growth or decay (bacteria, compound interest, bouncing) as geometric progressions.</p>
+<p class="idea"><b>Key idea</b> If it changes by the same percentage: <span class="katex"><math><semantics><mrow><mi>r</mi><mo>=</mo><mn>1</mn><mo>±</mo><mfrac><mi>p</mi><mn>100</mn></mfrac></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>⋅</mo><msup><mi>r</mi><mi>n</mi></msup></mrow></semantics></math></span>.</p>
+<p class="mistake"><b>Common mistake</b> <s>500 bacteria doubling every hour, 6 hours: <span class="katex"><math><semantics><mrow><mn>500</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>6000</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> Each hour you multiply by 2: that is a power, not a single product. <span class="katex"><math><semantics><mrow><mn>500</mn><mo>⋅</mo><msup><mn>2</mn><mn>6</mn></msup><mo>=</mo><mn>32,000</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/dbh3/sucesiones/teoria/geo-problems">See the lesson<span class="hidden">: Geometric growth</span></a></p>
+</article>
+</section>
+<p><a class="open" href="/?lang=en#/matematika/dbh3/sucesiones">Open the interactive unit</a></p>
+<h2>Other topics in this course</h2>
+<ul class="names"><li><a href="/en/matematika/dbh3/numeros-racionales/">Rational numbers</a></li><li><a href="/en/matematika/dbh3/potencias-raices/">Powers and roots</a></li><li><a href="/en/matematika/dbh3/proporcionalidad/">Proportionality</a></li><li><a href="/en/matematika/dbh3/polinomios/">Polynomials</a></li><li><a href="/en/matematika/dbh3/ecuaciones-sistemas/">Equations and systems</a></li><li><a href="/en/matematika/dbh3/geometria-plana/">Plane geometry</a></li><li><a href="/en/matematika/dbh3/movimientos-plano/">Transformations in the plane</a></li><li><a href="/en/matematika/dbh3/funciones-lineales/">Functions</a></li><li><a href="/en/matematika/dbh3/estadistica-probabilidad/">Statistics and probability</a></li></ul>
+</main>
+<footer><a href="/?lang=en#/">matella.net</a> · Maths that makes sense</footer>
+</body>
+</html>

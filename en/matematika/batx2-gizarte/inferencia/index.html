@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistical inference (2nd Bachillerato · Social Sciences): theory and exercises | Matella</title>
+<meta name="description" content="Statistical inference, 2nd Bachillerato · Social Sciences: 15 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.">
+<link rel="canonical" href="https://matella.net/en/matematika/batx2-gizarte/inferencia/">
+<link rel="alternate" hreflang="eu" href="https://matella.net/eu/matematika/batx2-gizarte/inferencia/">
+<link rel="alternate" hreflang="es" href="https://matella.net/es/matematika/batx2-gizarte/inferencia/">
+<link rel="alternate" hreflang="en" href="https://matella.net/en/matematika/batx2-gizarte/inferencia/">
+<link rel="alternate" hreflang="ar" href="https://matella.net/ar/matematika/batx2-gizarte/inferencia/">
+<link rel="alternate" hreflang="x-default" href="https://matella.net/en/matematika/batx2-gizarte/inferencia/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matella">
+<meta property="og:url" content="https://matella.net/en/matematika/batx2-gizarte/inferencia/">
+<meta property="og:title" content="Statistical inference (2nd Bachillerato · Social Sciences): theory and exercises">
+<meta property="og:description" content="Statistical inference, 2nd Bachillerato · Social Sciences: 15 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.">
+<meta property="og:image" content="https://matella.net/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/pages-668707e1.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Statistical inference · 2nd Bachillerato · Social Sciences","description":"Statistical inference, 2nd Bachillerato · Social Sciences: 15 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.","educationalLevel":"2nd Bachillerato · Social Sciences","url":"https://matella.net/en/matematika/batx2-gizarte/inferencia/","inLanguage":"en","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Matella","url":"https://matella.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Matella","item":"https://matella.net/en/"},{"@type":"ListItem","position":2,"name":"2nd Bachillerato · Social Sciences","item":"https://matella.net/en/matematika/batx2-gizarte/"},{"@type":"ListItem","position":3,"name":"Statistical inference","item":"https://matella.net/en/matematika/batx2-gizarte/inferencia/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="/en/"><img src="/favicon.svg" alt="" width="40" height="40">Matella</a>
+<nav aria-label="Languages"><a href="/eu/matematika/batx2-gizarte/inferencia/" hreflang="eu" lang="eu">Euskara</a><a href="/es/matematika/batx2-gizarte/inferencia/" hreflang="es" lang="es">Castellano</a><a href="/en/matematika/batx2-gizarte/inferencia/" hreflang="en" lang="en" aria-current="page">English</a><a href="/ar/matematika/batx2-gizarte/inferencia/" hreflang="ar" lang="ar">العربية</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="Where you are"><a href="/en/">Matella</a><i aria-hidden="true">/</i><a href="/en/matematika/batx2-gizarte/">2nd Bachillerato · Social Sciences</a><i aria-hidden="true">/</i><span aria-current="page">Statistical inference</span></nav>
+<h1>Statistical inference</h1>
+<p class="lead">The point estimate, the confidence level and the critical value, confidence intervals for the mean and the proportion, the error, the sample size, polls and checking claims.</p>
+<p><a class="open" href="/?lang=en#/matematika/batx2-gizarte/inferencia">Open the interactive unit</a></p>
+<nav class="sections" aria-label="Parts of the unit"><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria">Learn</a><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/laborategia">Lab</a><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/ariketak">Exercises</a><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/erronkak">Challenges</a><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/jokuak">Games</a></nav>
+<section class="blue">
+<h2>Estimation and confidence</h2>
+<article>
+<h3>The point estimate</h3>
+<p>Estimate the mean and the proportion of the population from the data of a sample.</p>
+<dl aria-label="Definitions"><dt>Point estimate</dt><dd>Giving a population parameter as a single number from the sample.</dd></dl>
+<p class="idea"><b>Key idea</b> In a point estimate, <span class="katex"><math><semantics><mrow><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover></mrow></semantics></math></span> estimates <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover></mrow></semantics></math></span> estimates <span class="katex"><math><semantics><mrow><mi>p</mi></mrow></semantics></math></span>. Each sample gives a value and it is never certain; that is why an interval is given later, with a confidence level.</p>
+<p class="mistake"><b>Common mistake</b> <s>The sample mean is exactly the population mean.</s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover></mrow></semantics></math></span> estimates <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span>; another sample would give another value.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/point-estimate">See the lesson<span class="hidden">: The point estimate</span></a></p>
+</article>
+<article>
+<h3>The confidence level</h3>
+<p>Get <span class="katex"><math><semantics><mrow><mi>α</mi></mrow></semantics></math></span> and the critical value <span class="katex"><math><semantics><mrow><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub></mrow></semantics></math></span> from the confidence level.</p>
+<dl aria-label="Definitions"><dt>Confidence level</dt><dd><span class="katex"><math><semantics><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow></semantics></math></span>: with many samples, the share of intervals that catch <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Key idea</b> The confidence level is <span class="katex"><math><semantics><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow></semantics></math></span>, and below the critical value lies <span class="katex"><math><semantics><mrow><mn>1</mn><mo>−</mo><mfrac><mi>α</mi><mn>2</mn></mfrac></mrow></semantics></math></span>. The most used: 1.645 (90%), 1.96 (95%) and 2.575 (99%).</p>
+<p class="mistake"><b>Common mistake</b> <s>For 95%, look up <span class="katex"><math><semantics><mrow><mn>0.95</mn></mrow></semantics></math></span> in the table: <span class="katex"><math><semantics><mrow><mn>1.645</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> Each tail holds <span class="katex"><math><semantics><mrow><mfrac><mi>α</mi><mn>2</mn></mfrac></mrow></semantics></math></span>: look up <span class="katex"><math><semantics><mrow><mn>0.975</mn></mrow></semantics></math></span> and you get <span class="katex"><math><semantics><mrow><mn>1.96</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/confidence-level">See the lesson<span class="hidden">: The confidence level</span></a></p>
+</article>
+<article>
+<h3>The critical value in the table</h3>
+<p>Find the critical value of any confidence level in the table.</p>
+<p class="idea"><b>Key idea</b> To find the critical value, look for <span class="katex"><math><semantics><mrow><mn>1</mn><mo>−</mo><mfrac><mi>α</mi><mn>2</mn></mfrac></mrow></semantics></math></span> inside the table and take the closest value; if two are equally close, their midpoint. That is how 1.645 and 2.575 come out.</p>
+<p class="mistake"><b>Common mistake</b> <s>For 98%, the critical value is <span class="katex"><math><semantics><mrow><mn>0.98</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> Look for the probability <span class="katex"><math><semantics><mrow><mn>0.99</mn></mrow></semantics></math></span> inside the table, and you get <span class="katex"><math><semantics><mrow><mn>2.33</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/critical-value">See the lesson<span class="hidden">: The critical value in the table</span></a></p>
+</article>
+</section>
+<section class="violet">
+<h2>Interval for the mean</h2>
+<article>
+<h3>Confidence interval for the mean</h3>
+<p>Work out the confidence interval for <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span> when <span class="katex"><math><semantics><mrow><mi>σ</mi></mrow></semantics></math></span> is known.</p>
+<dl aria-label="Definitions"><dt>Confidence interval</dt><dd>An interval worked out from a sample that catches the parameter with a given confidence level.</dd></dl>
+<p class="idea"><b>Key idea</b> The confidence interval for <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span> is <span class="katex"><math><semantics><mrow><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover><mo>±</mo><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mtext> </mtext><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac></mrow></semantics></math></span>: the sample mean in the middle, and the error as the radius.</p>
+<p class="mistake"><b>Common mistake</b> <s>The radius is <span class="katex"><math><semantics><mrow><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mo>⋅</mo><mi>σ</mi></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> Use the deviation of the sample mean: <span class="katex"><math><semantics><mrow><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mtext> </mtext><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/mean-interval">See the lesson<span class="hidden">: Confidence interval for the mean</span></a></p>
+</article>
+<article>
+<h3>What does confidence mean?</h3>
+<p>Read the confidence level properly: it belongs to the method, not to one particular interval.</p>
+<p class="idea"><b>Key idea</b> 95% confidence means that, with many samples, about 95% of the intervals catch <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span>. One particular interval contains <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span> or not; it is not a probability.</p>
+<p class="mistake"><b>Common mistake</b> <s>There is a 95% probability that <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span> lies in <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>170.04</mn><mo separator="true">;</mo><mtext> </mtext><mn>173.96</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span> is fixed: that interval either catches it or not. The 95% belongs to the method: of every 100 intervals, about 95 catch <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/interpret">See the lesson<span class="hidden">: What does confidence mean?</span></a></p>
+</article>
+<article>
+<h3>From the interval to the data</h3>
+<p>Get the sample mean, the error and the sample size back from an interval.</p>
+<p class="idea"><b>Key idea</b> In an interval, <span class="katex"><math><semantics><mrow><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover></mrow></semantics></math></span> is the midpoint and <span class="katex"><math><semantics><mrow><mi>E</mi></mrow></semantics></math></span> half the width. From the error formula you can solve for <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>σ</mi></mrow></semantics></math></span> or the level itself.</p>
+<p class="mistake"><b>Common mistake</b> <s>The sample mean <span class="katex"><math><semantics><mrow><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover></mrow></semantics></math></span> is the lower end of the interval.</s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover></mrow></semantics></math></span> is the midpoint of the interval, and the error is half its width.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/interval-to-data">See the lesson<span class="hidden">: From the interval to the data</span></a></p>
+</article>
+</section>
+<section class="mustard">
+<h2>Error and size</h2>
+<article>
+<h3>The maximum error</h3>
+<p>Work out the maximum error of an estimate: <span class="katex"><math><semantics><mrow><mi>E</mi><mo>=</mo><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mtext> </mtext><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac></mrow></semantics></math></span>.</p>
+<p class="idea"><b>Key idea</b> The maximum error is the radius of the interval: <span class="katex"><math><semantics><mrow><mi>E</mi><mo>=</mo><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mtext> </mtext><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac></mrow></semantics></math></span>. With that confidence, the estimate and <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span> are no more than <span class="katex"><math><semantics><mrow><mi>E</mi></mrow></semantics></math></span> apart.</p>
+<p class="mistake"><b>Common mistake</b> <s><span class="katex"><math><semantics><mrow><mi>E</mi><mo>=</mo><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mtext> </mtext><mfrac><mi>σ</mi><mi>n</mi></mfrac></mrow></semantics></math></span></s></p>
+<p class="right"><b>The right way</b> You need the root: <span class="katex"><math><semantics><mrow><mi>E</mi><mo>=</mo><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mtext> </mtext><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/error-margin">See the lesson<span class="hidden">: The maximum error</span></a></p>
+</article>
+<article>
+<h3>The sample size</h3>
+<p>Work out the sample size needed not to exceed a maximum error, rounding up.</p>
+<p class="idea"><b>Key idea</b> The sample size: <span class="katex"><math><semantics><mrow><mi>n</mi><mo>≥</mo><msup><mrow><mo fence="true">(</mo><mfrac><mrow><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mtext> </mtext><mi>σ</mi></mrow><mi>E</mi></mfrac><mo fence="true">)</mo></mrow><mn>2</mn></msup></mrow></semantics></math></span>. The result is always rounded up, so the error stays under the limit.</p>
+<p class="mistake"><b>Common mistake</b> <s>If <span class="katex"><math><semantics><mrow><mi>n</mi><mo>≥</mo><mn>96.04</mn></mrow></semantics></math></span>, take <span class="katex"><math><semantics><mrow><mn>96</mn></mrow></semantics></math></span> people.</s></p>
+<p class="right"><b>The right way</b> Round up: you need <span class="katex"><math><semantics><mrow><mn>97</mn></mrow></semantics></math></span>; with <span class="katex"><math><semantics><mrow><mn>96</mn></mrow></semantics></math></span> the error is too big.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/sample-size">See the lesson<span class="hidden">: The sample size</span></a></p>
+</article>
+<article>
+<h3>What changes the error?</h3>
+<p>See how the level, <span class="katex"><math><semantics><mrow><mi>σ</mi></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> change the error.</p>
+<p class="idea"><b>Key idea</b> The error grows when the level or <span class="katex"><math><semantics><mrow><mi>σ</mi></mrow></semantics></math></span> goes up, and shrinks as <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> grows, like <span class="katex"><math><semantics><mrow><msqrt><mi>n</mi></msqrt></mrow></semantics></math></span>: to halve it you need a sample four times bigger.</p>
+<p class="mistake"><b>Common mistake</b> <s>Doubling <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> halves the error.</s></p>
+<p class="right"><b>The right way</b> The error goes like <span class="katex"><math><semantics><mrow><mfrac><mn>1</mn><msqrt><mi>n</mi></msqrt></mfrac></mrow></semantics></math></span>: to halve it you need <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> four times bigger.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/what-changes">See the lesson<span class="hidden">: What changes the error?</span></a></p>
+</article>
+</section>
+<section class="coral">
+<h2>Interval for the proportion</h2>
+<article>
+<h3>Confidence interval for the proportion</h3>
+<p>Work out the confidence interval for <span class="katex"><math><semantics><mrow><mi>p</mi></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mo>±</mo><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><msqrt><mfrac><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mover accent="true"><mi>q</mi><mo>^</mo></mover></mrow><mi>n</mi></mfrac></msqrt></mrow></semantics></math></span>.</p>
+<p class="idea"><b>Key idea</b> In the confidence interval for <span class="katex"><math><semantics><mrow><mi>p</mi></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover></mrow></semantics></math></span> is in the middle, and the deviation is worked out from the sample, using <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mover accent="true"><mi>q</mi><mo>^</mo></mover></mrow></semantics></math></span>, because <span class="katex"><math><semantics><mrow><mi>p</mi></mrow></semantics></math></span> is unknown.</p>
+<p class="mistake"><b>Common mistake</b> <s>In the interval for a proportion, the radius is <span class="katex"><math><semantics><mrow><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mo>⋅</mo><mover accent="true"><mi>p</mi><mo>^</mo></mover></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> Use the deviation of <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><msqrt><mfrac><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mover accent="true"><mi>q</mi><mo>^</mo></mover></mrow><mi>n</mi></mfrac></msqrt></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/proportion-interval">See the lesson<span class="hidden">: Confidence interval for the proportion</span></a></p>
+</article>
+<article>
+<h3>The error for the proportion</h3>
+<p>Work out the maximum error of the estimate of a proportion.</p>
+<p class="idea"><b>Key idea</b> The error of a proportion is <span class="katex"><math><semantics><mrow><mi>E</mi><mo>=</mo><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><msqrt><mfrac><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mover accent="true"><mi>q</mi><mo>^</mo></mover></mrow><mi>n</mi></mfrac></msqrt></mrow></semantics></math></span>. It can be given as a percentage too: an error of <span class="katex"><math><semantics><mrow><mn>0.02575</mn></mrow></semantics></math></span> is 2.575%.</p>
+<p class="mistake"><b>Common mistake</b> <s><span class="katex"><math><semantics><mrow><mi>E</mi><mo>=</mo><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><mtext> </mtext><mfrac><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mover accent="true"><mi>q</mi><mo>^</mo></mover></mrow><mi>n</mi></mfrac></mrow></semantics></math></span></s></p>
+<p class="right"><b>The right way</b> The error has a root: <span class="katex"><math><semantics><mrow><mi>E</mi><mo>=</mo><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub><msqrt><mfrac><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mover accent="true"><mi>q</mi><mo>^</mo></mover></mrow><mi>n</mi></mfrac></msqrt></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/proportion-error">See the lesson<span class="hidden">: The error for the proportion</span></a></p>
+</article>
+<article>
+<h3>The sample size for proportions</h3>
+<p>Work out the sample size to estimate a proportion, even with no previous data.</p>
+<p class="idea"><b>Key idea</b> For proportions, <span class="katex"><math><semantics><mrow><mi>n</mi><mo>≥</mo><mfrac><mrow><msubsup><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow><mn>2</mn></msubsup><mtext> </mtext><mover accent="true"><mi>p</mi><mo>^</mo></mover><mover accent="true"><mi>q</mi><mo>^</mo></mover></mrow><msup><mi>E</mi><mn>2</mn></msup></mfrac></mrow></semantics></math></span>. With no previous data take <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mo>=</mo><mn>0.5</mn></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mover accent="true"><mi>q</mi><mo>^</mo></mover></mrow></semantics></math></span> is as big as it gets and the sample will be enough in any case.</p>
+<p class="mistake"><b>Common mistake</b> <s>With no previous data, take <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mo>=</mo><mn>0</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> Take <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mo>=</mo><mn>0.5</mn></mrow></semantics></math></span>, the worst case: <span class="katex"><math><semantics><mrow><mover accent="true"><mi>p</mi><mo>^</mo></mover><mover accent="true"><mi>q</mi><mo>^</mo></mover></mrow></semantics></math></span> is as big as it gets.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/proportion-size">See the lesson<span class="hidden">: The sample size for proportions</span></a></p>
+</article>
+</section>
+<section class="green">
+<h2>Polls and decisions</h2>
+<article>
+<h3>Election polls</h3>
+<p>Read the technical sheet of a poll and work out its margin of error.</p>
+<dl aria-label="Definitions"><dt>Technical sheet</dt><dd>The facts of a poll: population, sample, confidence level and error.</dd></dl>
+<p class="idea"><b>Key idea</b> The technical sheet of a poll gives the sample, the confidence level and the margin of error, worked out with the worst case <span class="katex"><math><semantics><mrow><mi>p</mi><mo>=</mo><mi>q</mi><mo>=</mo><mn>0.5</mn></mrow></semantics></math></span>. If the gap between two parties is smaller than the error, you cannot say who is ahead.</p>
+<p class="mistake"><b>Common mistake</b> <s>If the poll gives 40% with an error of ± 2, it will get exactly 40% of the votes.</s></p>
+<p class="right"><b>The right way</b> It is expected to be between 38% and 42%, with a given confidence level.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/polls">See the lesson<span class="hidden">: Election polls</span></a></p>
+</article>
+<article>
+<h3>Checking a claim</h3>
+<p>Decide whether a claimed value is compatible with a confidence interval.</p>
+<p class="idea"><b>Key idea</b> If the claimed value is inside the confidence interval, it is compatible; if it is outside, it is not believable at that level. It is not a proof: changing the level can change the decision.</p>
+<p class="mistake"><b>Common mistake</b> <s>If the claimed value is outside the interval, it is impossible.</s></p>
+<p class="right"><b>The right way</b> It is not compatible at that level: hard to believe, not impossible.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/compare-claim">See the lesson<span class="hidden">: Checking a claim</span></a></p>
+</article>
+<article>
+<h3>More confidence, more sample</h3>
+<p>Work out how much bigger the sample must be to raise the confidence while keeping the same error.</p>
+<p class="idea"><b>Key idea</b> Confidence, error and sample size go together: choose two and the third follows. If you want more confidence and less error, the sample costs more.</p>
+<p class="mistake"><b>Common mistake</b> <s>Raising the confidence level lowers the error.</s></p>
+<p class="right"><b>The right way</b> The error goes up, because <span class="katex"><math><semantics><mrow><msub><mi>z</mi><mrow><mi>α</mi><mi mathvariant="normal">/</mi><mn>2</mn></mrow></msub></mrow></semantics></math></span> is bigger; for the same error you need a bigger <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/inferencia/teoria/level-or-size">See the lesson<span class="hidden">: More confidence, more sample</span></a></p>
+</article>
+</section>
+<p><a class="open" href="/?lang=en#/matematika/batx2-gizarte/inferencia">Open the interactive unit</a></p>
+<h2>Other topics in this course</h2>
+<ul class="names"><li><a href="/en/matematika/batx2-gizarte/matrices/">Matrices</a></li><li><a href="/en/matematika/batx2-gizarte/determinantes/">Determinants</a></li><li><a href="/en/matematika/batx2-gizarte/sistemas/">Systems of equations</a></li><li><a href="/en/matematika/batx2-gizarte/programacion-lineal/">Linear programming</a></li><li><a href="/en/matematika/batx2-gizarte/limites-continuidad/">Limits and continuity</a></li><li><a href="/en/matematika/batx2-gizarte/derivadas/">Derivatives</a></li><li><a href="/en/matematika/batx2-gizarte/aplicaciones-derivada/">Applications of the derivative</a></li><li><a href="/en/matematika/batx2-gizarte/representacion-funciones/">Curve sketching</a></li><li><a href="/en/matematika/batx2-gizarte/integrales/">Integrals</a></li><li><a href="/en/matematika/batx2-gizarte/probabilidad/">Probability</a></li><li><a href="/en/matematika/batx2-gizarte/binomial-normal/">Binomial and normal distributions</a></li><li><a href="/en/matematika/batx2-gizarte/muestreo/">Sampling</a></li></ul>
+</main>
+<footer><a href="/?lang=en#/">matella.net</a> · Maths that makes sense</footer>
+</body>
+</html>

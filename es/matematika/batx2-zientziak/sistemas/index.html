@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistemas de ecuaciones (2.º Bachillerato · Ciencias): teoría y ejercicios | Matella</title>
+<meta name="description" content="Sistemas de ecuaciones, 2.º Bachillerato · Ciencias: 15 lecciones, laboratorio interactivo, 50 ejercicios con solución, retos y juegos. Gratis y sin crear una cuenta.">
+<link rel="canonical" href="https://matella.net/es/matematika/batx2-zientziak/sistemas/">
+<link rel="alternate" hreflang="eu" href="https://matella.net/eu/matematika/batx2-zientziak/sistemas/">
+<link rel="alternate" hreflang="es" href="https://matella.net/es/matematika/batx2-zientziak/sistemas/">
+<link rel="alternate" hreflang="en" href="https://matella.net/en/matematika/batx2-zientziak/sistemas/">
+<link rel="alternate" hreflang="ar" href="https://matella.net/ar/matematika/batx2-zientziak/sistemas/">
+<link rel="alternate" hreflang="x-default" href="https://matella.net/en/matematika/batx2-zientziak/sistemas/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matella">
+<meta property="og:url" content="https://matella.net/es/matematika/batx2-zientziak/sistemas/">
+<meta property="og:title" content="Sistemas de ecuaciones (2.º Bachillerato · Ciencias): teoría y ejercicios">
+<meta property="og:description" content="Sistemas de ecuaciones, 2.º Bachillerato · Ciencias: 15 lecciones, laboratorio interactivo, 50 ejercicios con solución, retos y juegos. Gratis y sin crear una cuenta.">
+<meta property="og:image" content="https://matella.net/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/pages-668707e1.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Sistemas de ecuaciones · 2.º Bachillerato · Ciencias","description":"Sistemas de ecuaciones, 2.º Bachillerato · Ciencias: 15 lecciones, laboratorio interactivo, 50 ejercicios con solución, retos y juegos. Gratis y sin crear una cuenta.","educationalLevel":"2.º Bachillerato · Ciencias","url":"https://matella.net/es/matematika/batx2-zientziak/sistemas/","inLanguage":"es","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Matella","url":"https://matella.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Matella","item":"https://matella.net/es/"},{"@type":"ListItem","position":2,"name":"2.º Bachillerato · Ciencias","item":"https://matella.net/es/matematika/batx2-zientziak/"},{"@type":"ListItem","position":3,"name":"Sistemas de ecuaciones","item":"https://matella.net/es/matematika/batx2-zientziak/sistemas/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header>
+<a class="logo" href="/es/"><img src="/favicon.svg" alt="" width="40" height="40">Matella</a>
+<nav aria-label="Idiomas"><a href="/eu/matematika/batx2-zientziak/sistemas/" hreflang="eu" lang="eu">Euskara</a><a href="/es/matematika/batx2-zientziak/sistemas/" hreflang="es" lang="es" aria-current="page">Castellano</a><a href="/en/matematika/batx2-zientziak/sistemas/" hreflang="en" lang="en">English</a><a href="/ar/matematika/batx2-zientziak/sistemas/" hreflang="ar" lang="ar">العربية</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="Dónde estás"><a href="/es/">Matella</a><i aria-hidden="true">/</i><a href="/es/matematika/batx2-zientziak/">2.º Bachillerato · Ciencias</a><i aria-hidden="true">/</i><span aria-current="page">Sistemas de ecuaciones</span></nav>
+<h1>Sistemas de ecuaciones</h1>
+<p class="lead">La forma matricial y la matriz ampliada, el teorema de Rouché-Frobenius, la regla de Cramer, los sistemas homogéneos y la discusión según un parámetro.</p>
+<p><a class="open" href="/?lang=es#/matematika/batx2-zientziak/sistemas">Abrir la unidad interactiva</a></p>
+<nav class="sections" aria-label="Partes de la unidad"><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria">Aprende</a><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/laborategia">Laboratorio</a><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/ariketak">Ejercicios</a><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/erronkak">Retos</a><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/jokuak">Juegos</a></nav>
+<section class="blue">
+<h2>Rouché-Frobenius</h2>
+<article>
+<h3>Forma matricial y matriz ampliada</h3>
+<p>Escribir un sistema como <span class="katex"><math><semantics><mrow><mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi></mrow></semantics></math></span> y formar su matriz ampliada <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mo>⋅</mo></msup></mrow></semantics></math></span>.</p>
+<dl aria-label="Definiciones"><dt>Matriz de coeficientes</dt><dd>La matriz <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span>: los coeficientes de las ecuaciones, una fila por ecuación.</dd><dt>Matriz ampliada</dt><dd>La matriz <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mo>⋅</mo></msup></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> y, como última columna, los términos independientes.</dd></dl>
+<p class="idea"><b>Idea clave</b> Todo sistema lineal se escribe <span class="katex"><math><semantics><mrow><mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> es la matriz de coeficientes, <span class="katex"><math><semantics><mrow><mi>X</mi></mrow></semantics></math></span> la columna de incógnitas y <span class="katex"><math><semantics><mrow><mi>B</mi></mrow></semantics></math></span> la de términos independientes. La matriz ampliada <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mo>⋅</mo></msup></mrow></semantics></math></span> es <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> con la columna <span class="katex"><math><semantics><mrow><mi>B</mi></mrow></semantics></math></span> añadida.</p>
+<p class="mistake"><b>Error típico</b> <s>En <span class="katex"><math><semantics><mrow><mo fence="true">{</mo><mtable rowspacing="0.36em" columnalign="left left" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mi>x</mi><mo>+</mo><mi>z</mi><mo>=</mo><mn>2</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mi>y</mi><mo>−</mo><mi>z</mi><mo>=</mo><mn>1</mn></mrow></mstyle></mtd></mtr></mtable></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo fence="true">(</mo><mtable rowspacing="0.16em" columnalign="center center" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>1</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>1</mn></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>1</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>1</mn></mrow></mstyle></mtd></mtr></mtable><mo fence="true">)</mo></mrow></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> Faltan los ceros, una columna por incógnita: <span class="katex"><math><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo fence="true">(</mo><mtable rowspacing="0.16em" columnalign="center center center" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>1</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>0</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>1</mn></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>0</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mn>1</mn></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>1</mn></mrow></mstyle></mtd></mtr></mtable><mo fence="true">)</mo></mrow></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/matrix-form">Ver la lección<span class="hidden">: Forma matricial y matriz ampliada</span></a></p>
+</article>
+<article>
+<h3>El teorema de Rouché-Frobenius</h3>
+<p>Clasificar un sistema sin resolverlo comparando <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo></mrow></semantics></math></span> y el número de incógnitas.</p>
+<dl aria-label="Definiciones"><dt>Teorema de Rouché-Frobenius</dt><dd>Un sistema es compatible si y solo si <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> y <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mo>⋅</mo></msup></mrow></semantics></math></span> tienen el mismo rango.</dd></dl>
+<p class="idea"><b>Idea clave</b> Rouché-Frobenius: el sistema es compatible si y solo si <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo></mrow></semantics></math></span>. Si ese rango es igual al número de incógnitas <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span>, es determinado; si es menor, indeterminado, con <span class="katex"><math><semantics><mrow><mi>n</mi><mo>−</mo><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow></semantics></math></span> parámetros.</p>
+<p class="mistake"><b>Error típico</b> <s>Con 3 incógnitas, <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn></mrow></semantics></math></span>: compatible determinado.</s></p>
+<p class="right"><b>Lo correcto</b> Hay que comparar con el número de incógnitas: <span class="katex"><math><semantics><mrow><mn>2</mn><mo>&lt;</mo><mn>3</mn></mrow></semantics></math></span>, así que es compatible indeterminado.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/rouche-theorem">Ver la lección<span class="hidden">: El teorema de Rouché-Frobenius</span></a></p>
+</article>
+<article>
+<h3>Clasificar con rangos por menores</h3>
+<p>Calcular <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow></semantics></math></span> y <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo></mrow></semantics></math></span> con menores, orlando el menor no nulo con la columna <span class="katex"><math><semantics><mrow><mi>B</mi></mrow></semantics></math></span>.</p>
+<dl aria-label="Definiciones"><dt>Orlar un menor</dt><dd>Añadir a un menor una fila y una columna que le faltan, para tener un menor de un orden más.</dd></dl>
+<p class="idea"><b>Idea clave</b> Para <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo></mrow></semantics></math></span> no hace falta empezar de cero: se orla el menor no nulo de <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> con la columna <span class="katex"><math><semantics><mrow><mi>B</mi></mrow></semantics></math></span> y la fila que falta. Si todos los orlados valen 0, los dos rangos coinciden.</p>
+<p class="mistake"><b>Error típico</b> <s><span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span>, así que el sistema es incompatible.</s></p>
+<p class="right"><b>Lo correcto</b> <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span> solo dice que no es determinado: falta comparar <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow></semantics></math></span> con <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/rank-classify">Ver la lección<span class="hidden">: Clasificar con rangos por menores</span></a></p>
+</article>
+<article>
+<h3>Rectas y rangos</h3>
+<p>Leer un sistema de tres ecuaciones con dos incógnitas como tres rectas del plano y relacionar su posición con los rangos.</p>
+<dl aria-label="Definiciones"><dt>Rectas concurrentes</dt><dd>Rectas que pasan todas por un mismo punto.</dd></dl>
+<p class="idea"><b>Idea clave</b> Con dos incógnitas, cada ecuación es una recta. <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn></mrow></semantics></math></span>: se cortan en un punto. <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn></mrow></semantics></math></span> y <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>3</mn></mrow></semantics></math></span>: no hay punto común. Rango 1 en las dos: la misma recta.</p>
+<p class="mistake"><b>Error típico</b> <s>Tres rectas con <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn></mrow></semantics></math></span>: tienen tres puntos de corte.</s></p>
+<p class="right"><b>Lo correcto</b> Rangos iguales a 2: hay un solo punto, común a las tres rectas.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/geometric-meaning">Ver la lección<span class="hidden">: Rectas y rangos</span></a></p>
+</article>
+</section>
+<section class="violet">
+<h2>La regla de Cramer</h2>
+<article>
+<h3>La regla de Cramer</h3>
+<p>Resolver un sistema de Cramer con determinantes: <span class="katex"><math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mi mathvariant="normal">∣</mi><msub><mi>A</mi><mi>x</mi></msub><mi mathvariant="normal">∣</mi></mrow><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></mfrac></mrow></semantics></math></span>.</p>
+<dl aria-label="Definiciones"><dt>Sistema de Cramer</dt><dd>Tantas ecuaciones como incógnitas, y <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Idea clave</b> Cramer: si <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow></semantics></math></span>, cada incógnita es un cociente de determinantes, <span class="katex"><math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mi mathvariant="normal">∣</mi><msub><mi>A</mi><mi>x</mi></msub><mi mathvariant="normal">∣</mi></mrow><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></mfrac></mrow></semantics></math></span>, donde <span class="katex"><math><semantics><mrow><msub><mi>A</mi><mi>x</mi></msub></mrow></semantics></math></span> es <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> con la columna de <span class="katex"><math><semantics><mrow><mi>x</mi></mrow></semantics></math></span> cambiada por <span class="katex"><math><semantics><mrow><mi>B</mi></mrow></semantics></math></span>.</p>
+<p class="mistake"><b>Error típico</b> <s><span class="katex"><math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow><mrow><mi mathvariant="normal">∣</mi><msub><mi>A</mi><mi>x</mi></msub><mi mathvariant="normal">∣</mi></mrow></mfrac></mrow></semantics></math></span></s></p>
+<p class="right"><b>Lo correcto</b> Es al revés: <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></semantics></math></span> va siempre abajo, <span class="katex"><math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mrow><mi mathvariant="normal">∣</mi><msub><mi>A</mi><mi>x</mi></msub><mi mathvariant="normal">∣</mi></mrow><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></mfrac></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/cramer-rule">Ver la lección<span class="hidden">: La regla de Cramer</span></a></p>
+</article>
+<article>
+<h3>Cramer con infinitas soluciones</h3>
+<p>Resolver un sistema compatible indeterminado por Cramer, con el menor no nulo y el parámetro <span class="katex"><math><semantics><mrow><mi>λ</mi></mrow></semantics></math></span>.</p>
+<dl aria-label="Definiciones"><dt>Incógnita libre</dt><dd>Una incógnita que puede tomar cualquier valor; se llama <span class="katex"><math><semantics><mrow><mi>λ</mi></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Idea clave</b> Si <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mi>r</mi><mo>&lt;</mo><mi>n</mi></mrow></semantics></math></span>: quédate con las <span class="katex"><math><semantics><mrow><mi>r</mi></mrow></semantics></math></span> ecuaciones del menor no nulo, pasa las otras <span class="katex"><math><semantics><mrow><mi>n</mi><mo>−</mo><mi>r</mi></mrow></semantics></math></span> incógnitas al segundo miembro como parámetros y aplica Cramer.</p>
+<p class="mistake"><b>Error típico</b> <s><span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span>, así que no se puede usar Cramer y el sistema no tiene solución.</s></p>
+<p class="right"><b>Lo correcto</b> Se usa Cramer en el menor no nulo, con la tercera incógnita igual a <span class="katex"><math><semantics><mrow><mi>λ</mi></mrow></semantics></math></span> en el segundo miembro: hay infinitas soluciones.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/cramer-indeterminate">Ver la lección<span class="hidden">: Cramer con infinitas soluciones</span></a></p>
+</article>
+<article>
+<h3>Resolver con la inversa</h3>
+<p>Resolver un sistema con <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow></semantics></math></span> haciendo <span class="katex"><math><semantics><mrow><mi>X</mi><mo>=</mo><msup><mi>A</mi><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>1</mn></mrow></msup><mi>B</mi></mrow></semantics></math></span>.</p>
+<dl aria-label="Definiciones"><dt>Matriz inversa</dt><dd>La matriz <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>1</mn></mrow></msup></mrow></semantics></math></span> con <span class="katex"><math><semantics><mrow><mi>A</mi><msup><mi>A</mi><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>1</mn></mrow></msup><mo>=</mo><mi>I</mi></mrow></semantics></math></span>; existe si <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Idea clave</b> Si <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi></mrow></semantics></math></span> se resuelve como una ecuación matricial: <span class="katex"><math><semantics><mrow><mi>X</mi><mo>=</mo><msup><mi>A</mi><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>1</mn></mrow></msup><mi>B</mi></mrow></semantics></math></span>, con <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>1</mn></mrow></msup></mrow></semantics></math></span> por la izquierda.</p>
+<p class="mistake"><b>Error típico</b> <s><span class="katex"><math><semantics><mrow><mi>A</mi><mi>X</mi><mo>=</mo><mi>B</mi><mtext> </mtext><mo>→</mo><mtext> </mtext><mi>X</mi><mo>=</mo><mi>B</mi><msup><mi>A</mi><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>1</mn></mrow></msup></mrow></semantics></math></span></s></p>
+<p class="right"><b>Lo correcto</b> <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> está a la izquierda de <span class="katex"><math><semantics><mrow><mi>X</mi></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mi>X</mi><mo>=</mo><msup><mi>A</mi><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>1</mn></mrow></msup><mi>B</mi></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/inverse-solve">Ver la lección<span class="hidden">: Resolver con la inversa</span></a></p>
+</article>
+</section>
+<section class="mustard">
+<h2>Sistemas homogéneos</h2>
+<article>
+<h3>Sistemas homogéneos</h3>
+<p>Saber que un sistema homogéneo siempre es compatible y cuándo tiene solo la solución trivial.</p>
+<dl aria-label="Definiciones"><dt>Sistema homogéneo</dt><dd>Un sistema con todos los términos independientes iguales a 0.</dd><dt>Solución trivial</dt><dd>La solución con todas las incógnitas iguales a 0.</dd></dl>
+<p class="idea"><b>Idea clave</b> Un sistema homogéneo (<span class="katex"><math><semantics><mrow><mi>B</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span>) siempre es compatible: tiene la solución trivial. Si <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow></semantics></math></span>, es la única; si <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span>, hay infinitas.</p>
+<p class="mistake"><b>Error típico</b> <s><span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span> en un sistema homogéneo: es incompatible.</s></p>
+<p class="right"><b>Lo correcto</b> Un homogéneo nunca es incompatible: con <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span> es compatible indeterminado.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/homogeneous-trivial">Ver la lección<span class="hidden">: Sistemas homogéneos</span></a></p>
+</article>
+<article>
+<h3>Soluciones no triviales</h3>
+<p>Hallar los valores del parámetro con los que un homogéneo tiene soluciones no triviales, y resolverlo entonces.</p>
+<dl aria-label="Definiciones"><dt>Solución no trivial</dt><dd>Una solución con alguna incógnita distinta de 0.</dd></dl>
+<p class="idea"><b>Idea clave</b> Un homogéneo cuadrado tiene soluciones no triviales justo cuando <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span>. Con un parámetro: iguala <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></semantics></math></span> a cero; esos valores dan infinitas soluciones y los demás solo la trivial.</p>
+<p class="mistake"><b>Error típico</b> <s>Con <span class="katex"><math><semantics><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span>, así que el sistema es incompatible.</s></p>
+<p class="right"><b>Lo correcto</b> Es homogéneo: con <span class="katex"><math><semantics><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span> es compatible indeterminado, con infinitas soluciones.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/homogeneous-parameter">Ver la lección<span class="hidden">: Soluciones no triviales</span></a></p>
+</article>
+</section>
+<section class="coral">
+<h2>Discusión según un parámetro</h2>
+<article>
+<h3>Los valores críticos</h3>
+<p>Calcular <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></semantics></math></span> en función del parámetro y hallar sus raíces: fuera de ellas, el sistema es compatible determinado.</p>
+<dl aria-label="Definiciones"><dt>Valor crítico</dt><dd>Un valor del parámetro que anula <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Idea clave</b> Primer paso de toda discusión: <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></semantics></math></span> en función del parámetro. Donde <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow></semantics></math></span> el sistema es compatible determinado; los valores con <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span> se estudian uno a uno.</p>
+<p class="mistake"><b>Error típico</b> <s>Con <span class="katex"><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span>: el sistema es incompatible.</s></p>
+<p class="right"><b>Lo correcto</b> <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span> solo dice que no es determinado; hay que mirar los rangos.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/parameter-determinant">Ver la lección<span class="hidden">: Los valores críticos</span></a></p>
+</article>
+<article>
+<h3>Los rangos en cada valor crítico</h3>
+<p>Calcular <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo></mrow></semantics></math></span> y <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo></mrow></semantics></math></span> en cada valor crítico y completar la discusión.</p>
+<dl aria-label="Definiciones"><dt>Discusión de un sistema</dt><dd>Decir el tipo de sistema para cada valor del parámetro.</dd></dl>
+<p class="idea"><b>Idea clave</b> En cada valor crítico, sustituye el parámetro y calcula los dos rangos con menores: un menor no nulo de <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> y, orlándolo con <span class="katex"><math><semantics><mrow><mi>B</mi></mrow></semantics></math></span>, el de <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mo>⋅</mo></msup></mrow></semantics></math></span>. Iguales: compatible indeterminado; distintos: incompatible.</p>
+<p class="mistake"><b>Error típico</b> <s>Con <span class="katex"><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" lspace="0" rspace="0">−</mo><mn>2</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mn>2</mn></mrow></semantics></math></span>, así que es compatible indeterminado.</s></p>
+<p class="right"><b>Lo correcto</b> Falta <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mo>⋅</mo></msup></mrow></semantics></math></span>: el orlado con <span class="katex"><math><semantics><mrow><mi>B</mi></mrow></semantics></math></span> vale <span class="katex"><math><semantics><mrow><mo form="prefix" lspace="0" rspace="0">−</mo><mn>9</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><msup><mi>A</mi><mo>⋅</mo></msup><mo stretchy="false">)</mo><mo>=</mo><mn>3</mn></mrow></semantics></math></span> y es incompatible.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/parameter-ranks">Ver la lección<span class="hidden">: Los rangos en cada valor crítico</span></a></p>
+</article>
+<article>
+<h3>Resolver según el parámetro</h3>
+<p>Resolver el sistema por Cramer en el caso compatible determinado, con el parámetro dentro.</p>
+<dl aria-label="Definiciones"><dt>Solución en función del parámetro</dt><dd>Expresiones con el parámetro dentro para cada incógnita.</dd></dl>
+<p class="idea"><b>Idea clave</b> En el caso compatible determinado, Cramer da la solución en función del parámetro; se simplifica dividiendo entre los factores de <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></semantics></math></span>, que ahí no son 0. En los casos indeterminados se resuelve con <span class="katex"><math><semantics><mrow><mi>λ</mi></mrow></semantics></math></span>.</p>
+<p class="mistake"><b>Error típico</b> <s>La solución <span class="katex"><math><semantics><mrow><mi>x</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>a</mi><mo>+</mo><mn>2</mn></mrow></mfrac></mrow></semantics></math></span> vale para todo <span class="katex"><math><semantics><mrow><mi>a</mi></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> Solo para <span class="katex"><math><semantics><mrow><mi>a</mi><mo mathvariant="normal">≠</mo><mn>1</mn></mrow></semantics></math></span> y <span class="katex"><math><semantics><mrow><mi>a</mi><mo mathvariant="normal">≠</mo><mo form="prefix" lspace="0" rspace="0">−</mo><mn>2</mn></mrow></semantics></math></span>: con <span class="katex"><math><semantics><mrow><mi>a</mi><mo>=</mo><mo form="prefix" lspace="0" rspace="0">−</mo><mn>2</mn></mrow></semantics></math></span> no hay solución y con <span class="katex"><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow></semantics></math></span> hay infinitas.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/parameter-solve">Ver la lección<span class="hidden">: Resolver según el parámetro</span></a></p>
+</article>
+</section>
+<section class="green">
+<h2>Problemas</h2>
+<article>
+<h3>Más ecuaciones que incógnitas</h3>
+<p>Discutir un sistema con más ecuaciones que incógnitas con el determinante de <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mo>⋅</mo></msup></mrow></semantics></math></span>.</p>
+<dl aria-label="Definiciones"><dt>Ecuación que sobra</dt><dd>La que es combinación de las otras: se puede quitar sin cambiar las soluciones.</dd></dl>
+<p class="idea"><b>Idea clave</b> Con más ecuaciones que incógnitas, <span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> no es cuadrada y su rango es como mucho el número de incógnitas. Si <span class="katex"><math><semantics><mrow><msup><mi>A</mi><mo>⋅</mo></msup></mrow></semantics></math></span> es cuadrada, el sistema es incompatible cuando <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><msup><mi>A</mi><mo>⋅</mo></msup><mi mathvariant="normal">∣</mi><mo mathvariant="normal">≠</mo><mn>0</mn></mrow></semantics></math></span>.</p>
+<p class="mistake"><b>Error típico</b> <s><span class="katex"><math><semantics><mrow><mi>A</mi></mrow></semantics></math></span> es <span class="katex"><math><semantics><mrow><mn>3</mn><mo>×</mo><mn>2</mn></mrow></semantics></math></span>, así que <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>=</mo><mn>3</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> El rango no puede pasar del número de columnas: <span class="katex"><math><semantics><mrow><mi mathvariant="normal">rg</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>A</mi><mo stretchy="false">)</mo><mo>≤</mo><mn>2</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/extra-equations">Ver la lección<span class="hidden">: Más ecuaciones que incógnitas</span></a></p>
+</article>
+<article>
+<h3>Problemas de enunciado</h3>
+<p>Plantear un problema como un sistema de tres incógnitas y resolverlo con Rouché y Cramer.</p>
+<dl aria-label="Definiciones"><dt>Plantear un problema</dt><dd>Elegir las incógnitas y escribir una ecuación por cada dato.</dd></dl>
+<p class="idea"><b>Idea clave</b> En un problema: una incógnita por cada cantidad desconocida y una ecuación por cada dato. Rouché dice si hay solución y Cramer la calcula. Al final, comprueba que la solución tiene sentido.</p>
+<p class="mistake"><b>Error típico</b> <s>«Ana tiene el doble que Bea»: <span class="katex"><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>=</mo><mi>y</mi></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> El doble lo tiene Ana: <span class="katex"><math><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn><mi>y</mi></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/word-problems">Ver la lección<span class="hidden">: Problemas de enunciado</span></a></p>
+</article>
+<article>
+<h3>Problemas con parámetro</h3>
+<p>Hallar el valor del parámetro cuando se da una solución, y ver si esa solución es la única.</p>
+<dl aria-label="Definiciones"><dt>Solución dada</dt><dd>Una terna que da el enunciado; tiene que cumplir todas las ecuaciones.</dd></dl>
+<p class="idea"><b>Idea clave</b> Si se da una solución, se sustituye: cada ecuación da una condición sobre el parámetro, y todas deben dar el mismo valor. Después, <span class="katex"><math><semantics><mrow><mi mathvariant="normal">∣</mi><mi>A</mi><mi mathvariant="normal">∣</mi></mrow></semantics></math></span> dice si esa solución es la única.</p>
+<p class="mistake"><b>Error típico</b> <s>Basta con una ecuación: de la segunda sale <span class="katex"><math><semantics><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></semantics></math></span>, y ya está.</s></p>
+<p class="right"><b>Lo correcto</b> Hay que comprobar todas: si otra ecuación diera otro valor, la terna no sería solución para ningún <span class="katex"><math><semantics><mrow><mi>a</mi></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/batx2-zientziak/sistemas/teoria/parameter-problems">Ver la lección<span class="hidden">: Problemas con parámetro</span></a></p>
+</article>
+</section>
+<p><a class="open" href="/?lang=es#/matematika/batx2-zientziak/sistemas">Abrir la unidad interactiva</a></p>
+<h2>Otros temas del curso</h2>
+<ul class="names"><li><a href="/es/matematika/batx2-zientziak/matrices/">Matrices</a></li><li><a href="/es/matematika/batx2-zientziak/determinantes/">Determinantes</a></li><li><a href="/es/matematika/batx2-zientziak/vectores-espacio/">Vectores en el espacio</a></li><li><a href="/es/matematika/batx2-zientziak/rectas-planos/">Rectas y planos en el espacio</a></li><li><a href="/es/matematika/batx2-zientziak/angulos-distancias/">Ángulos y distancias</a></li><li><a href="/es/matematika/batx2-zientziak/limites-continuidad/">Límites y continuidad</a></li><li><a href="/es/matematika/batx2-zientziak/derivadas/">Derivadas</a></li><li><a href="/es/matematika/batx2-zientziak/aplicaciones-derivada/">Aplicaciones de la derivada</a></li><li><a href="/es/matematika/batx2-zientziak/representacion-funciones/">Representación de funciones</a></li><li><a href="/es/matematika/batx2-zientziak/integrales-indefinidas/">Integrales indefinidas</a></li><li><a href="/es/matematika/batx2-zientziak/integral-definida/">Integral definida</a></li><li><a href="/es/matematika/batx2-zientziak/probabilidad/">Probabilidad</a></li><li><a href="/es/matematika/batx2-zientziak/binomial-normal/">Distribuciones binomial y normal</a></li></ul>
+</main>
+<footer><a href="/?lang=es#/">matella.net</a> · Matemáticas con sentido</footer>
+</body>
+</html>

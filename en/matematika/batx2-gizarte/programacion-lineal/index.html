@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linear programming (2nd Bachillerato · Social Sciences): theory and exercises | Matella</title>
+<meta name="description" content="Linear programming, 2nd Bachillerato · Social Sciences: 11 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.">
+<link rel="canonical" href="https://matella.net/en/matematika/batx2-gizarte/programacion-lineal/">
+<link rel="alternate" hreflang="eu" href="https://matella.net/eu/matematika/batx2-gizarte/programacion-lineal/">
+<link rel="alternate" hreflang="es" href="https://matella.net/es/matematika/batx2-gizarte/programacion-lineal/">
+<link rel="alternate" hreflang="en" href="https://matella.net/en/matematika/batx2-gizarte/programacion-lineal/">
+<link rel="alternate" hreflang="ar" href="https://matella.net/ar/matematika/batx2-gizarte/programacion-lineal/">
+<link rel="alternate" hreflang="x-default" href="https://matella.net/en/matematika/batx2-gizarte/programacion-lineal/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matella">
+<meta property="og:url" content="https://matella.net/en/matematika/batx2-gizarte/programacion-lineal/">
+<meta property="og:title" content="Linear programming (2nd Bachillerato · Social Sciences): theory and exercises">
+<meta property="og:description" content="Linear programming, 2nd Bachillerato · Social Sciences: 11 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.">
+<meta property="og:image" content="https://matella.net/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/pages-668707e1.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Linear programming · 2nd Bachillerato · Social Sciences","description":"Linear programming, 2nd Bachillerato · Social Sciences: 11 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.","educationalLevel":"2nd Bachillerato · Social Sciences","url":"https://matella.net/en/matematika/batx2-gizarte/programacion-lineal/","inLanguage":"en","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Matella","url":"https://matella.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Matella","item":"https://matella.net/en/"},{"@type":"ListItem","position":2,"name":"2nd Bachillerato · Social Sciences","item":"https://matella.net/en/matematika/batx2-gizarte/"},{"@type":"ListItem","position":3,"name":"Linear programming","item":"https://matella.net/en/matematika/batx2-gizarte/programacion-lineal/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="/en/"><img src="/favicon.svg" alt="" width="40" height="40">Matella</a>
+<nav aria-label="Languages"><a href="/eu/matematika/batx2-gizarte/programacion-lineal/" hreflang="eu" lang="eu">Euskara</a><a href="/es/matematika/batx2-gizarte/programacion-lineal/" hreflang="es" lang="es">Castellano</a><a href="/en/matematika/batx2-gizarte/programacion-lineal/" hreflang="en" lang="en" aria-current="page">English</a><a href="/ar/matematika/batx2-gizarte/programacion-lineal/" hreflang="ar" lang="ar">العربية</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="Where you are"><a href="/en/">Matella</a><i aria-hidden="true">/</i><a href="/en/matematika/batx2-gizarte/">2nd Bachillerato · Social Sciences</a><i aria-hidden="true">/</i><span aria-current="page">Linear programming</span></nav>
+<h1>Linear programming</h1>
+<p class="lead">Inequalities and regions, the constraints of a statement, the feasible region and its vertices, the objective function and level lines, the kinds of solution and problems of greatest profit and least cost.</p>
+<p><a class="open" href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal">Open the interactive unit</a></p>
+<nav class="sections" aria-label="Parts of the unit"><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria">Learn</a><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/laborategia">Lab</a><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/ariketak">Exercises</a><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/erronkak">Challenges</a><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/jokuak">Games</a></nav>
+<section class="blue">
+<h2>Inequalities and regions</h2>
+<article>
+<h3>Half-planes and regions</h3>
+<p>Solve a linear inequality in two unknowns with a test point, and a system of inequalities as the common region of the half-planes.</p>
+<dl aria-label="Definitions"><dt>Half-plane</dt><dd>Each of the two parts into which a straight line splits the plane.</dd><dt>Boundary line</dt><dd>The line <span class="katex"><math><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>=</mo><mi>c</mi></mrow></semantics></math></span> that separates the points that satisfy the inequality from those that do not.</dd></dl>
+<p class="idea"><b>Key idea</b> Each linear inequality is a half-plane; a test point that is not on the line tells you which one. The solution of the system is the region common to all of them.</p>
+<p class="mistake"><b>Common mistake</b> <s>Test point <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>0</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></semantics></math></span> for <span class="katex"><math><semantics><mrow><mi>x</mi><mo>−</mo><mn>2</mn><mi>y</mi><mo>≤</mo><mn>0</mn></mrow></semantics></math></span></s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>0</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></semantics></math></span> is on the line <span class="katex"><math><semantics><mrow><mi>x</mi><mo>−</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>0</mn></mrow></semantics></math></span>: it tells you nothing. Try another one, such as <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/half-plane-regions">See the lesson<span class="hidden">: Half-planes and regions</span></a></p>
+</article>
+<article>
+<h3>Closed, open and empty regions</h3>
+<p>Tell whether the region of a system of inequalities is closed (a polygon), open (it has no end) or empty (there is no solution).</p>
+<dl aria-label="Definitions"><dt>Bounded region</dt><dd>A region that fits inside a circle: a triangle, a quadrilateral…</dd><dt>Empty region</dt><dd>There is no point that satisfies all the inequalities at once.</dd></dl>
+<p class="idea"><b>Key idea</b> Draw the half-planes and see what they have in common: a polygon, a region that does not close, or nothing. If there is no common region, the system of inequalities has no solution.</p>
+<p class="mistake"><b>Common mistake</b> <s><span class="katex"><math><semantics><mrow><mo fence="true">{</mo><mtable rowspacing="0.36em" columnalign="left left" columnspacing="1em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>≤</mo><mn>1</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="false"><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>≥</mo><mn>3</mn></mrow></mstyle></mtd></mtr></mtable></mrow></semantics></math></span>: the solution is the strip between the two lines.</s></p>
+<p class="right"><b>The right way</b> A sum cannot be at most 1 and at least 3 at the same time: the region is empty.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/region-cases">See the lesson<span class="hidden">: Closed, open and empty regions</span></a></p>
+</article>
+<article>
+<h3>The constraints of a statement</h3>
+<p>Write the conditions of a problem as inequalities: «at most» is <span class="katex"><math><semantics><mrow><mo>≤</mo></mrow></semantics></math></span> and «at least» is <span class="katex"><math><semantics><mrow><mo>≥</mo></mrow></semantics></math></span>.</p>
+<dl aria-label="Definitions"><dt>Constraint</dt><dd>A condition of the problem written as an inequality.</dd></dl>
+<p class="idea"><b>Key idea</b> Name the variables and write each condition as an inequality: «at most», «no more than» or «does not exceed» is <span class="katex"><math><semantics><mrow><mo>≤</mo></mrow></semantics></math></span>; «at least» or «no less than» is <span class="katex"><math><semantics><mrow><mo>≥</mo></mrow></semantics></math></span>. Always add <span class="katex"><math><semantics><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow></semantics></math></span>.</p>
+<p class="mistake"><b>Common mistake</b> <s>«At most 40 hours»: I wrote <span class="katex"><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>≥</mo><mn>40</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> «At most» means it does not go over: <span class="katex"><math><semantics><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>≤</mo><mn>40</mn></mrow></semantics></math></span>. «At least» is <span class="katex"><math><semantics><mrow><mo>≥</mo></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/constraints">See the lesson<span class="hidden">: The constraints of a statement</span></a></p>
+</article>
+</section>
+<section class="violet">
+<h2>The feasible region</h2>
+<article>
+<h3>The vertices of the feasible region</h3>
+<p>Draw the feasible region and find its vertices by working out where the boundary lines cross.</p>
+<dl aria-label="Definitions"><dt>Feasible region</dt><dd>The region of the points that satisfy every constraint.</dd><dt>Vertex</dt><dd>Where two boundary lines cross, inside the region.</dd></dl>
+<p class="idea"><b>Key idea</b> The vertices are where the boundary lines cross, with the axes and with each other, but only those that satisfy every constraint. Where two lines cross is found by solving a system of two equations.</p>
+<p class="mistake"><b>Common mistake</b> <s>In the region of <span class="katex"><math><semantics><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>≤</mo><mn>6</mn></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>≤</mo><mn>8</mn></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>8</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></semantics></math></span> is a vertex too, because it is where <span class="katex"><math><semantics><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>8</mn></mrow></semantics></math></span> cuts the axis.</s></p>
+<p class="right"><b>The right way</b> A crossing is a vertex only if it satisfies every constraint. At <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>8</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mn>8</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>8</mn><mo>&gt;</mo><mn>6</mn></mrow></semantics></math></span>: it is outside.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/vertices">See the lesson<span class="hidden">: The vertices of the feasible region</span></a></p>
+</article>
+<article>
+<h3>Whole-number solutions</h3>
+<p>When the variables are whole units, count and list the whole points of the region.</p>
+<dl aria-label="Definitions"><dt>Whole-number solution</dt><dd>A point of the region with whole coordinates: when only whole units are made.</dd></dl>
+<p class="idea"><b>Key idea</b> When the variables are whole units (cars, people, boxes), the solutions are the whole points of the region. To count them, take each value of one variable, count the whole values of the other and add up.</p>
+<p class="mistake"><b>Common mistake</b> <s>The numbers of cars and vans can be any point of the region, <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>1.5</mn><mo separator="true">;</mo><mtext> </mtext><mn>2</mn><mo stretchy="false">)</mo></mrow></semantics></math></span> too.</s></p>
+<p class="right"><b>The right way</b> You cannot hire half a car: only the points with whole coordinates count.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/integer-points">See the lesson<span class="hidden">: Whole-number solutions</span></a></p>
+</article>
+</section>
+<section class="mustard">
+<h2>The objective function</h2>
+<article>
+<h3>The objective function and level lines</h3>
+<p>Move the level lines of <span class="katex"><math><semantics><mrow><mi>F</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi></mrow></semantics></math></span> parallel to themselves and find the optimum at the last point where they leave the region.</p>
+<dl aria-label="Definitions"><dt>Objective function</dt><dd>The function <span class="katex"><math><semantics><mrow><mi>F</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi></mrow></semantics></math></span> to be made as large or as small as possible: a profit, a cost…</dd><dt>Level line</dt><dd>The points with the same value of <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span>: the line <span class="katex"><math><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>=</mo><mi>k</mi></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Key idea</b> The level lines of <span class="katex"><math><semantics><mrow><mi>F</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi></mrow></semantics></math></span> are <span class="katex"><math><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>=</mo><mi>k</mi></mrow></semantics></math></span>, all parallel. Move the line in the direction where <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span> improves: the last point of the region it touches is the optimum, and it is always a vertex.</p>
+<p class="mistake"><b>Common mistake</b> <s>The level lines of <span class="katex"><math><semantics><mrow><mi>F</mi><mo>=</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi></mrow></semantics></math></span> change their slope with each <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> All the lines <span class="katex"><math><semantics><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mi>k</mi></mrow></semantics></math></span> have the same slope; when <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span> changes, they move parallel to each other.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/level-lines">See the lesson<span class="hidden">: The objective function and level lines</span></a></p>
+</article>
+<article>
+<h3>The optimum is at a vertex</h3>
+<p>Work out the objective function at every vertex in a table and choose the maximum or the minimum.</p>
+<dl aria-label="Definitions"><dt>Optimal solution</dt><dd>The point of the region that gives the objective function its best value (the largest or the smallest).</dd></dl>
+<p class="idea"><b>Key idea</b> The method of the vertices: find the vertices of the region, work out <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span> at each one in a table and choose the largest (maximum) or the smallest (minimum). The optimum is never only inside: always at a vertex.</p>
+<p class="mistake"><b>Common mistake</b> <s>The maximum of <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span> will be at a point in the middle of the region, like <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> The optimum is always at a vertex (or along a whole side between two vertices): working out the vertices is enough.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/vertex-method">See the lesson<span class="hidden">: The optimum is at a vertex</span></a></p>
+</article>
+</section>
+<section class="coral">
+<h2>Kinds of solution</h2>
+<article>
+<h3>Unique, multiple or no optimum</h3>
+<p>Tell whether a linear programming problem has a unique solution, a multiple one, no optimum or none at all.</p>
+<dl aria-label="Definitions"><dt>Multiple solution</dt><dd>When the optimum is at every point of the side between two vertices.</dd><dt>Unbounded region</dt><dd>A region that does not close: it goes on for ever in some direction.</dd></dl>
+<p class="idea"><b>Key idea</b> Unique: at a single vertex. Multiple: two vertices have the same best value and the whole side between them is a solution. No optimum: the region does not close where <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span> improves. No solution: the region is empty.</p>
+<p class="mistake"><b>Common mistake</b> <s>Two vertices give the same value of <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span>, so there is no solution.</s></p>
+<p class="right"><b>The right way</b> If two vertices give the same best value, the solution is multiple: every point of the side between them.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/solution-types">See the lesson<span class="hidden">: Unique, multiple or no optimum</span></a></p>
+</article>
+</section>
+<section class="green">
+<h2>Problems</h2>
+<article>
+<h3>Greatest profit</h3>
+<p>Set up a production problem from a table and find the greatest profit by the method of the vertices.</p>
+<dl aria-label="Definitions"><dt>Profit</dt><dd>What each unit leaves times the number of units; it is the objective function.</dd></dl>
+<p class="idea"><b>Key idea</b> In a production problem, each resource (hours, materials) is a constraint and the profit is <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span>. The method of the vertices says how much to make; often the best is to mix both products.</p>
+<p class="mistake"><b>Common mistake</b> <s>To make the most profit, make only the product that leaves most, as much as possible.</s></p>
+<p class="right"><b>The right way</b> The constraints limit it. Work out <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span> at every vertex: often the optimum mixes both products.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/max-profit">See the lesson<span class="hidden">: Greatest profit</span></a></p>
+</article>
+<article>
+<h3>Least cost</h3>
+<p>Set up a diet or transport problem with «at least» constraints and find the least cost.</p>
+<dl aria-label="Definitions"><dt>Cost</dt><dd>The price of what is bought times the amount; it is to be made as small as possible.</dd></dl>
+<p class="idea"><b>Key idea</b> In diet and transport problems the constraints are «at least» and the region does not close upwards. Even so, the minimum exists, at a vertex: work out <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span> at the vertices and choose the smallest.</p>
+<p class="mistake"><b>Common mistake</b> <s>The least cost is at <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>0</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>: buying nothing is cheapest.</s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>0</mn><mo separator="true">,</mo><mn>0</mn><mo stretchy="false">)</mo></mrow></semantics></math></span> does not satisfy the «at least» constraints: it is not in the region. The minimum is at a vertex of the region.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/min-cost">See the lesson<span class="hidden">: Least cost</span></a></p>
+</article>
+<article>
+<h3>A complete problem</h3>
+<p>Solve a complete problem in five steps, as in the university entrance exam, and answer in words.</p>
+<dl aria-label="Definitions"><dt>Setting up</dt><dd>Writing the variables, the constraints and the objective function from the statement.</dd></dl>
+<p class="idea"><b>Key idea</b> Five steps: variables, constraints and <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span>, region, vertices, and <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span> at the vertices. At the end answer both things in words: how much to make and what profit it gives, with units.</p>
+<p class="mistake"><b>Common mistake</b> <s>I found the vertices and <span class="katex"><math><semantics><mrow><mi>F</mi></mrow></semantics></math></span> is greatest at <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>60</mn><mo separator="true">,</mo><mn>40</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>, so the profit is 60 and 40.</s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><mo stretchy="false">(</mo><mn>60</mn><mo separator="true">,</mo><mn>40</mn><mo stretchy="false">)</mo></mrow></semantics></math></span> says how much to make; the profit is <span class="katex"><math><semantics><mrow><mi>F</mi><mo stretchy="false">(</mo><mn>60</mn><mo separator="true">,</mo><mn>40</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>. Answer both, with their units.</p>
+<p><a href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal/teoria/full-problem">See the lesson<span class="hidden">: A complete problem</span></a></p>
+</article>
+</section>
+<p><a class="open" href="/?lang=en#/matematika/batx2-gizarte/programacion-lineal">Open the interactive unit</a></p>
+<h2>Other topics in this course</h2>
+<ul class="names"><li><a href="/en/matematika/batx2-gizarte/matrices/">Matrices</a></li><li><a href="/en/matematika/batx2-gizarte/determinantes/">Determinants</a></li><li><a href="/en/matematika/batx2-gizarte/sistemas/">Systems of equations</a></li><li><a href="/en/matematika/batx2-gizarte/limites-continuidad/">Limits and continuity</a></li><li><a href="/en/matematika/batx2-gizarte/derivadas/">Derivatives</a></li><li><a href="/en/matematika/batx2-gizarte/aplicaciones-derivada/">Applications of the derivative</a></li><li><a href="/en/matematika/batx2-gizarte/representacion-funciones/">Curve sketching</a></li><li><a href="/en/matematika/batx2-gizarte/integrales/">Integrals</a></li><li><a href="/en/matematika/batx2-gizarte/probabilidad/">Probability</a></li><li><a href="/en/matematika/batx2-gizarte/binomial-normal/">Binomial and normal distributions</a></li><li><a href="/en/matematika/batx2-gizarte/muestreo/">Sampling</a></li><li><a href="/en/matematika/batx2-gizarte/inferencia/">Statistical inference</a></li></ul>
+</main>
+<footer><a href="/?lang=en#/">matella.net</a> · Maths that makes sense</footer>
+</body>
+</html>

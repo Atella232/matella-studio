@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discrete probability distributions (1st Bachillerato · Social Sciences): theory and exercises | Matella</title>
+<meta name="description" content="Discrete probability distributions, 1st Bachillerato · Social Sciences: 14 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.">
+<link rel="canonical" href="https://matella.net/en/matematika/batx1-gizarte/distribuciones-discretas/">
+<link rel="alternate" hreflang="eu" href="https://matella.net/eu/matematika/batx1-gizarte/distribuciones-discretas/">
+<link rel="alternate" hreflang="es" href="https://matella.net/es/matematika/batx1-gizarte/distribuciones-discretas/">
+<link rel="alternate" hreflang="en" href="https://matella.net/en/matematika/batx1-gizarte/distribuciones-discretas/">
+<link rel="alternate" hreflang="ar" href="https://matella.net/ar/matematika/batx1-gizarte/distribuciones-discretas/">
+<link rel="alternate" hreflang="x-default" href="https://matella.net/en/matematika/batx1-gizarte/distribuciones-discretas/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matella">
+<meta property="og:url" content="https://matella.net/en/matematika/batx1-gizarte/distribuciones-discretas/">
+<meta property="og:title" content="Discrete probability distributions (1st Bachillerato · Social Sciences): theory and exercises">
+<meta property="og:description" content="Discrete probability distributions, 1st Bachillerato · Social Sciences: 14 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.">
+<meta property="og:image" content="https://matella.net/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/pages-668707e1.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Discrete probability distributions · 1st Bachillerato · Social Sciences","description":"Discrete probability distributions, 1st Bachillerato · Social Sciences: 14 lessons, an interactive lab, 50 exercises with solutions, challenges and games. Free, no account needed.","educationalLevel":"1st Bachillerato · Social Sciences","url":"https://matella.net/en/matematika/batx1-gizarte/distribuciones-discretas/","inLanguage":"en","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Matella","url":"https://matella.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Matella","item":"https://matella.net/en/"},{"@type":"ListItem","position":2,"name":"1st Bachillerato · Social Sciences","item":"https://matella.net/en/matematika/batx1-gizarte/"},{"@type":"ListItem","position":3,"name":"Discrete probability distributions","item":"https://matella.net/en/matematika/batx1-gizarte/distribuciones-discretas/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="/en/"><img src="/favicon.svg" alt="" width="40" height="40">Matella</a>
+<nav aria-label="Languages"><a href="/eu/matematika/batx1-gizarte/distribuciones-discretas/" hreflang="eu" lang="eu">Euskara</a><a href="/es/matematika/batx1-gizarte/distribuciones-discretas/" hreflang="es" lang="es">Castellano</a><a href="/en/matematika/batx1-gizarte/distribuciones-discretas/" hreflang="en" lang="en" aria-current="page">English</a><a href="/ar/matematika/batx1-gizarte/distribuciones-discretas/" hreflang="ar" lang="ar">العربية</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="Where you are"><a href="/en/">Matella</a><i aria-hidden="true">/</i><a href="/en/matematika/batx1-gizarte/">1st Bachillerato · Social Sciences</a><i aria-hidden="true">/</i><span aria-current="page">Discrete probability distributions</span></nav>
+<h1>Discrete probability distributions</h1>
+<p class="lead">A review of compound probability and then what is new: discrete random variables with their table, mean and standard deviation, the gain of a raffle, the Galton board and the binomial distribution, and fitting real data to a binomial.</p>
+<p><a class="open" href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas">Open the interactive unit</a></p>
+<nav class="sections" aria-label="Parts of the unit"><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria">Learn</a><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/laborategia">Lab</a><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/ariketak">Exercises</a><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/erronkak">Challenges</a><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/jokuak">Games</a></nav>
+<section class="blue">
+<h2>Before you start: compound probability</h2>
+<article>
+<h3>With and without replacement</h3>
+<p>Work out the probability of two draws with a tree, putting the ball back and not, and tell the two cases apart.</p>
+<dl aria-label="Definitions"><dt>Drawing with replacement</dt><dd>What is drawn goes back before the next draw: the box stays the same.</dd></dl>
+<p class="idea"><b>Key idea</b> With replacement, the draws are independent and the same probabilities are multiplied. Without replacement, the second depends on the first: it is worked out with what is left in the box. For ‘at least one’, use the complement: 1 minus the probability of ‘none’.</p>
+<p class="mistake"><b>Common mistake</b> <s>Two cards are drawn from a deck without putting them back. Two aces: <span class="katex"><math><semantics><mrow><mfrac><mn>4</mn><mn>40</mn></mfrac><mo>⋅</mo><mfrac><mn>4</mn><mn>40</mn></mfrac></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> After the first ace, 3 aces are left among 39 cards: <span class="katex"><math><semantics><mrow><mfrac><mn>4</mn><mn>40</mn></mfrac><mo>⋅</mo><mfrac><mn>3</mn><mn>39</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>130</mn></mfrac></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/compound">See the lesson<span class="hidden">: With and without replacement</span></a></p>
+</article>
+<article>
+<h3>How many orders?</h3>
+<p>Multiply the probability of one order by the number of orders, counting the orders with a binomial coefficient.</p>
+<p class="idea"><b>Key idea</b> If all the orders have the same probability, the probability is the number of orders times the probability of one. To place <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span> successes in <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> trials there are <span class="katex"><math><semantics><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi>n</mi><mi>k</mi></mfrac><mo fence="true">)</mo></mrow></semantics></math></span> orders.</p>
+<p class="mistake"><b>Common mistake</b> <s>Tossing a coin 4 times, exactly 2 heads: <span class="katex"><math><semantics><mrow><msup><mn>0.5</mn><mn>4</mn></msup><mo>=</mo><mfrac><mn>1</mn><mn>16</mn></mfrac></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> That is the probability of just one order. There are <span class="katex"><math><semantics><mrow><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mn>4</mn><mn>2</mn></mfrac><mo fence="true">)</mo></mrow><mo>=</mo><mn>6</mn></mrow></semantics></math></span> orders: <span class="katex"><math><semantics><mrow><mn>6</mn><mo>⋅</mo><mfrac><mn>1</mn><mn>16</mn></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>8</mn></mfrac></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/orders">See the lesson<span class="hidden">: How many orders?</span></a></p>
+</article>
+</section>
+<section class="violet">
+<h2>Discrete random variable</h2>
+<article>
+<h3>A random variable and its distribution</h3>
+<p>Attach a number to each outcome of an experiment and write its probability distribution in a table, like a frequency table.</p>
+<dl aria-label="Definitions"><dt>Discrete random variable</dt><dd>A rule that attaches a number to each outcome of an experiment, with separate values <span class="katex"><math><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub></mrow></semantics></math></span>.</dd><dt>Probability distribution</dt><dd>The table of the values of the variable and their probabilities <span class="katex"><math><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Key idea</b> A discrete random variable <span class="katex"><math><semantics><mrow><mi>X</mi></mrow></semantics></math></span> takes separate values <span class="katex"><math><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub></mrow></semantics></math></span> with probabilities <span class="katex"><math><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>=</mo><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow></semantics></math></span>. Its distribution is the table with columns <span class="katex"><math><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub></mrow></semantics></math></span>, like a table of relative frequencies, but it tells what is expected when the experiment is repeated many times.</p>
+<p class="mistake"><b>Common mistake</b> <s>The number of heads of 3 coins has 4 values (0, 1, 2, 3); so <span class="katex"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> The values are not equally likely: a single head comes up in 3 of the 8 outcomes, <span class="katex"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>3</mn><mn>8</mn></mfrac></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/random-variable">See the lesson<span class="hidden">: A random variable and its distribution</span></a></p>
+</article>
+<article>
+<h3>A well-made table</h3>
+<p>Check whether a table is a probability distribution, find the missing probability and work out that of an event by adding its values.</p>
+<p class="idea"><b>Key idea</b> A table is a probability distribution if each <span class="katex"><math><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub></mrow></semantics></math></span> is between 0 and 1 and they all add up to 1: <span class="katex"><math><semantics><mrow><mo>∑</mo><msub><mi>p</mi><mi>i</mi></msub><mo>=</mo><mn>1</mn></mrow></semantics></math></span>. The missing one is <span class="katex"><math><semantics><mrow><mn>1</mn></mrow></semantics></math></span> minus the others. The probability of an event is the sum of those of its values.</p>
+<p class="mistake"><b>Common mistake</b> <s>The table of probabilities 0.5, 0.4 and 0.3 is a distribution, because none is negative.</s></p>
+<p class="right"><b>The right way</b> They must also add up to 1, and these add up to <span class="katex"><math><semantics><mrow><mn>0.5</mn><mo>+</mo><mn>0.4</mn><mo>+</mo><mn>0.3</mn><mo>=</mo><mn>1.2</mn></mrow></semantics></math></span>: it is not a distribution.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/probability-table">See the lesson<span class="hidden">: A well-made table</span></a></p>
+</article>
+<article>
+<h3>Mean and standard deviation</h3>
+<p>Work out the mean <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span> and the standard deviation <span class="katex"><math><semantics><mrow><mi>σ</mi></mrow></semantics></math></span> of a discrete variable with the table of columns <span class="katex"><math><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub><mtext> </mtext><msub><mi>x</mi><mi>i</mi></msub></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub><mtext> </mtext><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup></mrow></semantics></math></span>.</p>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><mi>μ</mi><mo>=</mo><mo>∑</mo><msub><mi>p</mi><mi>i</mi></msub><mtext> </mtext><msub><mi>x</mi><mi>i</mi></msub></mrow></semantics></math></span> is the mean you would get by repeating the experiment many times, and it need not be a value of <span class="katex"><math><semantics><mrow><mi>X</mi></mrow></semantics></math></span>. <span class="katex"><math><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mo>∑</mo><msub><mi>p</mi><mi>i</mi></msub><mtext> </mtext><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mo>−</mo><msup><mi>μ</mi><mn>2</mn></msup></mrow></msqrt></mrow></semantics></math></span> measures how far the values spread from <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span>.</p>
+<p class="mistake"><b>Common mistake</b> <s>If <span class="katex"><math><semantics><mrow><mi>μ</mi><mo>=</mo><mn>2</mn></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mo>∑</mo><msub><mi>p</mi><mi>i</mi></msub><mtext> </mtext><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mo>=</mo><mn>5</mn></mrow></semantics></math></span>, then <span class="katex"><math><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mn>5</mn></msqrt></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> The square of the mean has to be subtracted before taking the root: <span class="katex"><math><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mn>5</mn><mo>−</mo><msup><mn>2</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>1</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/mean-sd">See the lesson<span class="hidden">: Mean and standard deviation</span></a></p>
+</article>
+<article>
+<h3>The mean gain of a raffle</h3>
+<p>Work out the mean gain of a raffle or a game and decide whether it is fair, favourable or unfavourable.</p>
+<dl aria-label="Definitions"><dt>Fair game</dt><dd>A game with mean gain 0: in the long run, you neither win nor lose.</dd></dl>
+<p class="idea"><b>Key idea</b> The mean gain is the mean prize minus what it costs to play. If it is 0, the game is fair; if it is positive, favourable to the player; if negative, unfavourable. Raffles usually leave a profit for whoever runs them.</p>
+<p class="mistake"><b>Common mistake</b> <s>Since the top prize (€300) is much bigger than the ticket (€2), it pays to play.</s></p>
+<p class="right"><b>The right way</b> The prize has to be weighted by its probability: the mean gain is <span class="katex"><math><semantics><mrow><mi>μ</mi></mrow></semantics></math></span> minus the price of the ticket.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/expected-gain">See the lesson<span class="hidden">: The mean gain of a raffle</span></a></p>
+</article>
+</section>
+<section class="mustard">
+<h2>The binomial distribution</h2>
+<article>
+<h3>The Galton board</h3>
+<p>Work out the probability that a ball falls into each bin of the Galton board, counting the paths with binomial coefficients.</p>
+<dl aria-label="Definitions"><dt>Galton board</dt><dd>A board with rows of pins: each ball goes right or left at each pin and falls into a bin at the bottom.</dd></dl>
+<p class="idea"><b>Key idea</b> On a Galton board with <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> rows, the ball lands in bin <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span> if it goes right <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span> times. There are <span class="katex"><math><semantics><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi>n</mi><mi>k</mi></mfrac><mo fence="true">)</mo></mrow></semantics></math></span> paths, each with probability <span class="katex"><math><semantics><mrow><mfrac><mn>1</mn><msup><mn>2</mn><mi>n</mi></msup></mfrac></mrow></semantics></math></span>. That is why the balls pile up in the middle: more paths reach it.</p>
+<p class="mistake"><b>Common mistake</b> <s>A Galton board with 4 rows has 5 bins; so each one has probability <span class="katex"><math><semantics><mrow><mfrac><mn>1</mn><mn>5</mn></mfrac></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> More paths reach the middle bins: <span class="katex"><math><semantics><mrow><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mn>4</mn><mn>2</mn></mfrac><mo fence="true">)</mo></mrow><mo>=</mo><mn>6</mn></mrow></semantics></math></span> of the 16, and only one reaches each end.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/galton">See the lesson<span class="hidden">: The Galton board</span></a></p>
+</article>
+<article>
+<h3>When is it binomial?</h3>
+<p>Recognise whether a situation is a binomial distribution and give its parameters <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mi>p</mi></mrow></semantics></math></span>.</p>
+<dl aria-label="Definitions"><dt>Binomial distribution</dt><dd>That of the number of successes in <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> equal, independent trials, with the same probability of success <span class="katex"><math><semantics><mrow><mi>p</mi></mrow></semantics></math></span>.</dd></dl>
+<p class="idea"><b>Key idea</b> <span class="katex"><math><semantics><mrow><mi>X</mi></mrow></semantics></math></span> is a binomial <span class="katex"><math><semantics><mrow><mi>B</mi><mo stretchy="false">(</mo><mi>n</mi><mo separator="true">;</mo><mtext> </mtext><mi>p</mi><mo stretchy="false">)</mo></mrow></semantics></math></span> if there are <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> equal, independent trials, each with two outcomes (success or failure), the probability of success <span class="katex"><math><semantics><mrow><mi>p</mi></mrow></semantics></math></span> is always the same and <span class="katex"><math><semantics><mrow><mi>X</mi></mrow></semantics></math></span> counts the successes. <span class="katex"><math><semantics><mrow><mi>q</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>p</mi></mrow></semantics></math></span>. When drawing without replacement, <span class="katex"><math><semantics><mrow><mi>p</mi></mrow></semantics></math></span> changes and it is not binomial.</p>
+<p class="mistake"><b>Common mistake</b> <s>Three cards are drawn from a deck without putting them back and the golds are counted: <span class="katex"><math><semantics><mrow><mi>B</mi><mo stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mtext> </mtext><mn>0.25</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> Without replacement, the probability of a gold changes with each card: it is not binomial.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/is-binomial">See the lesson<span class="hidden">: When is it binomial?</span></a></p>
+</article>
+<article>
+<h3>The binomial formula</h3>
+<p>Work out <span class="katex"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></semantics></math></span> in a binomial: the number of orders times the probability of one.</p>
+<p class="idea"><b>Key idea</b> If <span class="katex"><math><semantics><mrow><mi>X</mi><mo>∼</mo><mi>B</mi><mo stretchy="false">(</mo><mi>n</mi><mo separator="true">;</mo><mtext> </mtext><mi>p</mi><mo stretchy="false">)</mo></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false">)</mo><mo>=</mo><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi>n</mi><mi>k</mi></mfrac><mo fence="true">)</mo></mrow><mtext> </mtext><msup><mi>p</mi><mi>k</mi></msup><mtext> </mtext><msup><mi>q</mi><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></msup></mrow></semantics></math></span>: <span class="katex"><math><semantics><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi>n</mi><mi>k</mi></mfrac><mo fence="true">)</mo></mrow></semantics></math></span> orders, and each order has <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span> successes and <span class="katex"><math><semantics><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></semantics></math></span> failures. The ends are easy: <span class="katex"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mn>0</mn><mo stretchy="false">)</mo><mo>=</mo><msup><mi>q</mi><mi>n</mi></msup></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mi>n</mi><mo stretchy="false">)</mo><mo>=</mo><msup><mi>p</mi><mi>n</mi></msup></mrow></semantics></math></span>.</p>
+<p class="mistake"><b>Common mistake</b> <s>If <span class="katex"><math><semantics><mrow><mi>X</mi><mo>∼</mo><mi>B</mi><mo stretchy="false">(</mo><mn>5</mn><mo separator="true">;</mo><mtext> </mtext><mn>0.25</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mn>2</mn><mo stretchy="false">)</mo><mo>=</mo><msup><mn>0.25</mn><mn>2</mn></msup><mo>⋅</mo><msup><mn>0.75</mn><mn>3</mn></msup></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> That is one order only. The binomial coefficient is missing: <span class="katex"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mn>2</mn><mo stretchy="false">)</mo><mo>=</mo><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mn>5</mn><mn>2</mn></mfrac><mo fence="true">)</mo></mrow><mo>⋅</mo><msup><mn>0.25</mn><mn>2</mn></msup><mo>⋅</mo><msup><mn>0.75</mn><mn>3</mn></msup></mrow></semantics></math></span>, 10 times as much.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/binomial-formula">See the lesson<span class="hidden">: The binomial formula</span></a></p>
+</article>
+<article>
+<h3>At least, at most and none</h3>
+<p>Work out events given in words (<span class="katex"><math><semantics><mrow><mo>≥</mo></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mo>&gt;</mo></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mo>≤</mo></mrow></semantics></math></span>) in a binomial, using the complement when there are many terms.</p>
+<p class="idea"><b>Key idea</b> ‘At least <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span>’ is <span class="katex"><math><semantics><mrow><mi>X</mi><mo>≥</mo><mi>k</mi></mrow></semantics></math></span>; ‘more than <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span>’, <span class="katex"><math><semantics><mrow><mi>X</mi><mo>&gt;</mo><mi>k</mi></mrow></semantics></math></span>, that is, <span class="katex"><math><semantics><mrow><mi>X</mi><mo>≥</mo><mi>k</mi><mo>+</mo><mn>1</mn></mrow></semantics></math></span>; ‘at most <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span>’, <span class="katex"><math><semantics><mrow><mi>X</mi><mo>≤</mo><mi>k</mi></mrow></semantics></math></span>. ‘Some’ is <span class="katex"><math><semantics><mrow><mn>1</mn><mo>−</mo><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mn>0</mn><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>q</mi><mi>n</mi></msup></mrow></semantics></math></span>. If many terms would have to be added, work out the complement and subtract it from 1.</p>
+<p class="mistake"><b>Common mistake</b> <s>In a <span class="katex"><math><semantics><mrow><mi>B</mi><mo stretchy="false">(</mo><mn>6</mn><mo separator="true">;</mo><mtext> </mtext><mi>p</mi><mo stretchy="false">)</mo></mrow></semantics></math></span>, ‘more than 2’ is <span class="katex"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>≥</mo><mn>2</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> ‘More than 2’ starts at 3: <span class="wide"><math><semantics><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>&gt;</mo><mn>2</mn><mo stretchy="false">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>≥</mo><mn>3</mn><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>≤</mo><mn>2</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/binomial-events">See the lesson<span class="hidden">: At least, at most and none</span></a></p>
+</article>
+<article>
+<h3>Mean and spread</h3>
+<p>Work out <span class="katex"><math><semantics><mrow><mi>μ</mi><mo>=</mo><mi>n</mi><mi>p</mi></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mi>p</mi><mi>q</mi></mrow></msqrt></mrow></semantics></math></span> of a binomial, and compare the spread of two with the coefficient of variation.</p>
+<dl aria-label="Definitions"><dt>Coefficient of variation</dt><dd><span class="katex"><math><semantics><mrow><mi>C</mi><mi>V</mi><mo>=</mo><mfrac><mi>σ</mi><mi>μ</mi></mfrac></mrow></semantics></math></span>: the standard deviation relative to the mean; it compares distributions with different means.</dd></dl>
+<p class="idea"><b>Key idea</b> If <span class="katex"><math><semantics><mrow><mi>X</mi><mo>∼</mo><mi>B</mi><mo stretchy="false">(</mo><mi>n</mi><mo separator="true">;</mo><mtext> </mtext><mi>p</mi><mo stretchy="false">)</mo></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>μ</mi><mo>=</mo><mi>n</mi><mi>p</mi></mrow></semantics></math></span> and <span class="katex"><math><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mi>n</mi><mi>p</mi><mi>q</mi></mrow></msqrt></mrow></semantics></math></span>. To compare the spread of two distributions with different means, use the coefficient of variation <span class="katex"><math><semantics><mrow><mi>C</mi><mi>V</mi><mo>=</mo><mfrac><mi>σ</mi><mi>μ</mi></mfrac></mrow></semantics></math></span>: the one with the larger value is more spread out relative to its mean.</p>
+<p class="mistake"><b>Common mistake</b> <s>If <span class="katex"><math><semantics><mrow><mi>X</mi><mo>∼</mo><mi>B</mi><mo stretchy="false">(</mo><mn>100</mn><mo separator="true">;</mo><mtext> </mtext><mn>0.2</mn><mo stretchy="false">)</mo></mrow></semantics></math></span>, <span class="katex"><math><semantics><mrow><mi>σ</mi><mo>=</mo><mn>100</mn><mo>⋅</mo><mn>0.2</mn><mo>⋅</mo><mn>0.8</mn><mo>=</mo><mn>16</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><mi>n</mi><mi>p</mi><mi>q</mi></mrow></semantics></math></span> is the variance; the standard deviation is its root: <span class="katex"><math><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>4</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/binomial-parameters">See the lesson<span class="hidden">: Mean and spread</span></a></p>
+</article>
+</section>
+<section class="coral">
+<h2>Fitting a binomial</h2>
+<article>
+<h3>From the data to the binomial</h3>
+<p>Find the <span class="katex"><math><semantics><mrow><mi>p</mi></mrow></semantics></math></span> of the binomial that matches a frequency table, using the mean of the data: <span class="katex"><math><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover><mi>n</mi></mfrac></mrow></semantics></math></span>.</p>
+<dl aria-label="Definitions"><dt>Fit</dt><dd>Comparing real data with a model (here, a binomial) to see whether the model works.</dd></dl>
+<p class="idea"><b>Key idea</b> If the data follow a <span class="katex"><math><semantics><mrow><mi>B</mi><mo stretchy="false">(</mo><mi>n</mi><mo separator="true">;</mo><mtext> </mtext><mi>p</mi><mo stretchy="false">)</mo></mrow></semantics></math></span>, their mean is close to <span class="katex"><math><semantics><mrow><mi>n</mi><mi>p</mi></mrow></semantics></math></span>. That is why <span class="katex"><math><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover><mi>n</mi></mfrac></mrow></semantics></math></span> is taken, where <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> is the number of trials in each datum, not the number of data.</p>
+<p class="mistake"><b>Common mistake</b> <s>In 80 groups of three the mean is 1.5; so <span class="katex"><math><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mn>1.5</mn><mn>80</mn></mfrac></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> is the number of trials in each group (3), not the number of groups: <span class="katex"><math><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mn>1.5</mn><mn>3</mn></mfrac><mo>=</mo><mn>0.5</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/fit-p">See the lesson<span class="hidden">: From the data to the binomial</span></a></p>
+</article>
+<article>
+<h3>The expected values</h3>
+<p>Work out the values a binomial expects in a number of data and compare them with the observed ones.</p>
+<p class="idea"><b>Key idea</b> In <span class="katex"><math><semantics><mrow><mi>N</mi></mrow></semantics></math></span> data, a <span class="katex"><math><semantics><mrow><mi>B</mi><mo stretchy="false">(</mo><mi>n</mi><mo separator="true">;</mo><mtext> </mtext><mi>p</mi><mo stretchy="false">)</mo></mrow></semantics></math></span> expects <span class="katex"><math><semantics><mrow><mi>N</mi><mo>⋅</mo><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></semantics></math></span> data with each value <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span>. Those expected values need not be whole numbers, and they add up to <span class="katex"><math><semantics><mrow><mi>N</mi></mrow></semantics></math></span>, like the observed ones.</p>
+<p class="mistake"><b>Common mistake</b> <s>With <span class="katex"><math><semantics><mrow><mi>B</mi><mo stretchy="false">(</mo><mn>3</mn><mo separator="true">;</mo><mtext> </mtext><mn>0.5</mn><mo stretchy="false">)</mo></mrow></semantics></math></span> and 80 groups, the expected value for <span class="katex"><math><semantics><mrow><mi>X</mi><mo>=</mo><mn>1</mn></mrow></semantics></math></span> is <span class="katex"><math><semantics><mrow><mfrac><mn>3</mn><mn>8</mn></mfrac></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>The right way</b> That is the probability. The expected value is the number of groups times the probability: <span class="katex"><math><semantics><mrow><mn>80</mn><mo>⋅</mo><mfrac><mn>3</mn><mn>8</mn></mfrac><mo>=</mo><mn>30</mn></mrow></semantics></math></span> groups.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/expected-values">See the lesson<span class="hidden">: The expected values</span></a></p>
+</article>
+<article>
+<h3>A good or a bad fit?</h3>
+<p>Work out the differences between observed and expected values and decide, with the largest, whether the data fit a binomial well.</p>
+<p class="idea"><b>Key idea</b> To fit a table to a binomial: <span class="katex"><math><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover><mi>n</mi></mfrac></mrow></semantics></math></span>, expected values <span class="katex"><math><semantics><mrow><mi>N</mi><mo>⋅</mo><mi>P</mi><mo stretchy="false">(</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false">)</mo></mrow></semantics></math></span> and differences in absolute value. Matella's rule (a practical guide, not an exact test): if the largest difference is no more than 5% of the total, the fit is accepted; if it is more, it is rejected.</p>
+<p class="mistake"><b>Common mistake</b> <s>Adding the differences with their signs, <span class="katex"><math><semantics><mrow><mn>1</mn><mo>−</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>0</mn></mrow></semantics></math></span>: the fit is perfect.</s></p>
+<p class="right"><b>The right way</b> Observed and expected always add up to 80, so the signed differences always add up to 0. Look at the absolute values, and the largest.</p>
+<p><a href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas/teoria/good-fit">See the lesson<span class="hidden">: A good or a bad fit?</span></a></p>
+</article>
+</section>
+<p><a class="open" href="/?lang=en#/matematika/batx1-gizarte/distribuciones-discretas">Open the interactive unit</a></p>
+<h2>Other topics in this course</h2>
+<ul class="names"><li><a href="/en/matematika/batx1-gizarte/numeros-reales/">Real numbers</a></li><li><a href="/en/matematika/batx1-gizarte/aritmetica-mercantil/">Financial arithmetic</a></li><li><a href="/en/matematika/batx1-gizarte/algebra/">Algebra</a></li><li><a href="/en/matematika/batx1-gizarte/funciones/">Elementary functions</a></li><li><a href="/en/matematika/batx1-gizarte/funciones-exponenciales/">Exponential and logarithmic functions</a></li><li><a href="/en/matematika/batx1-gizarte/limites-continuidad/">Limits and continuity</a></li><li><a href="/en/matematika/batx1-gizarte/derivadas/">Derivatives and their applications</a></li><li><a href="/en/matematika/batx1-gizarte/estadistica/">One-variable statistics</a></li><li><a href="/en/matematika/batx1-gizarte/estadistica-bidimensional/">Two-variable statistics</a></li><li><a href="/en/matematika/batx1-gizarte/distribucion-normal/">Continuous distributions: the normal</a></li></ul>
+</main>
+<footer><a href="/?lang=en#/">matella.net</a> · Maths that makes sense</footer>
+</body>
+</html>

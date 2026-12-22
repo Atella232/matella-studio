@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combinatoria (4.º ESO · Académicas): teoría y ejercicios | Matella</title>
+<meta name="description" content="Combinatoria, 4.º ESO · Académicas: 15 lecciones, laboratorio interactivo, 50 ejercicios con solución, retos y juegos. Gratis y sin crear una cuenta.">
+<link rel="canonical" href="https://matella.net/es/matematika/dbh4-akademikoak/combinatoria/">
+<link rel="alternate" hreflang="eu" href="https://matella.net/eu/matematika/dbh4-akademikoak/combinatoria/">
+<link rel="alternate" hreflang="es" href="https://matella.net/es/matematika/dbh4-akademikoak/combinatoria/">
+<link rel="alternate" hreflang="en" href="https://matella.net/en/matematika/dbh4-akademikoak/combinatoria/">
+<link rel="alternate" hreflang="ar" href="https://matella.net/ar/matematika/dbh4-akademikoak/combinatoria/">
+<link rel="alternate" hreflang="x-default" href="https://matella.net/en/matematika/dbh4-akademikoak/combinatoria/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matella">
+<meta property="og:url" content="https://matella.net/es/matematika/dbh4-akademikoak/combinatoria/">
+<meta property="og:title" content="Combinatoria (4.º ESO · Académicas): teoría y ejercicios">
+<meta property="og:description" content="Combinatoria, 4.º ESO · Académicas: 15 lecciones, laboratorio interactivo, 50 ejercicios con solución, retos y juegos. Gratis y sin crear una cuenta.">
+<meta property="og:image" content="https://matella.net/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/pages-668707e1.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Combinatoria · 4.º ESO · Académicas","description":"Combinatoria, 4.º ESO · Académicas: 15 lecciones, laboratorio interactivo, 50 ejercicios con solución, retos y juegos. Gratis y sin crear una cuenta.","educationalLevel":"4.º ESO · Académicas","url":"https://matella.net/es/matematika/dbh4-akademikoak/combinatoria/","inLanguage":"es","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Matella","url":"https://matella.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Matella","item":"https://matella.net/es/"},{"@type":"ListItem","position":2,"name":"4.º ESO · Académicas","item":"https://matella.net/es/matematika/dbh4-akademikoak/"},{"@type":"ListItem","position":3,"name":"Combinatoria","item":"https://matella.net/es/matematika/dbh4-akademikoak/combinatoria/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header>
+<a class="logo" href="/es/"><img src="/favicon.svg" alt="" width="40" height="40">Matella</a>
+<nav aria-label="Idiomas"><a href="/eu/matematika/dbh4-akademikoak/combinatoria/" hreflang="eu" lang="eu">Euskara</a><a href="/es/matematika/dbh4-akademikoak/combinatoria/" hreflang="es" lang="es" aria-current="page">Castellano</a><a href="/en/matematika/dbh4-akademikoak/combinatoria/" hreflang="en" lang="en">English</a><a href="/ar/matematika/dbh4-akademikoak/combinatoria/" hreflang="ar" lang="ar">العربية</a></nav>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="Dónde estás"><a href="/es/">Matella</a><i aria-hidden="true">/</i><a href="/es/matematika/dbh4-akademikoak/">4.º ESO · Académicas</a><i aria-hidden="true">/</i><span aria-current="page">Combinatoria</span></nav>
+<h1>Combinatoria</h1>
+<p class="lead">Árboles y principio del producto, factorial, variaciones con y sin repetición, permutaciones, combinaciones y números combinatorios, el triángulo de Tartaglia y problemas.</p>
+<p><a class="open" href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria">Abrir la unidad interactiva</a></p>
+<nav class="sections" aria-label="Partes de la unidad"><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria">Aprende</a><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/laborategia">Laboratorio</a><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/ariketak">Ejercicios</a><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/erronkak">Retos</a><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/jokuak">Juegos</a></nav>
+<section class="blue">
+<h2>Contar</h2>
+<article>
+<h3>Diagramas de árbol</h3>
+<p>Ordenar y contar todas las posibilidades con un diagrama de árbol.</p>
+<p class="idea"><b>Idea clave</b> El final de cada rama es un resultado: cuenta los extremos.</p>
+<p class="mistake"><b>Error típico</b> <s>Con 3 camisas y 2 pantalones hay <span class="katex"><math><semantics><mrow><mn>3</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>5</mn></mrow></semantics></math></span> conjuntos.</s></p>
+<p class="right"><b>Lo correcto</b> De cada camisa salen 2 ramas: <span class="katex"><math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow></semantics></math></span> conjuntos.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/tree">Ver la lección<span class="hidden">: Diagramas de árbol</span></a></p>
+</article>
+<article>
+<h3>El principio del producto</h3>
+<p>Multiplicar los números de opciones cuando se toman varias decisiones seguidas.</p>
+<p class="idea"><b>Idea clave</b> Decisiones unidas con «y»: multiplica los números de opciones.</p>
+<p class="mistake"><b>Error típico</b> <s>Para ir de A a C hay 3 caminos por B o 4 por D, así que <span class="katex"><math><semantics><mrow><mn>3</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> Es «o», no «y»: se suma, <span class="katex"><math><semantics><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/product">Ver la lección<span class="hidden">: El principio del producto</span></a></p>
+</article>
+<article>
+<h3>El factorial</h3>
+<p>Calcular <span class="katex"><math><semantics><mrow><mi>n</mi><mo stretchy="false">!</mo></mrow></semantics></math></span> y simplificar cocientes de factoriales.</p>
+<p class="idea"><b>Idea clave</b> n! = n · (n − 1)!: simplifica los factoriales antes de multiplicar.</p>
+<p class="mistake"><b>Error típico</b> <s><span class="katex"><math><semantics><mrow><mfrac><mrow><mn>6</mn><mo stretchy="false">!</mo></mrow><mrow><mn>3</mn><mo stretchy="false">!</mo></mrow></mfrac><mo>=</mo><mn>2</mn><mo stretchy="false">!</mo></mrow></semantics></math></span></s></p>
+<p class="right"><b>Lo correcto</b> Los factoriales no se dividen así: <span class="katex"><math><semantics><mrow><mfrac><mrow><mn>6</mn><mo stretchy="false">!</mo></mrow><mrow><mn>3</mn><mo stretchy="false">!</mo></mrow></mfrac><mo>=</mo><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>120</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/factorial">Ver la lección<span class="hidden">: El factorial</span></a></p>
+</article>
+</section>
+<section class="violet">
+<h2>Variaciones</h2>
+<article>
+<h3>Variaciones con repetición</h3>
+<p>Contar los grupos de <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span> que se forman con <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> elementos cuando importa el orden y se puede repetir.</p>
+<p class="idea"><b>Idea clave</b> Con orden y con repetición: n elevado a k.</p>
+<p class="mistake"><b>Error típico</b> <s>Los números de 4 cifras con las cifras 1, 2 y 3 (repitiendo) son <span class="katex"><math><semantics><mrow><msup><mn>4</mn><mn>3</mn></msup><mo>=</mo><mn>64</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> La base son las opciones y el exponente, las casillas: <span class="katex"><math><semantics><mrow><msup><mn>3</mn><mn>4</mn></msup><mo>=</mo><mn>81</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/with-repetition">Ver la lección<span class="hidden">: Variaciones con repetición</span></a></p>
+</article>
+<article>
+<h3>Variaciones</h3>
+<p>Calcular <span class="katex"><math><semantics><mrow><msub><mtext>V</mtext><mrow><mi>n</mi><mo separator="true">,</mo><mi>k</mi></mrow></msub></mrow></semantics></math></span> cuando importa el orden y no se puede repetir.</p>
+<p class="idea"><b>Idea clave</b> Con orden y sin repetición: multiplica hacia abajo desde n, k factores.</p>
+<p class="mistake"><b>Error típico</b> <s>Para dar oro, plata y bronce entre 8 corredores hay <span class="katex"><math><semantics><mrow><msup><mn>8</mn><mn>3</mn></msup><mo>=</mo><mn>512</mn></mrow></semantics></math></span> formas.</s></p>
+<p class="right"><b>Lo correcto</b> Un corredor no puede ganar dos medallas: <span class="katex"><math><semantics><mrow><mn>8</mn><mo>⋅</mo><mn>7</mn><mo>⋅</mo><mn>6</mn><mo>=</mo><mn>336</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/variations">Ver la lección<span class="hidden">: Variaciones</span></a></p>
+</article>
+<article>
+<h3>Números con condiciones</h3>
+<p>Contar las opciones de cada casilla una a una cuando hay condiciones (el 0 no al principio, par…).</p>
+<p class="idea"><b>Idea clave</b> Empieza por la casilla con más condiciones y multiplica las opciones de cada una.</p>
+<p class="mistake"><b>Error típico</b> <s>Hay <span class="katex"><math><semantics><mrow><mn>10</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>100</mn></mrow></semantics></math></span> números de dos cifras.</s></p>
+<p class="right"><b>Lo correcto</b> El 0 no puede ser la primera cifra: <span class="katex"><math><semantics><mrow><mn>9</mn><mo>⋅</mo><mn>10</mn><mo>=</mo><mn>90</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/conditions">Ver la lección<span class="hidden">: Números con condiciones</span></a></p>
+</article>
+</section>
+<section class="mustard">
+<h2>Permutaciones</h2>
+<article>
+<h3>Permutaciones</h3>
+<p>Calcular las formas de ordenar todos los <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> elementos: <span class="katex"><math><semantics><mrow><msub><mtext>P</mtext><mi>n</mi></msub><mo>=</mo><mi>n</mi><mo stretchy="false">!</mo></mrow></semantics></math></span>.</p>
+<p class="idea"><b>Idea clave</b> Ordenar todos, sin repetir: n!.</p>
+<p class="mistake"><b>Error típico</b> <s>Las formas de ordenar 4 libros son <span class="katex"><math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> Cada libro solo se coloca una vez: <span class="katex"><math><semantics><mrow><mn>4</mn><mo stretchy="false">!</mo><mo>=</mo><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>⋅</mo><mn>2</mn><mo>⋅</mo><mn>1</mn><mo>=</mo><mn>24</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/permutations">Ver la lección<span class="hidden">: Permutaciones</span></a></p>
+</article>
+<article>
+<h3>Órdenes con condiciones</h3>
+<p>Contar órdenes cuando unos elementos deben ir juntos, en un lugar fijo o separados.</p>
+<p class="idea"><b>Idea clave</b> Juntos: un bloque, y después por dentro. Separados: todos menos juntos.</p>
+<p class="mistake"><b>Error típico</b> <s>Si A y B van juntos entre 4 personas, hay <span class="katex"><math><semantics><mrow><mn>3</mn><mo stretchy="false">!</mo><mo>=</mo><mn>6</mn></mrow></semantics></math></span> formas.</s></p>
+<p class="right"><b>Lo correcto</b> Falta ordenar el bloque por dentro, AB o BA: <span class="katex"><math><semantics><mrow><mn>2</mn><mo>⋅</mo><mn>3</mn><mo stretchy="false">!</mo><mo>=</mo><mn>12</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/restricted">Ver la lección<span class="hidden">: Órdenes con condiciones</span></a></p>
+</article>
+<article>
+<h3>Elementos repetidos</h3>
+<p>Contar los órdenes cuando algunos elementos son iguales.</p>
+<p class="idea"><b>Idea clave</b> n! entre los factoriales de los grupos de elementos iguales.</p>
+<p class="mistake"><b>Error típico</b> <s>Los números que se forman con 1, 1, 2 son <span class="katex"><math><semantics><mrow><mn>3</mn><mo stretchy="false">!</mo><mo>=</mo><mn>6</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> Cambiar los dos unos no da un número nuevo: <span class="katex"><math><semantics><mrow><mfrac><mrow><mn>3</mn><mo stretchy="false">!</mo></mrow><mrow><mn>2</mn><mo stretchy="false">!</mo></mrow></mfrac><mo>=</mo><mn>3</mn></mrow></semantics></math></span>, es decir, 112, 121 y 211.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/repeated">Ver la lección<span class="hidden">: Elementos repetidos</span></a></p>
+</article>
+</section>
+<section class="coral">
+<h2>Combinaciones</h2>
+<article>
+<h3>Combinaciones</h3>
+<p>Calcular las formas de elegir <span class="katex"><math><semantics><mrow><mi>k</mi></mrow></semantics></math></span> de <span class="katex"><math><semantics><mrow><mi>n</mi></mrow></semantics></math></span> elementos cuando no importa el orden.</p>
+<p class="idea"><b>Idea clave</b> Grupos, no listas: variaciones entre k!.</p>
+<p class="mistake"><b>Error típico</b> <s>Para elegir 2 delegados de 6 alumnos hay <span class="katex"><math><semantics><mrow><mn>6</mn><mo>⋅</mo><mn>5</mn><mo>=</mo><mn>30</mn></mrow></semantics></math></span> formas.</s></p>
+<p class="right"><b>Lo correcto</b> Ana y Luis es el mismo par que Luis y Ana: <span class="katex"><math><semantics><mrow><mfrac><mrow><mn>6</mn><mo>⋅</mo><mn>5</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>15</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/combinations">Ver la lección<span class="hidden">: Combinaciones</span></a></p>
+</article>
+<article>
+<h3>Números combinatorios</h3>
+<p>Calcular <span class="katex"><math><semantics><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mi>n</mi><mi>k</mi></mfrac><mo fence="true">)</mo></mrow></semantics></math></span> y usar sus propiedades.</p>
+<p class="idea"><b>Idea clave</b> Elegir k es dejar n − k: usa la simetría para un cálculo más corto.</p>
+<p class="mistake"><b>Error típico</b> <s><span class="katex"><math><semantics><mrow><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mn>9</mn><mn>0</mn></mfrac><mo fence="true">)</mo></mrow><mo>=</mo><mn>0</mn></mrow></semantics></math></span></s></p>
+<p class="right"><b>Lo correcto</b> Hay una sola forma de no elegir nada: <span class="katex"><math><semantics><mrow><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mn>9</mn><mn>0</mn></mfrac><mo fence="true">)</mo></mrow><mo>=</mo><mn>1</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/binomial">Ver la lección<span class="hidden">: Números combinatorios</span></a></p>
+</article>
+<article>
+<h3>El triángulo de Tartaglia</h3>
+<p>Construir el triángulo y leer sus filas como números combinatorios.</p>
+<p class="idea"><b>Idea clave</b> Cada uno es la suma de los dos de encima; la fila n suma 2ⁿ.</p>
+<p class="mistake"><b>Error típico</b> <s>La suma de la fila 5 del triángulo es <span class="katex"><math><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> Es <span class="katex"><math><semantics><mrow><msup><mn>2</mn><mn>5</mn></msup><mo>=</mo><mn>32</mn></mrow></semantics></math></span>: 1, 5, 10, 10, 5, 1.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/pascal">Ver la lección<span class="hidden">: El triángulo de Tartaglia</span></a></p>
+</article>
+</section>
+<section class="green">
+<h2>Problemas</h2>
+<article>
+<h3>¿Qué modelo?</h3>
+<p>Elegir en cada enunciado el modelo adecuado con dos preguntas: orden y repetición.</p>
+<p class="idea"><b>Idea clave</b> Dos preguntas: ¿importa el orden? ¿Se repite? Las respuestas dan el modelo.</p>
+<p class="mistake"><b>Error típico</b> <s>Una comisión de 3 personas de 10 son <span class="katex"><math><semantics><mrow><msub><mtext>V</mtext><mrow><mn>10</mn><mo separator="true">,</mo><mn>3</mn></mrow></msub></mrow></semantics></math></span>.</s></p>
+<p class="right"><b>Lo correcto</b> En una comisión el orden no importa: <span class="katex"><math><semantics><mrow><msub><mtext>C</mtext><mrow><mn>10</mn><mo separator="true">,</mo><mn>3</mn></mrow></msub><mo>=</mo><mn>120</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/which-model">Ver la lección<span class="hidden">: ¿Qué modelo?</span></a></p>
+</article>
+<article>
+<h3>Caminos, rectas y diagonales</h3>
+<p>Usar las combinaciones para contar caminos en una cuadrícula, rectas entre puntos y diagonales de un polígono.</p>
+<p class="idea"><b>Idea clave</b> Camino = lista de pasos: elige cuándo subir. Diagonales: n(n − 3)/2.</p>
+<p class="mistake"><b>Error típico</b> <s>Un pentágono tiene <span class="katex"><math><semantics><mrow><mrow><mo fence="true">(</mo><mfrac linethickness="0px"><mn>5</mn><mn>2</mn></mfrac><mo fence="true">)</mo></mrow><mo>=</mo><mn>10</mn></mrow></semantics></math></span> diagonales.</s></p>
+<p class="right"><b>Lo correcto</b> Hay que quitar los 5 lados: <span class="katex"><math><semantics><mrow><mn>10</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>5</mn></mrow></semantics></math></span> diagonales.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/geometry">Ver la lección<span class="hidden">: Caminos, rectas y diagonales</span></a></p>
+</article>
+<article>
+<h3>Comisiones y problemas combinados</h3>
+<p>Multiplicar o sumar varios modelos en problemas combinados.</p>
+<p class="idea"><b>Idea clave</b> Elecciones a la vez: multiplica. Casos separados: suma. «Al menos uno»: todos menos ninguno.</p>
+<p class="mistake"><b>Error típico</b> <s>Para elegir 1 chico de 4 y 1 chica de 3 hay <span class="katex"><math><semantics><mrow><mn>4</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>7</mn></mrow></semantics></math></span> parejas.</s></p>
+<p class="right"><b>Lo correcto</b> Es chico «y» chica: se multiplica, <span class="katex"><math><semantics><mrow><mn>4</mn><mo>⋅</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow></semantics></math></span>.</p>
+<p><a href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria/teoria/committees">Ver la lección<span class="hidden">: Comisiones y problemas combinados</span></a></p>
+</article>
+</section>
+<p><a class="open" href="/?lang=es#/matematika/dbh4-akademikoak/combinatoria">Abrir la unidad interactiva</a></p>
+<h2>Otros temas del curso</h2>
+<ul class="names"><li><a href="/es/matematika/dbh4-akademikoak/numeros-reales/">Números reales y porcentajes</a></li><li><a href="/es/matematika/dbh4-akademikoak/potencias-radicales/">Potencias, radicales y logaritmos</a></li><li><a href="/es/matematika/dbh4-akademikoak/polinomios-fracciones/">Polinomios y fracciones algebraicas</a></li><li><a href="/es/matematika/dbh4-akademikoak/ecuaciones-inecuaciones/">Ecuaciones e inecuaciones</a></li><li><a href="/es/matematika/dbh4-akademikoak/sistemas/">Sistemas de ecuaciones</a></li><li><a href="/es/matematika/dbh4-akademikoak/areas-volumenes-semejanza/">Áreas, volúmenes y semejanza</a></li><li><a href="/es/matematika/dbh4-akademikoak/trigonometria/">Trigonometría</a></li><li><a href="/es/matematika/dbh4-akademikoak/vectores-rectas/">Vectores y rectas</a></li><li><a href="/es/matematika/dbh4-akademikoak/funciones/">Funciones</a></li><li><a href="/es/matematika/dbh4-akademikoak/funciones-polinomicas-racionales/">Funciones polinómicas y racionales</a></li><li><a href="/es/matematika/dbh4-akademikoak/funciones-exponenciales/">Funciones exponenciales, logarítmicas y trigonométricas</a></li><li><a href="/es/matematika/dbh4-akademikoak/estadistica/">Estadística</a></li><li><a href="/es/matematika/dbh4-akademikoak/probabilidad/">Probabilidad</a></li></ul>
+</main>
+<footer><a href="/?lang=es#/">matella.net</a> · Matemáticas con sentido</footer>
+</body>
+</html>
