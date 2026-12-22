@@ -3,7 +3,7 @@
 Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques, en el orden recomendado:
 
 1. **Arreglos visibles** (hecho y publicado el 2026-12-22)
-2. **Encontrar y retomar** (hecho en la rama `feat/encontrar-y-retomar`, sin publicar): buscador, «Sigue donde lo dejaste», progreso en cada tarjeta, enlace a la unidad siguiente.
+2. **Encontrar y retomar** (hecho y publicado el 2026-12-22): buscador, «Sigue donde lo dejaste», progreso en cada tarjeta, enlace a la unidad siguiente.
 3. **Vídeos en las lecciones:** empezar por los 15 en euskera de YouTube (Zenbaki osoak, Zatigarritasuna y Zatikiak de 2.º), cargados solo al pulsarlos.
 5. **Herramientas para clase:** enlaces con idioma, imprimir ejercicios, pasar el progreso a otro dispositivo con un código.
 4. **Aparecer en Google:** una dirección propia por tema e idioma sin romper los enlaces `#/...`.
@@ -21,7 +21,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Lectores de pantalla:** botón «Saltar al contenido» (`SkipLink.css`), un solo `<main>` por página, apartados de la lección como encabezados de nivel 2 (`role="heading"`, sin cambio visual), Esc cierra los menús.
 - **Tests:** `tests/site-shell.test.ts`.
 
-## Bloque 2 (rama `feat/encontrar-y-retomar`, sin publicar)
+## Bloque 2 (publicado el 2026-12-22: `main` d978d3ae, bundle `index-Dbt7zr86.js`)
 
 - **Índice de unidades:** `npm run index` (`scripts/unit-index.mjs`, ~3 s) empaqueta las 108 páginas con esbuild, lee cada `unit` y escribe `src/data/unitIndex.json` (clave de guardado, lecciones y metas) y `src/data/lessons/<idioma>.json` (títulos y palabras clave). Se cargan solo cuando hacen falta: 15 KB el índice y unos 30 KB cada idioma. `tests/find-and-resume.test.ts` falla si no está al día.
 - **Progreso:** la cuenta está en un solo sitio, `unit-v2/progress.ts`; la usan el círculo de la unidad y las tarjetas (`unit-v2/overview.ts`). 0 % solo si no hay nada hecho y 100 % solo si está todo. Una unidad solo abierta deja listas vacías en el navegador: eso no es haber empezado.
@@ -42,5 +42,5 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 
 ## En curso
 
-- Bloque 2 hecho en su rama; falta el visto bueno del dueño para publicar. Después, el 3 (vídeos en las lecciones), cuando lo pida.
+- El dueño pidió el 2026-12-22 publicar el bloque 2 y seguir con los demás hasta terminar. Van en ramas apiladas, en este orden: 3 → 5 → 4 → 6. Publicarlos necesita su propio visto bueno.
 - Pendiente del dueño: si quiere una dirección de contacto en la página de accesibilidad.
