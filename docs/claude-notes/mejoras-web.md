@@ -36,7 +36,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Dónde sale:** `unit-v2/LessonVideo.tsx`, debajo del objetivo, en la primera lección de cada etapa y solo en el idioma que habla el vídeo. No se imprime.
 - **Privacidad:** hasta que se pulsa solo se ve nuestra portada (`public/bideoak`, 10 KB cada una). Al pulsar se abre `youtube-nocookie.com`. El aviso de privacidad lo dice en los cuatro idiomas.
 - **Añadir un vídeo:** una línea en `unit-v2/videos.ts` (unidad → etapa → idioma) y su portada de 288 × 512 en webp, hecha desde `promo/instagram/cuenta-<idioma>/portadas-reels` con Pillow (el `ffmpeg` de Pinokio no escribe webp). `tests/lesson-videos.test.ts` comprueba etapa, portada y longitud; si es otra unidad, hay que decirle dónde están sus etapas.
-- **Título de Zatikiak 5:** en YouTube se llama «Zenbat da 120ren 3/8?», pero el vídeo pregunta por 80 y el %35. En la web lleva el título de su portada.
+- **Título de Zatikiak 5:** en YouTube se llamaba «Zenbat da 120ren 3/8?», pero el vídeo pregunta por 80 y el %35. Corregido el 2026-12-22: «Zenbat da 80ren %35? · Zatikiak 5/5 · 2. DBH». En la web lleva el título de su portada.
 - **Buscador:** un tema cuyo nombre entero encaja va antes que otro que solo tiene la palabra dentro («zatiki» → Zatikiak).
 
 ## Bloque 5 (publicado el 2026-12-22: `main` 70fb0854, bundle `index-DcjBqKaF.js`)
@@ -78,9 +78,8 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 
 ## Pendiente del dueño
 
-- Poner en cada cuenta de Instagram su enlace con idioma (`https://matella.net/?lang=eu`, `es`, `en`, `ar`).
-- Dar de alta matella.net en Google Search Console y enviar `https://matella.net/sitemap.xml`.
-- Corregir en YouTube el título de Zatikiak 5.
+- Poner en `@matellastudio` el enlace `https://matella.net/?lang=eu`: Instagram solo deja cambiar los enlaces del perfil en la app del móvil. El 2026-12-22 no aparecían `@matella_es`, `@matella_en` ni `@matella_ar`; cuando existan, sus enlaces son `?lang=es`, `en` y `ar`.
+- Google Search Console: propiedad `https://matella.net/` creada el 2026-12-22 con la cuenta de Google del canal de YouTube. Se verifica con `public/google7b17a728cd748e79.html`, que **no se puede borrar**: sin él se pierde la verificación.
 - Decidir si quiere una dirección de contacto en la página de accesibilidad.
 - Decidir qué hacer con las copias de trabajo antiguas (lista en el bloque 6).
 - Sin probar: imprimir en Safari y en iPhone, y leer el QR con un móvil de verdad.
