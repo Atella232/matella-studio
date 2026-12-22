@@ -56,6 +56,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Carga de unidades para scripts:** `scripts/load-units.mjs`, compartido con `npm run index`.
 - **Fórmulas:** `MathText/mathHtml.ts` tiene ahora la parte sin React. De paso se corrigió `\parallel`, que salía en rojo («\paral ≤ l») en cinco unidades: la recuperación de «le» y «ge» sueltos se comía la palabra.
 - **Accesibilidad:** la página dice ahora que ejercicios y resumen se imprimen, y que los vídeos están solo en euskera y sin descripción. Las páginas de lectura tienen también «Saltar al contenido».
+- **Google Search Console:** propiedad `https://matella.net/` creada y verificada el 2026-12-22 con la cuenta de Google del canal de YouTube; `sitemap.xml` enviado ese día. Se verifica con `public/google7b17a728cd748e79.html`, que **no se puede borrar**: sin él se pierde la verificación.
 - **Tests:** `tests/static-pages.test.ts` (títulos y descripciones únicos, los cuatro idiomas enlazados, ningún enlace roto, ninguna fórmula en rojo). `vite preview` enseña la portada cuando falta un archivo: para probarlas hace falta un servidor que dé 404.
 - **Lo que tiene que hacer el dueño:** dar de alta matella.net en Google Search Console y enviar `https://matella.net/sitemap.xml`. Google tarda días o semanas.
 
@@ -79,7 +80,6 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 ## Pendiente del dueño
 
 - Poner en `@matellastudio` el enlace `https://matella.net/?lang=eu`: Instagram solo deja cambiar los enlaces del perfil en la app del móvil. El 2026-12-22 no aparecían `@matella_es`, `@matella_en` ni `@matella_ar`; cuando existan, sus enlaces son `?lang=es`, `en` y `ar`.
-- Google Search Console: propiedad `https://matella.net/` creada el 2026-12-22 con la cuenta de Google del canal de YouTube. Se verifica con `public/google7b17a728cd748e79.html`, que **no se puede borrar**: sin él se pierde la verificación.
 - Decidir si quiere una dirección de contacto en la página de accesibilidad.
 - Decidir qué hacer con las copias de trabajo antiguas (lista en el bloque 6).
 - Sin probar: imprimir en Safari y en iPhone, y leer el QR con un móvil de verdad.
