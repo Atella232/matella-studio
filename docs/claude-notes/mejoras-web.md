@@ -58,16 +58,24 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Tests:** `tests/static-pages.test.ts` (títulos y descripciones únicos, los cuatro idiomas enlazados, ningún enlace roto, ninguna fórmula en rojo). `vite preview` enseña la portada cuando falta un archivo: para probarlas hace falta un servidor que dé 404.
 - **Lo que tiene que hacer el dueño:** dar de alta matella.net en Google Search Console y enviar `https://matella.net/sitemap.xml`. Google tarda días o semanas.
 
+## Bloque 6 (rama `feat/limpieza-interna`, sin publicar)
+
+- **Textos comunes:** `src/i18n/locales` pasa de 346 a 28 KB; se descargaban enteros en la primera visita. `tests/locales.test.ts` falla si sobra o falta alguno. Los textos de una página concreta van en su propio archivo, no aquí.
+- **Código antiguo:** fuera 32 archivos anteriores a las unidades de ahora (`HomePage`, `TheoryPage`, `LabPage`, `MissionPage`, diez laboratorios y `GamesHub`) y su test (`missions-and-decimals`). Ninguna dirección llegaba a ellos; las direcciones antiguas (`/laboratorio`, `/retos`…) siguen llevando a la unidad. Se recuperan con git.
+- **Comprobaciones en GitHub:** `.github/workflows/comprobaciones.yml` pasa tests, lint y build en cada cambio de `main` y en cada pull request. No publica nada. No se ha visto funcionar: arranca al subir `main`.
+- **Copias de trabajo antiguas** (`git worktree list`, 27): no se ha borrado ninguna. 23 están limpias y ya en `main`. Las otras: `teoria-dbh1-ec106f` guarda sin confirmar `revision-teoria-dbh1.html`; `teoria-dbh4ak-d45b04` y `teoria-dbh4ap-1975c1`, un archivo de configuración cada una; `funtzioak-batx1g-6b58a8` tiene un commit que no está en `main` (e8a08497, juego «¿indeterminada o no?» solo con su primer nivel). De `tanda` ya solo queda el nombre.
+
 ## Trucos
 
 - En árabe, un porcentaje detrás de una palabra se ve al revés (%35): `formatPercent` lo aísla.
 - Con el panel del navegador oculto casi no llegan los avisos de desplazamiento: para probarlo hay que mirar la posición, no esperar al evento.
 
+- Para revisar las hojas impresas: Chrome sin ventana, `Page.printToPDF` y el PDF pasado a imagen. Se midieron las 532 hojas en castellano y ninguna fórmula se sale de su columna.
 - `npm run lint` ya no entra en `.claude` ni en `promo`: antes tardaba más de 7 minutos por las copias de trabajo antiguas.
 - No lances a la vez el build, los tests y varias partes del lint: el build pasó de 17 s a 2 min 22 s.
 - En las capturas de Chrome sin ventana, una ventana de menos de 500 px de ancho sale mal: dibuja en grande y reduce con `sips`.
 
 ## En curso
 
-- El dueño pidió el 2026-12-22 publicar el bloque 2 y seguir con los demás hasta terminar. Van en ramas apiladas, en este orden: 3 → 5 → 4 → 6. Publicarlos necesita su propio visto bueno.
+- El dueño pidió el 2026-12-22 publicar el bloque 2 y seguir con los demás hasta terminar. Están los cuatro hechos en ramas apiladas, en este orden: `feat/videos-en-lecciones` → `feat/herramientas-clase` → `feat/aparecer-en-google` → `feat/limpieza-interna`; la última los contiene todos. **Falta su visto bueno para publicar.** Al publicar, comprobar en vivo que `https://matella.net/es/matematika/dbh2/zatikiak/` y `sitemap.xml` responden, y que GitHub pasa las comprobaciones.
 - Pendiente del dueño: si quiere una dirección de contacto en la página de accesibilidad.
