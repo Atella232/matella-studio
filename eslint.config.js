@@ -6,7 +6,8 @@ import tseslint from 'typescript-eslint'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist', 'dist-ssr', 'node_modules', '.codex-tools']),
+  // .claude keeps old working copies of the whole site, and promo only the videos
+  globalIgnores(['dist', 'dist-ssr', 'node_modules', '.codex-tools', '.claude', 'promo']),
   {
     files: ['**/*.{ts,tsx}'],
     extends: [
