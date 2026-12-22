@@ -30,6 +30,10 @@ const privacyCopy: Record<LegalLanguage, LegalCopy> = {
                 paragraphs: ['Webguneak ez du erabiltzaile-konturik sortzen eta ez du izenik, helbide elektronikorik edo ariketen erantzunik zerbitzari propio batera bidaltzen.']
             },
             {
+                title: 'YouTubeko bideoak',
+                paragraphs: ['Ikasgai batzuek YouTubeko bideo bat dute. Bideoa sakatu arte, webguneak ez dio ezer eskatzen YouTuberi. Sakatzean, YouTubek (Google) zure gailuaren datu teknikoak jaso ditzake, bere pribatutasun-politikaren arabera.']
+            },
+            {
                 title: 'Ostatatze teknikoa',
                 paragraphs: ['Webgunea ostatatzen duen hornitzaileak sarbideari buruzko datu tekniko arruntak prozesa ditzake segurtasuna eta zerbitzuaren funtzionamendua bermatzeko, bere pribatutasun-politikaren arabera.']
             }
@@ -47,6 +51,10 @@ const privacyCopy: Record<LegalLanguage, LegalCopy> = {
             {
                 title: 'Cuentas y datos personales',
                 paragraphs: ['La web no crea cuentas de usuario ni envía nombres, direcciones de correo o respuestas de los ejercicios a un servidor propio.']
+            },
+            {
+                title: 'Vídeos de YouTube',
+                paragraphs: ['Algunas lecciones tienen un vídeo de YouTube. Hasta que lo pulsas, la web no pide nada a YouTube. Al pulsarlo, YouTube (Google) puede recibir datos técnicos de tu dispositivo, de acuerdo con su propia política de privacidad.']
             },
             {
                 title: 'Alojamiento técnico',
@@ -68,6 +76,10 @@ const privacyCopy: Record<LegalLanguage, LegalCopy> = {
                 paragraphs: ['The website does not create user accounts and does not send names, email addresses or exercise answers to a server of its own.']
             },
             {
+                title: 'YouTube videos',
+                paragraphs: ['Some lessons have a YouTube video. Until you press it, the website asks YouTube for nothing. When you press it, YouTube (Google) may receive technical data about your device, in line with its own privacy policy.']
+            },
+            {
                 title: 'Technical hosting',
                 paragraphs: ['The provider that hosts the website may process the usual technical access data to keep the service secure and working, in line with its own privacy policy.']
             }
@@ -85,6 +97,10 @@ const privacyCopy: Record<LegalLanguage, LegalCopy> = {
             {
                 title: 'الحسابات والبيانات الشخصية',
                 paragraphs: ['لا ينشئ الموقع حسابات للمستخدمين ولا يرسل الأسماء أو عناوين البريد الإلكتروني أو إجابات التمارين إلى خادم خاص به.']
+            },
+            {
+                title: 'فيديوهات YouTube',
+                paragraphs: ['في بعض الدروس فيديو من YouTube. لا يطلب الموقع أي شيء من YouTube قبل أن تضغط على الفيديو. وعند الضغط عليه قد يتلقى YouTube ‏(Google) بيانات تقنية عن جهازك، وفقاً لسياسة الخصوصية الخاصة به.']
             },
             {
                 title: 'الاستضافة التقنية',

@@ -1,0 +1,122 @@
+/* The video of the stage: a card with our cover that opens the player when pressed */
+.fraction-v2 .lesson-video {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    margin: 0;
+    padding: 12px 18px 12px 12px;
+    border: 2px solid var(--ink);
+    border-radius: 18px;
+    color: var(--ink);
+    background: var(--card);
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+}
+
+[dir="rtl"] .fraction-v2 .lesson-video,
+.fraction-v2[dir="rtl"] .lesson-video {
+    padding: 12px 12px 12px 18px;
+}
+
+.fraction-v2 button.lesson-video:hover {
+    background: var(--paper-note);
+}
+
+.lesson-video-cover {
+    position: relative;
+    flex-shrink: 0;
+    width: 92px;
+    height: 116px;
+    border: 1.5px solid var(--ink);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.lesson-video-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+}
+
+.lesson-video-play {
+    /* Under the title of the cover */
+    position: absolute;
+    inset-inline: 0;
+    bottom: 8px;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    margin-inline: auto;
+    border: 2px solid var(--ink);
+    border-radius: 50%;
+    color: #fff;
+    background: #c4432a;
+}
+
+.lesson-video-text {
+    display: grid;
+    flex: 1;
+    gap: 3px;
+    min-width: 0;
+}
+
+.lesson-video-text small,
+.lesson-video-text > span {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.lesson-video-text small {
+    font-weight: 700;
+}
+
+.lesson-video-text strong {
+    font-family: var(--font-display);
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.lesson-video-arrow {
+    flex-shrink: 0;
+}
+
+[dir="rtl"] .lesson-video-arrow {
+    transform: scaleX(-1);
+}
+
+.fraction-v2 .lesson-video.playing {
+    flex-direction: column;
+    padding: 16px;
+    cursor: default;
+}
+
+/* The videos are vertical, 9:16, and must fit whole on the screen */
+.lesson-video iframe {
+    display: block;
+    width: min(100%, 360px, calc(76vh * 9 / 16));
+    aspect-ratio: 9 / 16;
+    border: 2px solid var(--ink);
+    border-radius: 16px;
+    background: var(--ink);
+}
+
+@media (max-width: 480px) {
+    .fraction-v2 .lesson-video {
+        gap: 14px;
+    }
+
+    .lesson-video-arrow {
+        display: none;
+    }
+}
+
+@media print {
+    .fraction-v2 .lesson-video {
+        display: none;
+    }
+}

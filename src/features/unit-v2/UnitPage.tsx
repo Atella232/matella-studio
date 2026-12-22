@@ -7,9 +7,11 @@ import { Icon } from './icons'
 import { FitMath, LessonCases, LessonFigure, LessonMistakeBox, LessonSteps } from './LessonExtras'
 import { LessonCheckCard } from './LessonCheck'
 import { LessonNeeds } from './LessonNeeds'
+import { LessonVideo } from './LessonVideo'
 import { LessonDefinitions, LessonExample } from './LessonTexts'
 import { LessonVocabulary, LessonWhyBox } from './LessonWords'
 import { UnitSummary } from './UnitSummary'
+import { stageVideo } from './videos'
 import { PracticeArea, PracticeDeck } from './Practice'
 import { isSummaryDetail, parseUnitPath, summarySlugs, summaryTitle, unitBasePath, unitPathFor, type PracticeMode } from './routing'
 import { unitProgress } from './progress'
@@ -417,6 +419,9 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
         // A drawing of the solved exercise waits after the steps, so it does not give the answer away
         const figureAfterSteps = Boolean(currentTopic.figureAfterSteps && currentTopic.steps)
         const labToolId = unit.lab?.toolForTopic[currentTopic.id]
+        // One video per stage: it opens the first lesson of the stage
+        const opensStage = unit.topics.find((topic) => topic.stage === currentTopic.stage)?.id === currentTopic.id
+        const video = opensStage ? stageVideo(basePath, currentTopic.stage, language) : undefined
         const selectTopic = (id: string) => navigate('learn', id)
         // teoria/laburpena: the whole unit on one page instead of a lesson
         const showSummary = isSummaryDetail(place.detail)
@@ -481,6 +486,7 @@ export function UnitPage({ unit }: { unit: UnitDefinition }) {
                     </div>
                     <h1 id="fraction-v2-lesson-title">{l(currentTopic.title)}</h1>
                     <p className="fraction-v2-lesson-goal"><strong>{l({ eu: 'Helburua:', es: 'Objetivo:', en: 'Goal:', ar: 'الهدف:' })}</strong> <MathText text={l(currentTopic.goal)} /></p>
+                    {video && <LessonVideo key={`video-${currentTopic.id}`} video={video} language={language} />}
                     {currentTopic.needs && currentTopic.needs.length > 0 && <LessonNeeds needs={currentTopic.needs} language={language} coursePath={unit.coursePath} />}
                     {currentTopic.definitions && <LessonDefinitions key={`definitions-${currentTopic.id}`} definitions={currentTopic.definitions} language={language} translatable />}
                     {currentTopic.vocabulary && <LessonVocabulary key={`vocabulary-${currentTopic.id}`} words={currentTopic.vocabulary} language={language} />}

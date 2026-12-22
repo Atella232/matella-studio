@@ -4,7 +4,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 
 1. **Arreglos visibles** (hecho y publicado el 2026-12-22)
 2. **Encontrar y retomar** (hecho y publicado el 2026-12-22): buscador, «Sigue donde lo dejaste», progreso en cada tarjeta, enlace a la unidad siguiente.
-3. **Vídeos en las lecciones:** empezar por los 15 en euskera de YouTube (Zenbaki osoak, Zatigarritasuna y Zatikiak de 2.º), cargados solo al pulsarlos.
+3. **Vídeos en las lecciones** (hecho en la rama `feat/videos-en-lecciones`, sin publicar): los 15 en euskera de YouTube (Zenbaki osoak, Zatigarritasuna y Zatikiak de 2.º), cargados solo al pulsarlos.
 5. **Herramientas para clase:** enlaces con idioma, imprimir ejercicios, pasar el progreso a otro dispositivo con un código.
 4. **Aparecer en Google:** una dirección propia por tema e idioma sin romper los enlaces `#/...`.
 6. **Limpieza interna** (entre medias): textos de `src/i18n/locales` que ya no se usan (~80 %), lint, comprobaciones automáticas en GitHub.
@@ -31,12 +31,20 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Desplazamiento:** `Layout/usePageScroll.ts`. Una página nueva empieza arriba y Atrás vuelve al punto exacto; dentro de una unidad no interviene.
 - **Menú a 375 px:** los tres botones de la portada caben en los cuatro idiomas (también a 360). En la página de temas con nombre de curso largo la fila sigue deslizándose.
 
+## Bloque 3 (rama `feat/videos-en-lecciones`, sin publicar)
+
+- **Dónde sale:** `unit-v2/LessonVideo.tsx`, debajo del objetivo, en la primera lección de cada etapa y solo en el idioma que habla el vídeo. No se imprime.
+- **Privacidad:** hasta que se pulsa solo se ve nuestra portada (`public/bideoak`, 10 KB cada una). Al pulsar se abre `youtube-nocookie.com`. El aviso de privacidad lo dice en los cuatro idiomas.
+- **Añadir un vídeo:** una línea en `unit-v2/videos.ts` (unidad → etapa → idioma) y su portada de 288 × 512 en webp, hecha desde `promo/instagram/cuenta-<idioma>/portadas-reels` con Pillow (el `ffmpeg` de Pinokio no escribe webp). `tests/lesson-videos.test.ts` comprueba etapa, portada y longitud; si es otra unidad, hay que decirle dónde están sus etapas.
+- **Título de Zatikiak 5:** en YouTube se llama «Zenbat da 120ren 3/8?», pero el vídeo pregunta por 80 y el %35. En la web lleva el título de su portada.
+- **Buscador:** un tema cuyo nombre entero encaja va antes que otro que solo tiene la palabra dentro («zatiki» → Zatikiak).
+
 ## Trucos
 
 - En árabe, un porcentaje detrás de una palabra se ve al revés (%35): `formatPercent` lo aísla.
 - Con el panel del navegador oculto casi no llegan los avisos de desplazamiento: para probarlo hay que mirar la posición, no esperar al evento.
 
-- `npm run lint` tarda más de 7 minutos en el Mac porque entra en `.claude/worktrees`. Con `npx eslint src/... tests` por partes tarda minuto y medio.
+- `npm run lint` ya no entra en `.claude` ni en `promo`: antes tardaba más de 7 minutos por las copias de trabajo antiguas.
 - No lances a la vez el build, los tests y varias partes del lint: el build pasó de 17 s a 2 min 22 s.
 - En las capturas de Chrome sin ventana, una ventana de menos de 500 px de ancho sale mal: dibuja en grande y reduce con `sips`.
 
