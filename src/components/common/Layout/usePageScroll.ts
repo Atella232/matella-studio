@@ -32,8 +32,9 @@ export function usePageScroll(page: string) {
             return
         }
         positions.current.set(previous.key, previous.top)
-        const top = isBack ? positions.current.get(key) ?? 0 : 0
-        last.current = { page, key, top }
-        window.scrollTo({ top, behavior: 'instant' })
+        // After a reload there is nothing kept for the earlier pages: the browser still knows, so it is left alone
+        const top = isBack ? positions.current.get(key) : 0
+        if (top !== undefined) window.scrollTo({ top, behavior: 'instant' })
+        last.current = { page, key, top: window.scrollY }
     }, [page, key, isBack])
 }
