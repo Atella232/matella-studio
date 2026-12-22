@@ -4,10 +4,10 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 
 1. **Arreglos visibles** (hecho y publicado el 2026-12-22)
 2. **Encontrar y retomar** (hecho y publicado el 2026-12-22): buscador, «Sigue donde lo dejaste», progreso en cada tarjeta, enlace a la unidad siguiente.
-3. **Vídeos en las lecciones** (hecho en la rama `feat/videos-en-lecciones`, sin publicar): los 15 en euskera de YouTube (Zenbaki osoak, Zatigarritasuna y Zatikiak de 2.º), cargados solo al pulsarlos.
-5. **Herramientas para clase:** enlaces con idioma, imprimir ejercicios, pasar el progreso a otro dispositivo con un código.
-4. **Aparecer en Google:** una dirección propia por tema e idioma sin romper los enlaces `#/...`.
-6. **Limpieza interna** (entre medias): textos de `src/i18n/locales` que ya no se usan (~80 %), lint, comprobaciones automáticas en GitHub.
+3. **Vídeos en las lecciones** (hecho y publicado el 2026-12-22): los 15 en euskera de YouTube (Zenbaki osoak, Zatigarritasuna y Zatikiak de 2.º), cargados solo al pulsarlos.
+5. **Herramientas para clase** (hecho y publicado el 2026-12-22): enlaces con idioma, imprimir ejercicios, pasar el progreso a otro dispositivo con un código.
+4. **Aparecer en Google** (hecho y publicado el 2026-12-22): una dirección propia por tema e idioma sin romper los enlaces `#/...`.
+6. **Limpieza interna** (hecho y publicado el 2026-12-22): textos de `src/i18n/locales` que ya no se usan (~80 %), lint, comprobaciones automáticas en GitHub.
 
 ## Bloque 1 (publicado el 2026-12-22: `main` 876061af, bundle `index-DiOq10cA.js`)
 
@@ -31,7 +31,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Desplazamiento:** `Layout/usePageScroll.ts`. Una página nueva empieza arriba y Atrás vuelve al punto exacto; dentro de una unidad no interviene.
 - **Menú a 375 px:** los tres botones de la portada caben en los cuatro idiomas (también a 360). En la página de temas con nombre de curso largo la fila sigue deslizándose.
 
-## Bloque 3 (rama `feat/videos-en-lecciones`, sin publicar)
+## Bloque 3 (publicado el 2026-12-22: `main` 70fb0854, bundle `index-DcjBqKaF.js`)
 
 - **Dónde sale:** `unit-v2/LessonVideo.tsx`, debajo del objetivo, en la primera lección de cada etapa y solo en el idioma que habla el vídeo. No se imprime.
 - **Privacidad:** hasta que se pulsa solo se ve nuestra portada (`public/bideoak`, 10 KB cada una). Al pulsar se abre `youtube-nocookie.com`. El aviso de privacidad lo dice en los cuatro idiomas.
@@ -39,7 +39,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Título de Zatikiak 5:** en YouTube se llama «Zenbat da 120ren 3/8?», pero el vídeo pregunta por 80 y el %35. En la web lleva el título de su portada.
 - **Buscador:** un tema cuyo nombre entero encaja va antes que otro que solo tiene la palabra dentro («zatiki» → Zatikiak).
 
-## Bloque 5 (rama `feat/herramientas-clase`, sin publicar)
+## Bloque 5 (publicado el 2026-12-22: `main` 70fb0854, bundle `index-DcjBqKaF.js`)
 
 - **Enlace con idioma:** `?lang=eu|es|en|ar` antes de la almohadilla (`https://matella.net/?lang=ar#/matematika/...`). `src/i18n/language.ts` lo lee, `src/i18n/index.ts` lo guarda como si se hubiera elegido a mano y lo quita de la dirección antes de que arranque el router. Sin él, la primera visita sigue en euskera. Es el enlace que conviene poner en cada cuenta de Instagram.
 - **Copiar el enlace de la página:** `components/common/ShareLink`, al final de cada sección de las unidades y en el pie. No sale en Natura ni en `/progreso`.
@@ -48,7 +48,7 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **QR:** `src/utils/qrCode.ts`, propio (sin paquetes), hasta 858 letras: unas cinco unidades terminadas (más grande, la cámara de un móvil no distinguiría los cuadritos). Con más, la página da solo el enlace y el código. Comprobado con el lector del Mac; no con un móvil de verdad.
 - **Tests:** `tests/class-tools.test.ts`.
 
-## Bloque 4 (rama `feat/aparecer-en-google`, sin publicar)
+## Bloque 4 (publicado el 2026-12-22: `main` 70fb0854, bundle `index-DcjBqKaF.js`)
 
 - **Qué hay:** 472 páginas de solo lectura, una por tema, curso e idioma (`https://matella.net/es/matematika/dbh2/zatikiak/`), más `sitemap.xml`, `robots.txt` y `404.html`. Las escribe `scripts/static-pages.mjs` en `dist/` al final de `npm run build` (~4 s, 15 MB); no se guardan en git.
 - **Los enlaces de siempre no cambian:** la web sigue detrás de la almohadilla. Google no ve lo que va detrás de `#`, y por eso existen estas páginas. Cada una abre la unidad en su idioma con `/?lang=es#/...`; no redirigen a nadie.
@@ -59,11 +59,11 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - **Tests:** `tests/static-pages.test.ts` (títulos y descripciones únicos, los cuatro idiomas enlazados, ningún enlace roto, ninguna fórmula en rojo). `vite preview` enseña la portada cuando falta un archivo: para probarlas hace falta un servidor que dé 404.
 - **Lo que tiene que hacer el dueño:** dar de alta matella.net en Google Search Console y enviar `https://matella.net/sitemap.xml`. Google tarda días o semanas.
 
-## Bloque 6 (rama `feat/limpieza-interna`, sin publicar)
+## Bloque 6 (publicado el 2026-12-22: `main` 70fb0854, bundle `index-DcjBqKaF.js`)
 
 - **Textos comunes:** `src/i18n/locales` pasa de 346 a 28 KB; se descargaban enteros en la primera visita. `tests/locales.test.ts` falla si sobra o falta alguno. Los textos de una página concreta van en su propio archivo, no aquí.
 - **Código antiguo:** fuera 32 archivos anteriores a las unidades de ahora (`HomePage`, `TheoryPage`, `LabPage`, `MissionPage`, diez laboratorios y `GamesHub`) y su test (`missions-and-decimals`). Ninguna dirección llegaba a ellos; las direcciones antiguas (`/laboratorio`, `/retos`…) siguen llevando a la unidad. Se recuperan con git.
-- **Comprobaciones en GitHub:** `.github/workflows/comprobaciones.yml` pasa tests, lint y build en cada cambio de `main` y en cada pull request. No publica nada. No se ha visto funcionar: arranca al subir `main`.
+- **Comprobaciones en GitHub:** `.github/workflows/comprobaciones.yml` pasa tests, lint y build en cada cambio de `main` y en cada pull request. No publica nada. Primera vez en verde el 2026-12-22 (70fb0854), en unos seis minutos. Se ve con `gh run list`.
 - **Copias de trabajo antiguas** (`git worktree list`, 27): no se ha borrado ninguna. 22 están limpias y ya en `main`. Las otras: `teoria-dbh1-ec106f` guarda sin confirmar `revision-teoria-dbh1.html`; `teoria-dbh4ak-d45b04` y `teoria-dbh4ap-1975c1`, un archivo de configuración cada una; `funtzioak-batx1g-6b58a8` tiene un commit que no está en `main` (e8a08497, juego «¿indeterminada o no?» solo con su primer nivel). `tanda` es solo un nombre: su carpeta ya no existe y su rama (`feat/batx1g-tanda2`) está en `main`; se quita con `git worktree prune`.
 
 ## Trucos
@@ -76,7 +76,11 @@ Lo que rodea a las unidades: portada, menú, páginas comunes. Plan por bloques,
 - No lances a la vez el build, los tests y varias partes del lint: el build pasó de 17 s a 2 min 22 s.
 - En las capturas de Chrome sin ventana, una ventana de menos de 500 px de ancho sale mal: dibuja en grande y reduce con `sips`.
 
-## En curso
+## Pendiente del dueño
 
-- El dueño pidió el 2026-12-22 publicar el bloque 2 y seguir con los demás hasta terminar. Están los cuatro hechos en ramas apiladas, en este orden: `feat/videos-en-lecciones` → `feat/herramientas-clase` → `feat/aparecer-en-google` → `feat/limpieza-interna`; la última los contiene todos. **Falta su visto bueno para publicar.** Al publicar, comprobar en vivo que `https://matella.net/es/matematika/dbh2/zatikiak/` y `sitemap.xml` responden, y que GitHub pasa las comprobaciones.
-- Pendiente del dueño: si quiere una dirección de contacto en la página de accesibilidad.
+- Poner en cada cuenta de Instagram su enlace con idioma (`https://matella.net/?lang=eu`, `es`, `en`, `ar`).
+- Dar de alta matella.net en Google Search Console y enviar `https://matella.net/sitemap.xml`.
+- Corregir en YouTube el título de Zatikiak 5.
+- Decidir si quiere una dirección de contacto en la página de accesibilidad.
+- Decidir qué hacer con las copias de trabajo antiguas (lista en el bloque 6).
+- Sin probar: imprimir en Safari y en iPhone, y leer el QR con un móvil de verdad.
